@@ -2043,6 +2043,49 @@
   "extrait": "Cumul depuis l'ouverture: 91 admissions dont 8 confirmés, 7 guéris, 1 décès confirmé, 1 évadé et 54 non-cas"
  },
  {
+  "date": "2026-11-25",
+  "sitrep": 195,
+  "province": null,
+  "cumul": 3349,
+  "jour": 17,
+  "extrait": "17 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-11-26",
+  "sitrep": 196,
+  "province": null,
+  "cumul": 3382,
+  "jour": 33,
+  "extrait": "33 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-11-26",
+  "sitrep": 196,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 5,
+  "cumul_pec": null,
+  "extrait": "s et 26 malades critiques et 136 nouvelles admissions de cas suspects et confirmés, et 190 sorties enregistrées (dont 5 guéris, 178 non-cas et 7 décès), 19 ambulances disponibles pour les transferts sanita"
+ },
+ {
+  "date": "2026-11-26",
+  "sitrep": 196,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 28,
+  "cumul_pec": null,
+  "extrait": "correspondant à un taux d'occupation global des lits de 36 %, avec 53 nouvelles admissions, 81 sorties enregistrées (28 guéris, 47 non-cas et 6 décès, dont 5 confirmés), ainsi que le signalement de 26 mala"
+ },
+ {
+  "date": "2026-11-26",
+  "sitrep": 196,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 250,
+  "extrait": "250 guérisons cumulées enregistrées depuis le début de la riposte/1GUERIS"
+ },
+ {
   "date": "2026-11-27",
   "sitrep": 197,
   "province": null,
@@ -2085,6 +2128,23 @@
   "jour_pec": null,
   "cumul_pec": 56,
   "extrait": "e moins de 5 ans), après 4 sorties de non-cas à Yakoma et pour un cumul global de 11 confirmés, 97 suspects cumulés, 56 guéris et 1 décès25/30"
+ },
+ {
+  "date": "2026-11-28",
+  "sitrep": 198,
+  "province": null,
+  "cumul": 3406,
+  "jour": 19,
+  "extrait": "19 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-11-28",
+  "sitrep": 198,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 76,
+  "cumul_pec": 2421,
+  "extrait": "sés, dont 135 confirmés et 236 suspects (auxquels s'ajoutent des cas suspects isolés), avec 59 nouvelles admissions, 76 guérisons (portant le cumul à 2 421 guéris), 58 non-cas et 10 décès (dont 4 confirmés"
  },
  {
   "date": "2026-11-29",
