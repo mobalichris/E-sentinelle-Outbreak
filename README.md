@@ -1,4 +1,4 @@
-# Veille MVE 17 : lecture des DPS
+# E-Sentinel
 
 Tableau de bord **non officiel** de suivi de la 17e épidémie de maladie à virus Ebola (Bundibugyo) en RDC, d'après les présentations quotidiennes des DPS et les SitRep nationaux.
 
