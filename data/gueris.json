@@ -2085,5 +2085,31 @@
   "jour_pec": null,
   "cumul_pec": 56,
   "extrait": "e moins de 5 ans), après 4 sorties de non-cas à Yakoma et pour un cumul global de 11 confirmés, 97 suspects cumulés, 56 guéris et 1 décès25/30"
+ },
+ {
+  "date": "2026-11-29",
+  "sitrep": 199,
+  "province": null,
+  "cumul": 3421,
+  "jour": 15,
+  "extrait": "15 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-11-29",
+  "sitrep": 199,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 1,
+  "cumul_pec": null,
+  "extrait": "13 admissions, 159 sorties (1 guérison, 149 non-cas, 2 sorties sans avis médical) et 7 décès du jour et Prise en ch"
+ },
+ {
+  "date": "2026-11-29",
+  "sitrep": 199,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 56,
+  "extrait": "22 patients pris en charge aux lits (22 cas suspects et 0 confirmés alités), avec un cumul de 56 guéris et 100 % des cas confirmés, suspects et PPL bénéficient d'un soutien alimentai"
  }
 ]
