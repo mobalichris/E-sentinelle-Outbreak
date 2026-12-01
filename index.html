@@ -269,8 +269,8 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
 <header class="vm-head">
   <div>
     <div class="vm-eyebrow" id="entete-surtitre">Task Force Présidentielle Ebola 17</div>
-    <h1 class="vm-title" id="entete-titre">Système de Gestion de l’Incident MVE 17 : EBOLA E-Sentinel</h1>
-    <p class="vm-sub" id="entete-sous-titre" data-draw="couverture">Comparaison des présentations des DPS et des SitRep</p>
+    <h1 class="vm-title" id="entete-titre">Système de Gestion de l’Incident MVE 17 : E-Sentinel</h1>
+    <p class="vm-sub" id="entete-sous-titre" data-draw="couverture">Comparaison des données présentées par les DPS et des SitRep</p>
   </div>
 </header>
 <div class="vm-bar" aria-hidden="true"></div>
@@ -527,7 +527,8 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     var b=function(rows){var d=rows.map(function(r){return r.date}).filter(Boolean).sort();return d.length?[d[0],d[d.length-1]]:null};
     var an=function(x){return ' '+x.slice(0,4)},dd=function(r,y){return r?'du '+jour(r[0])+(r[0].slice(0,4)!==r[1].slice(0,4)?an(r[0]):'')+' au '+jour(r[1])+(y?an(r[1]):''):'aucun'};
     var all=b(P.data.concat(N.data)),dc=document.getElementById('don-couverture');
-    if(all)el.textContent='Synthèse des présentations provinciales et analyses à mener en priorité, '+dd(all,true);
+    var auj=new Date(),iso=auj.getFullYear()+'-'+('0'+(auj.getMonth()+1)).slice(-2)+'-'+('0'+auj.getDate()).slice(-2);
+    el.textContent='Comparaison des données présentées par les DPS et des SitRep · '+jour(iso)+an(iso);
     if(dc)dc.textContent='Présentations lues : '+dd(b(P.data))+' ; SitRep lus : '+dd(b(N.data))+'.';
   });
   // Onglet Données : manques et écarts de toutes les données, en cascade (listes dépliables).
