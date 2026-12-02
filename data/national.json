@@ -765,5 +765,18 @@
   "contacts_a_suivre": 38832,
   "contacts_vus": 30216,
   "taux_suivi": 77.8
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
+  "cas_cumul": 12426,
+  "deces_cumul": 6122,
+  "nouveaux_cas": 60,
+  "nouveaux_deces": 40,
+  "en_isolement": 1197,
+  "gueris": 3451,
+  "contacts_a_suivre": 38367,
+  "contacts_vus": 31204,
+  "taux_suivi": 81.3
  }
 ]

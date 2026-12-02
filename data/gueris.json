@@ -2171,5 +2171,40 @@
   "jour_pec": null,
   "cumul_pec": 56,
   "extrait": "22 patients pris en charge aux lits (22 cas suspects et 0 confirmés alités), avec un cumul de 56 guéris et 100 % des cas confirmés, suspects et PPL bénéficient d'un soutien alimentai"
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
+  "province": null,
+  "cumul": 3451,
+  "jour": 25,
+  "extrait": "25 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 9,
+  "cumul_pec": null,
+  "extrait": "22 admissions (13 confirmés et 9 suspects), 12 sorties (dont 9 guérisons et 1 sortie sans avis médical), et 7 décès enregistrés"
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 16,
+  "cumul_pec": null,
+  "extrait": "Mouvements de la période: 81 nouvelles admissions (dont 7 en phase avancée) et 85 sorties (16 guéris, 58 non-cas, 9 décès dont 5 confirmés, et 2 sorties sans avis médical)"
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
+  "province": "Nord-Ubangi",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 21,
+  "extrait": "Cumul des guérisons de 21 et de 2 décès en CTE"
  }
 ]

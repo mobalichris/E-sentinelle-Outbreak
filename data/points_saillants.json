@@ -8696,5 +8696,158 @@
   "texte": "Pour des raisons d’insécurité, la population de Mambunga dans l’aire de santé de Rungu se sont déplacés dans différentes directions parmi lesquels 131 contacts qu’il faille rechercher",
   "source": "SGI DPS HUE30112026VAA.pptx, diapositive 9",
   "pilier": "surveillance"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-01",
+  "rubrique": "Synthese",
+  "texte": "Nbre de Nouveau cas MVE Confirmé et validé: 1 (0, 0 vivant, 0 décès) · Cas Négatif MVE Ré prélevés: 3 (3 vivants, 0 décès) · Nbre de cas signalé pour prélèvement, MVE: 18 (18 vivants, 0 décès) · Cas Positif MVE Ré prélevés pour Suivi Virol.: 3 (3 vivants, 0 décès) · Nouveau suspects MVE Prélevé: 8 (8 vivants, 0 décès) · Nbre d’échantillon prélevé et réceptionné: 18 (18 vivants, 0 décès) · Nbre de cas Positif à MVE Négativé: 0 (2 vivants, 0 décès)",
+  "source": "01_12_2026_PRESENTATION_SGI_TSHOPO-ok 01.pptx, diapositive 8",
+  "pilier": "laboratoire"
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-01",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 1/2 · Coordination → ZS · M → F · BAS-UELE → BUTA · PoC RIVE GAUCHE → 416 · PoC BALE → 222 · KOTELI → PoC SUKISA · PoC KOTELI → 118 · TITULE → PoC MOKENI · GANGA → PoC MOKEZO · PoC BAMBESA → 3% · PoC GARRE DINGILA → ND · PoC MANGITE → 8% · POKO → PoC PK6 · PoC PK2 → 4% · VIADANA → PoC PK12 ISIRO · PoC PK 63 → 464 · PoC NAWIWI → ND · PoC VIADANA 1 → 179 · PoC ZAMBASENDE → 2% · PoC VIADANA 2 → ND",
+  "source": "2026_12_01 SITREP BAS_UELE.pptx, diapositive 17",
+  "pilier": "points-d-entree",
+  "pil_puces": [
+   "points-d-entree",
+   null,
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree"
+  ]
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-01",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 2/2 · Commentaire: · 18/22 PoC ont rapportés, soit 82% · 5264 personnes sont passés par les PoC/PoE dont 97% ont été screenés, 95% ont lavés les mains et seulement 83,5% ont été sensibilisées à la MVE aux PoE/PoC; · Aucune alerte aux PoC · Coordination → ZS · M → F · BAS-UELE → ANGO · DAKWA → BOENDI · DAKWA → MAINIKA · DAKWA → PK5 DAKWA · TOTAL → 5264 · % → 100%",
+  "source": "2026_12_01 SITREP BAS_UELE.pptx, diapositive 18",
+  "pilier": "points-d-entree"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-01",
+  "rubrique": "POINTS SAILLANTS DU JOUR",
+  "texte": "Appuyer la formation des Aps et leaders communautaire sur la santé mentale et soutien psychologique dans le contexte de lutte contre la MVE17 avec l’appui de AAA. · Suivi et accompag des enfants orphelins et séparés dans les différentes crèches.",
+  "source": "NK SYNTHESE DU 01 12-2026 VF (1).pptx, diapositive 19",
+  "pilier": "psychosocial"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-01",
+  "rubrique": "CREC: POINTS SAILLANTS",
+  "texte": "Une cérémonie de réinsertion scolaire des 3 élèves guéris de la MVE s’est déroulé devant les élèves et enseignants de l’école adventiste de VUTSUNDO en ZS BUTEMBO. Cet évènement grandiose a été agrémenté par la présence des pasteurs, des conseillers et aumôniers des églises adventistes et le comité des parents qui ont bénéficié du message de la CREC pour renforcer le screening et le respect des mesures de prévention dans les écoles de les sous divisions de Butembo. · Une mission conjointe d’évaluation et identification des défis opérationnels pour renforcer les capacités des acteurs dans la ZS de Katwa en vue d’améliorer la qualité des interventions sur le terrain, réalisée avec l’accompagnement de l’UNICEF a été restituée et les résultats partagés à tous les acteurs réunis à l’occasion",
+  "source": "NK SYNTHESE DU 01 12-2026 VF (1).pptx, diapositive 28",
+  "pilier": "crec"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-01",
+  "rubrique": "CREC: POINTS SAILLANTS",
+  "texte": "Le déchargement de 8 guéris d’Ebola, dont une femme enceinte, a été célébré avec faste car, perçu comme un véritable succès de la prise en charge des malades dans les CTE de la ZS OICHA. L’évènement a été médiatisé pour renforcer la détermination communautaire vis-à-vis du recours de malades vers les structures de prise en charge médicale appropriées.",
+  "source": "NK SYNTHESE DU 01 12-2026 VF (1).pptx, diapositive 29",
+  "pilier": "crec"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-01",
+  "rubrique": "POINTS SAILLANTS.",
+  "texte": "Rétablissement de l’ordre public au CS de NGONGOLIO où les hommes en cagoule voulaient brulé et saboté la structure, grâce à l’intervention de l’équipe de sécurité, la situation a été maitrisée malgré la destruction des quelques matériels de la PCI.",
+  "source": "NK SYNTHESE DU 01 12-2026 VF (1).pptx, diapositive 49",
+  "pilier": "securite"
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-01",
+  "rubrique": "POINTS SAILLANTS PROVINCE DU Nord-Ubangi DU 01/12/2026",
+  "texte": "FAITS SAILLANTS · J20 depuis la confirmation du dernier cas ZS Wapinda · J2 de briefing PCI, PoE et surveillance dans les ZS Wapinda et Yakoma · Réception d’intrants de labo de l’INRB ( Genxpert et OMS )",
+  "source": "Nord-Ubangi_Présentations_0112 2026 (1).ppt, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-01",
+  "rubrique": "Tableau synthèse sur la gestion des contacts",
+  "texte": "J20 de suivi des contacts dans les ZS",
+  "source": "Nord-Ubangi_Présentations_0112 2026 (1).ppt, diapositive 8",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Ituri",
+  "date": "2026-12-01",
+  "rubrique": "COMMUNICATION SUR LE RISQUE ET ENGAGEMENT COMMUNAUTAIRE",
+  "texte": "Points saillants: · ZS de NIANIA: Plaidoyer auprès de 3 chefs d’établissements scolaires dans les AS JUHUDI et BAFWABANGO, afin de renforcer les activités de sensibilisation sur la MVE en milieu scolaire. · ZS de Bunia (AS Ndibakodu): 625 écoliers dont 380 filles de l'EP Abdallah sensibilisés sue la MVE suivie d’une causerie éducative avec 8 enseignants, dont 5 femmes sur les mesures préventives de la MVE en milieu scolaire. · AS Bora Uzima: A l’E.P. Kikoga, 969 élèves dont 449 filles ainsi que 25 enseignants 15 femmes ont été aussi sensibilisés sur les gestes barrières (lavage correcte des mains) et la ponctualité à l’école.",
+  "source": "PRESENTATION MVE ITURI 01 Décembre 2026 (2).pptx, diapositive 22",
+  "pilier": "crec"
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-01",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Troisième Briefing sur la MVE-17 des Agents et cadres de la Coordination Provinciale l’équipe cadre du Poste de Gemena par les Superviseurs Nationaux,",
+  "source": "PRESENTATION-01-12-2026-SU-1.pptx, diapositive 10",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-01",
+  "rubrique": "SYNTHESE DES DONNEES: Sud-Ubangi",
+  "texte": "Coordination → ZS · M → F · SUD UBANGI → BULU · GEMENA → GEMENA · ZONGO → ZONGO · LIBENGE ET MAWUYA → LIBENGE · BOKONZI → DONGO · Total → 1 777",
+  "source": "PRESENTATION-01-12-2026-SU-1.pptx, diapositive 12",
+  "pilier": "surveillance",
+  "pil_puces": [
+   null,
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance"
+  ]
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-01",
+  "rubrique": "COMMENTAIRE DES DONNEES",
+  "texte": "La synthèse ci-haut est le rapport des activités des différents PoC/PoE du 28 au 29/11/2026 · Nombre de voyageurs passés par les PoC/PoE: 1 777 · Nombre des voyageurs Screnées 1 741 · Nombre des voyageurs ayant lavé les mains:1 741 · Nombre des Voyageurs sensibilisés: 1 777 · Nombre d’alertes détectées: 0O · Nombre d’alertes notifiées: 0O · Pourcentage d’alertes notifiées dans le délai requis:00% · Nombre de cas suspects référés: 0O",
+  "source": "PRESENTATION-01-12-2026-SU-1.pptx, diapositive 13",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Haut-Uélé",
+  "date": "2026-12-01",
+  "rubrique": "SYNTHÈSE",
+  "texte": "DÉFIS / DÉCISIONS · Promptitude et complétude des rapports des ZS et autres piliers · RÉALISATIONS / CAPACITÉS · ALERTES: 50 · Cumul Décès: 260 · AS touchées: 59/213 ((27,6 %)) · CUMUL GUERIS: 260 · CUMUL PPL TOUCHES: 57 · ZS touchées: 8/13 (61,5 %) · Cumul confirmé: 598 · 29 alertes vérifiées et validées · CAS DU JOUR: 1 (1 vivant, 0 décès) · 1 nouveau confirmé dans ZS Watsa, autochtone, contact connu",
+  "source": "SGI DPS HUE01122026VAA (1).pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Haut-Uélé",
+  "date": "2026-12-01",
+  "rubrique": "Tableau synthèse sur la gestion des contacts",
+  "texte": "La population des AS Mambunga et Vube dans la ZS Rungu ont fuit l’incursion des hommes armés. Recheche de la destination des RECO et des contacts en cours",
+  "source": "SGI DPS HUE01122026VAA (1).pptx, diapositive 13",
+  "pilier": "surveillance"
  }
 ]
