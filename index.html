@@ -29,7 +29,7 @@ h1,h2,h3,h4{margin:0 0 6px;line-height:1.25}h2{font-size:20px}h3{font-size:16px}
 <script src="lib/d3.min.js"></script>
 <script>
 window.dash=(function(){
-  var IDS=['evolution','nk_zs','ituri_zs','provinces','national','pil_texte','pil_defi','pil_chiffres','pil_zones','points_saillants','defis','recos','sitrep_provinces','zs_cumul','pil_situation','dps_contenu','gueris','gueris_dps','chiffres_sitrep','contacts_zs'];
+  var IDS=['evolution','nk_zs','ituri_zs','provinces','national','pil_texte','pil_defi','pil_chiffres','pil_zones','points_saillants','defis','recos','sitrep_provinces','zs_cumul','pil_situation','dps_contenu','gueris','gueris_dps','chiffres_sitrep','contacts_zs','labo_dps'];
   var store={},draws={},calcs={},ready=false;
   function data(id){return store[id]||{status:'loading'}}
   function run(name){var fn=draws[name];if(!fn)return;
@@ -353,6 +353,7 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     <label class="vm-lab" for="pil-prov" hidden>Province</label>
     <select class="dash-select" id="pil-prov" data-draw="pil_prov" aria-label="Province" hidden></select>
   </div>
+  <div class="vm-card" id="pil-c-labo" hidden><h3 id="pil-h-labo">Échantillons et positivité : SitRep et DPS</h3><div data-draw="pil_labo" data-source="labo_dps">—</div></div>
   <div class="vm-card"><h3 id="pil-h-tab">Situation par province</h3><div class="vm-tbl" data-draw="pil_tab" data-source="chiffres_sitrep">—</div></div>
   <div class="vm-card"><h3 id="pil-h-graph">Comparaison entre provinces</h3>
     <div class="vm-sel"><label class="vm-lab" for="pil-pind">Indicateur</label><select class="dash-select" id="pil-pind" data-draw="pil_pind" aria-label="Indicateur par province"></select></div>
@@ -405,7 +406,7 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       <li>Fenêtre observée : la période choisie en haut ; pour un seul jour, les 7 jours qui se terminent ce jour-là. La fenêtre précédente a la même durée, juste avant.</li>
       <li>Transmission : au moins 20 nouveaux cas sur la fenêtre et une moyenne par jour en hausse d'au moins 10 % par rapport à la fenêtre précédente.</li>
       <li>Concentration : au moins 20 cas de plus dans les tableaux par zone de santé sur la fenêtre.</li>
-      <li>Nouvelles zones : une zone de santé nouvellement touchée, ou un nouveau cas après plus de 21 jours sans cas.</li>
+      <li>Nouvelles zones : une zone de santé nouvellement touchée, ou un nouveau cas après plus de 21 jours sans cas. Une ligne ajoutée au tableau d'une DPS sous le nom d'une zone déjà touchée d'une autre province n'est pas comptée comme nouvelle zone.</li>
       <li>Létalité : létalité de la fenêtre supérieure d'au moins 5 points à la létalité cumulée, ou une zone d'au moins 20 cas à 70 % ou plus.</li>
       <li>Suivi des contacts : taux sous 80 % (cible 95 %), pour la sélection ou pour une province d'au moins 100 contacts.</li>
       <li>Écarts SitRep / DPS : au moins 100 cas et décès d'écart au total.</li>
@@ -801,8 +802,8 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
   var PIL={"surveillance":"Surveillance épidémiologique","points-d-entree":"Points d'entrée et de contrôle","laboratoire":"Laboratoire","pci":"Prévention et contrôle des infections","eds":"Enterrements dignes et sécurisés","prise-en-charge":"Prise en charge (CTE)","psychosocial":"Santé mentale et soutien psychosocial","vaccination":"Vaccination","continuite":"Continuité des soins","crec":"Communication et engagement communautaire","logistique":"Logistique","securite":"Sécurité","psea":"PSEA","donnees":"Gestion des données"};
   var ORDER=['Ituri','Nord-Kivu','Haut-Uélé','Tshopo','Bas-Uélé','Sud-Ubangi','Nord-Ubangi','Sud-Kivu'];
   var S={pilier:'surveillance',prov:'',pind:'',zind:''};
-  var PNAMES=['pil_titre','pil_defi','pil_prov','pil_tab','pil_pind','pil_pchart','pil_txt','pil_gueris','pil_dps','pil_autres','pil_ztab','pil_zind','pil_zchart'];
-  function redraw(){var cg=document.getElementById('pil-c-gueris');if(cg)cg.hidden=S.pilier!=='prise-en-charge';PNAMES.forEach(function(n){dash.draw(n)})}
+  var PNAMES=['pil_titre','pil_defi','pil_prov','pil_tab','pil_pind','pil_pchart','pil_txt','pil_gueris','pil_labo','pil_dps','pil_autres','pil_ztab','pil_zind','pil_zchart'];
+  function redraw(){var cg=document.getElementById('pil-c-gueris');if(cg)cg.hidden=S.pilier!=='prise-en-charge';var cl=document.getElementById('pil-c-labo');if(cl)cl.hidden=S.pilier!=='laboratoire';PNAMES.forEach(function(n){dash.draw(n)})}
   function provRank(p){var i=ORDER.indexOf(p);return i<0?99:i}
   function isPct(n){return /%/.test(n)}
   function fmtInd(n,v){return v==null?'—':(isPct(n)?pct(v):nf(v))}
@@ -997,6 +998,61 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     var t2=document.createElement('p');t2.className='vm-tag';t2.style.margin='14px 0 4px';t2.textContent=P?'Guéris de '+P+', SitRep par SitRep':'Guéris, SitRep par SitRep';el.appendChild(t2);
     el.appendChild(psTable(P?[['Jour','110px'],['SitRep','80px'],['Guéris (résumé)','auto',NUMC],['Guéris (partie Prise en charge)','auto',NUMC]]
       :[['Jour','110px'],['SitRep','80px'],['Guéris du jour (résumé)','auto',NUMC],['Hausse du cumul','auto',NUMC],['Cumul des guéris','auto',NUMC],['Par province (résumé)','30%']],[{rows:lignes}]));
+  });
+  // Laboratoire (04/12, demande « un tableau avec les nombres d'échantillons du SitRep et des DPS, et la positivité des deux ») :
+  // SitRep = chiffres_sitrep (phrases de la partie Laboratoire : « Échantillons reçus ou analysés », « dont analysés »,
+  // « Échantillons positifs », « Positivité (%) », « Positivité des nouveaux échantillons (%) ») ; DPS = labo_dps (labo_dps.py).
+  // Même jour des deux côtés. Fond rouge : le nombre du SitRep n'est ni le « reçus » ni le « analysés » de la DPS, ou les
+  // positivités de même nature (tous échantillons / nouveaux prélèvements / positifs initiaux du Haut-Uélé) diffèrent de plus d'un point.
+  function labS(cs,d,p){var o=null;cs.forEach(function(r){if(r.pilier==='laboratoire'&&r.date===d&&r.province===p){o=o||{x:{}};
+    var k={'Échantillons reçus ou analysés':'e','dont analysés':'a','Échantillons positifs':'p','Positivité (%)':'pv','Positivité des nouveaux échantillons (%)':'pn'}[r.indicateur];if(k){o[k]=r.valeur;o.x[k]=r.extrait||''}}});return o}
+  function labEchS(o){if(!o||o.e==null)return null;var x=o.x.e||'';
+    if(o.a!=null&&o.a!==o.e)return nf(o.e)+' reçus · '+nf(o.a)+' analysés';
+    return nf(o.e)+' '+(/re[çc]us? et (tous )?(analys|test)|r[ée]ception et analyse|r[ée]ceptionn[ée]s? et analys|pr[ée]lev[ée]s et analys/i.test(x)||o.a===o.e?'reçus et analysés':(/re[çc]u|r[ée]cepti/i.test(x)?'reçus':'analysés'))}
+  function labEchD(r){if(!r||(r.recus==null&&r.analyses==null))return null;
+    if(r.recus!=null&&r.analyses!=null)return r.recus===r.analyses?nf(r.recus)+' reçus et analysés':nf(r.recus)+' reçus · '+nf(r.analyses)+' analysés';
+    return r.analyses!=null?nf(r.analyses)+' analysés':nf(r.recus)+' reçus'}
+  function labPosS(o){if(!o)return null;var t=[];
+    if(o.pv!=null)t.push(pct(o.pv)+(o.p!=null?' ('+nf(o.p)+' positif'+(o.p>1?'s':'')+')':''));else if(o.p!=null)t.push(nf(o.p)+' positif'+(o.p>1?'s':''));
+    if(o.pn!=null)t.push('nouveaux : '+pct(o.pn));return t.length?t.join(' · '):null}
+  // Haut-Uélé : la DPS distingue les « positifs initiaux » (nouveaux cas) sans donner le nombre de nouveaux prélèvements ;
+  // le SitRep reprend tantôt les uns, tantôt les autres : part des positifs initiaux dans les échantillons analysés
+  function labIni(r){return r&&r.nouveaux_testes==null&&r.nouveaux_positifs!=null&&r.analyses>0?100*r.nouveaux_positifs/r.analyses:null}
+  function labPosD(r){if(!r)return null;var t=[];
+    if(r.positivite!=null)t.push(pct(r.positivite)+' ('+nf(r.positifs)+' sur '+nf(r.analyses)+')');else if(r.positifs!=null)t.push(nf(r.positifs)+' positif'+(r.positifs>1?'s':''));
+    if(r.positivite_nouveaux!=null)t.push('nouveaux : '+pct(r.positivite_nouveaux)+' ('+nf(r.nouveaux_positifs)+' sur '+nf(r.nouveaux_testes)+')');
+    else if(labIni(r)!=null&&r.nouveaux_positifs!==r.positifs)t.push('positifs initiaux : '+pct(labIni(r))+' ('+nf(r.nouveaux_positifs)+' sur '+nf(r.analyses)+')');
+    return t.length?t.join(' · '):null}
+  // une ligne du tableau pour (jour, province) ; `tete` = première cellule (province ou jour)
+  function labLigne(tete,d,p,cs,lab,srJ,prJ){
+    var o=labS(cs,d,p),r=lab.find(function(x){return x.date===d&&x.province===p})||null;
+    var es=labEchS(o),ed=labEchD(r),ps=labPosS(o),pd=labPosD(r);
+    var sansS=srJ[d]?'non donné dans le SitRep':'pas de SitRep lu pour ce jour',sansD=prJ[p+'|'+d]?'non donné dans la présentation':'pas de présentation lue pour ce jour';
+    // comparable seulement si la DPS donne un nombre de même nature que le SitRep (reçus avec reçus, analysés avec analysés)
+    var nat=es?(/reçus (et|·)/.test(es)?'ra':(/reçus$/.test(es)?'r':'a')):'',cmpE=r?(nat==='r'?[r.recus]:nat==='a'?[r.analyses]:[r.recus,r.analyses]).filter(function(v){return v!=null}):[];
+    var badE=!!(o&&o.e!=null&&cmpE.length&&[o.e,o.a].filter(function(v){return v!=null}).every(function(v){return v!==r.recus&&v!==r.analyses}));
+    var loin=function(a,b){return a!=null&&b!=null&&Math.abs(a-b)>1},ini=labIni(r);
+    var badP=!!(o&&r&&((loin(o.pv,r.positivite)&&(ini==null||loin(o.pv,ini)))||loin(o.pn,r.positivite_nouveaux)));
+    var tipS=function(ks){return o?ks.map(function(k){return o.x[k]}).filter(function(x,i,a){return x&&a.indexOf(x)===i}).map(function(x){return '« '+x+' »'}).join(' ; '):''};
+    var tipD=r?r.regle+' ('+srcDiapo(r.source)+')'+(r.remarque?'. À vérifier : '+r.remarque:''):'';
+    var av=r&&r.a_verifier?' (à vérifier)':'';
+    return [tete,{t:es||sansS,bad:badE,tip:tipS(['e','a'])},{t:ed?ed+av:sansD,bad:badE,tip:tipD},
+      {t:ps||(o?'non donnée dans le SitRep':sansS),bad:badP,tip:tipS(['p','pv','pn'])},{t:pd||(r?'non donnée dans la présentation':sansD),bad:badP,tip:tipD}]}
+  dr('pil_labo',['chiffres_sitrep','labo_dps','national','evolution'],function(el,cs,lab,nat,evo){
+    el.replaceChildren();var P=S.prov,per=RNG(),D=SIT.date,h=document.getElementById('pil-h-labo');
+    var srJ={},prJ={};nat.forEach(function(r){srJ[r.date]=1});evo.forEach(function(r){prJ[r.province+'|'+r.date]=1});
+    var provs=ORDER.slice(0,7).filter(function(p){return !P||p===P});
+    var COLS=function(c0,w0){return [[c0,w0,'font-weight:600'],['Échantillons (SitRep)','auto'],['Échantillons (DPS)','auto'],['Positivité (SitRep)','auto'],['Positivité (DPS)','auto']]};
+    if(h)h.textContent='Échantillons et positivité : SitRep et DPS, '+(per?periode():'le '+jour(D));
+    if(!per){
+      el.appendChild(psTable(COLS('Province','130px'),[{rows:provs.map(function(p){return labLigne(p,D,p,cs,lab,srJ,prJ)})}]))}
+    // jour par jour : la période, ou les 7 jours qui se terminent au jour choisi quand une province est choisie
+    if(per||P){
+      var jours=[],a=per?SIT.from:jMoinsN(D,6);for(var d=D;d>=a&&jours.length<31;d=jMoinsN(d,1))jours.push(d);
+      if(!per){var t2=document.createElement('p');t2.className='vm-tag';t2.style.margin='14px 0 4px';t2.textContent=P+', les 7 derniers jours';el.appendChild(t2)}
+      var lj=function(d){return fmtJ(d)+'/'+d.slice(0,4)};
+      el.appendChild(P?psTable(COLS('Jour','110px'),[{rows:jours.map(function(d){return labLigne(lj(d),d,P,cs,lab,srJ,prJ)})}])
+        :psTable(COLS('Province','130px'),jours.map(function(d){return {title:jour(d),rows:provs.map(function(p){return labLigne(p,d,p,cs,lab,srJ,prJ)})}})))}
   });
   // autres diapositives des présentations rangées dans ce pilier (dernière présentation de chaque DPS à la date)
   dr('pil_autres',['dps_contenu'],function(el,d){
@@ -1842,8 +1898,14 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
         a:'Retracer l\'itinéraire des premiers cas des nouvelles zones et renforcer la surveillance aux points de contrôle sur ces axes.',w:'Une zone « nouvelle » peut n\'être qu\'un changement de classement d\'un cas déjà connu.'};
       var G=Z.filter(function(x){return x.dref});
       if(!G.length){o.lvl='m';o.c='Pas de tableau par zone de santé lu à deux dates pour comparer '+du(W.a,W.b)+'.';return add(o)}
-      var neuves=G.filter(function(x){return x.neuve}),rech=G.filter(function(x){return !x.neuve&&x.av&&x.av.dernier_cas&&x.cas>x.av.cas&&(Date.parse(x.dref)-Date.parse(x.av.dernier_cas))/864e5>=20});
-      o.c=(neuves.length?plur(neuves.length,'zone')+' de santé nouvellement touchée'+(neuves.length>1?'s':'')+' '+du(W.a,W.b)+' : '+neuves.map(nomZ).join(', ')+'.':'Aucune nouvelle zone de santé touchée '+du(W.a,W.b)+'.')+(rech.length?' Nouveau cas après plus de 21 jours sans cas : '+rech.map(nomZ).join(', ')+'.':'')+' '+plur(Z.filter(function(x){return x.cas>0}).length,'zone')+' touchée'+(Z.filter(function(x){return x.cas>0}).length>1?'s':'')+' au total dans les tableaux lus ('+uniq(Z.map(function(x){return x.p})).join(', ')+').';
+      // 04/12 : une ligne nouvelle qui porte le nom d'une zone déjà touchée d'une AUTRE province (« mandima » dans le tableau du
+      // Nord-Kivu, zone de l'Ituri) n'est pas une nouvelle zone touchée : dite à part, sans priorité
+      var ailleurs=function(x){var k=zKey(x.z),q=ORDER.slice(0,7).filter(function(p){return p!==x.p&&zsLe(zs,p,D).some(function(r){return r.cas>0&&zKey(r.zone)===k})})[0];return q||null};
+      G.forEach(function(x){x.hors=x.neuve?ailleurs(x):null});
+      var horsP=G.filter(function(x){return x.hors}),nTouch=Z.filter(function(x){return x.cas>0&&!x.hors}).length;
+      var neuves=G.filter(function(x){return x.neuve&&!x.hors}),rech=G.filter(function(x){return !x.neuve&&x.av&&x.av.dernier_cas&&x.cas>x.av.cas&&(Date.parse(x.dref)-Date.parse(x.av.dernier_cas))/864e5>=20});
+      o.c=(neuves.length?plur(neuves.length,'zone')+' de santé nouvellement touchée'+(neuves.length>1?'s':'')+' '+du(W.a,W.b)+' : '+neuves.map(nomZ).join(', ')+'.':'Aucune nouvelle zone de santé touchée '+du(W.a,W.b)+'.')+(rech.length?' Nouveau cas après plus de 21 jours sans cas : '+rech.map(nomZ).join(', ')+'.':'')+' '+plur(nTouch,'zone')+' touchée'+(nTouch>1?'s':'')+' au total dans les tableaux lus ('+uniq(Z.map(function(x){return x.p})).join(', ')+').'
+        +(horsP.length?' Non comptée'+(horsP.length>1?'s':'')+' comme nouvelle'+(horsP.length>1?'s':'')+' : '+horsP.map(function(x){return '« '+x.z+' », ligne ajoutée au tableau '+(x.p==='Ituri'?'de l\'Ituri':'du '+x.p)+' ('+nf(x.cas)+' cas), est une zone '+(x.hors==='Ituri'?'de l\'Ituri':'du '+x.hors)+' déjà touchée'}).join(' ; ')+'.':'');
       o.c+=zNote;if(sansTab.length)o.c+=' Sans tableau par zone lisible : '+sansTab.join(', ')+'.';
       if(neuves.length||rech.length){o.lvl='p';o.pq=neuves.length?'nouvelle zone de santé touchée':'nouveau cas après plus de 21 jours sans cas';o.th=anZones(X,neuves.concat(rech));o.zones=true}
       add(o)})();
