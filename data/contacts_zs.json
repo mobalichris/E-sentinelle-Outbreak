@@ -19678,5 +19678,425 @@
   "contacts_vus": 69,
   "taux_suivi": 88.5,
   "source": "01_12_2026_PRESENTATION_SGI_TSHOPO-ok 01.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "MANDIMA",
+  "zone_norm": "mandima",
+  "contacts_a_suivre": 4106,
+  "contacts_vus": 3581,
+  "taux_suivi": 87.2,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "BUNIA",
+  "zone_norm": "bunia",
+  "contacts_a_suivre": 3315,
+  "contacts_vus": 3166,
+  "taux_suivi": 95.5,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "RWAMPARA",
+  "zone_norm": "rwampara",
+  "contacts_a_suivre": 1821,
+  "contacts_vus": 1670,
+  "taux_suivi": 91.7,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "NIZI",
+  "zone_norm": "nizi",
+  "contacts_a_suivre": 1532,
+  "contacts_vus": 885,
+  "taux_suivi": 57.8,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "BAMBU",
+  "zone_norm": "bambu",
+  "contacts_a_suivre": 1383,
+  "contacts_vus": 1380,
+  "taux_suivi": 99.8,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "MANGALA",
+  "zone_norm": "mangala",
+  "contacts_a_suivre": 1083,
+  "contacts_vus": 332,
+  "taux_suivi": 30.7,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "MONGBWALU",
+  "zone_norm": "mongbwalu",
+  "contacts_a_suivre": 978,
+  "contacts_vus": 922,
+  "taux_suivi": 94.3,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "KILO",
+  "zone_norm": "kilo",
+  "contacts_a_suivre": 494,
+  "contacts_vus": 490,
+  "taux_suivi": 99.2,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "FATAKI",
+  "zone_norm": "fataki",
+  "contacts_a_suivre": 231,
+  "contacts_vus": 216,
+  "taux_suivi": 93.5,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "LITA",
+  "zone_norm": "lita",
+  "contacts_a_suivre": 177,
+  "contacts_vus": 167,
+  "taux_suivi": 94.4,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "DRODRO",
+  "zone_norm": "drodro",
+  "contacts_a_suivre": 160,
+  "contacts_vus": 112,
+  "taux_suivi": 70.0,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "NYANKUNDE",
+  "zone_norm": "nyankunde",
+  "contacts_a_suivre": 138,
+  "contacts_vus": 121,
+  "taux_suivi": 87.7,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "RIMBA",
+  "zone_norm": "rimba",
+  "contacts_a_suivre": 138,
+  "contacts_vus": 138,
+  "taux_suivi": 100.0,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "ARIWARA",
+  "zone_norm": "ariwara",
+  "contacts_a_suivre": 124,
+  "contacts_vus": 124,
+  "taux_suivi": 100.0,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "Nia Nia",
+  "zone_norm": "niania",
+  "contacts_a_suivre": 114,
+  "contacts_vus": 86,
+  "taux_suivi": 75.4,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "DAMAS",
+  "zone_norm": "damas",
+  "contacts_a_suivre": 106,
+  "contacts_vus": 106,
+  "taux_suivi": 100.0,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "KOMANDA",
+  "zone_norm": "komanda",
+  "contacts_a_suivre": 98,
+  "contacts_vus": 79,
+  "taux_suivi": 80.6,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "ARU",
+  "zone_norm": "aru",
+  "contacts_a_suivre": 54,
+  "contacts_vus": 54,
+  "taux_suivi": 100.0,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Ituri",
+  "zone": "MAHAGI",
+  "zone_norm": "mahagi",
+  "contacts_a_suivre": 45,
+  "contacts_vus": 45,
+  "taux_suivi": 100.0,
+  "source": "PRESENTATION ITURI MVE 02 Décembre 2026.pptx, diapositive 9"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Alimbongo",
+  "zone_norm": "alimbongo",
+  "contacts_a_suivre": 44,
+  "contacts_vus": 36,
+  "taux_suivi": 81.8,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Beni",
+  "zone_norm": "beni",
+  "contacts_a_suivre": 6438,
+  "contacts_vus": 4139,
+  "taux_suivi": 64.3,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Biena",
+  "zone_norm": "biena",
+  "contacts_a_suivre": 249,
+  "contacts_vus": 226,
+  "taux_suivi": 90.8,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Butembo",
+  "zone_norm": "butembo",
+  "contacts_a_suivre": 519,
+  "contacts_vus": 436,
+  "taux_suivi": 84.0,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Kalunguta",
+  "zone_norm": "kalunguta",
+  "contacts_a_suivre": 1449,
+  "contacts_vus": 1274,
+  "taux_suivi": 87.9,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Katwa",
+  "zone_norm": "katwa",
+  "contacts_a_suivre": 2598,
+  "contacts_vus": 2143,
+  "taux_suivi": 82.5,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Kayna",
+  "zone_norm": "kayna",
+  "contacts_a_suivre": 287,
+  "contacts_vus": 0,
+  "taux_suivi": 0.0,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Kibirizi",
+  "zone_norm": "kibirizi",
+  "contacts_a_suivre": 131,
+  "contacts_vus": 131,
+  "taux_suivi": 100.0,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Kyondo",
+  "zone_norm": "kyondo",
+  "contacts_a_suivre": 364,
+  "contacts_vus": 363,
+  "taux_suivi": 99.7,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Lubero",
+  "zone_norm": "lubero",
+  "contacts_a_suivre": 136,
+  "contacts_vus": 111,
+  "taux_suivi": 81.6,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Mabalako",
+  "zone_norm": "mabalako",
+  "contacts_a_suivre": 1289,
+  "contacts_vus": 1223,
+  "taux_suivi": 94.9,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Masereka",
+  "zone_norm": "masereka",
+  "contacts_a_suivre": 455,
+  "contacts_vus": 455,
+  "taux_suivi": 100.0,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Musienene",
+  "zone_norm": "musienene",
+  "contacts_a_suivre": 491,
+  "contacts_vus": 454,
+  "taux_suivi": 92.5,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Mutwanga",
+  "zone_norm": "mutwanga",
+  "contacts_a_suivre": 1856,
+  "contacts_vus": 1264,
+  "taux_suivi": 68.1,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Oicha",
+  "zone_norm": "oicha",
+  "contacts_a_suivre": 1696,
+  "contacts_vus": 1427,
+  "taux_suivi": 84.1,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Nord-Kivu",
+  "zone": "Vuhovi",
+  "zone_norm": "vuhovi",
+  "contacts_a_suivre": 358,
+  "contacts_vus": 348,
+  "taux_suivi": 97.2,
+  "source": "NK SYNTHESE DU 0212-2026 VF OK (1) (1) (2) VF (1).pptx, diapositive 12"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Tshopo",
+  "zone": "Bafwasende",
+  "zone_norm": "bafwasende",
+  "contacts_a_suivre": 0,
+  "contacts_vus": 0,
+  "taux_suivi": null,
+  "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 14"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Tshopo",
+  "zone": "Kabondo",
+  "zone_norm": "kabondo",
+  "contacts_a_suivre": 216,
+  "contacts_vus": 184,
+  "taux_suivi": 85.2,
+  "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 14"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Tshopo",
+  "zone": "Makiso- Kis",
+  "zone_norm": "makisokis",
+  "contacts_a_suivre": 417,
+  "contacts_vus": 385,
+  "taux_suivi": 92.3,
+  "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 14"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Tshopo",
+  "zone": "Mangobo",
+  "zone_norm": "mangobo",
+  "contacts_a_suivre": 58,
+  "contacts_vus": 56,
+  "taux_suivi": 96.6,
+  "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 14"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Tshopo",
+  "zone": "Tshopo",
+  "zone_norm": "tshopo",
+  "contacts_a_suivre": 99,
+  "contacts_vus": 82,
+  "taux_suivi": 82.8,
+  "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 14"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Tshopo",
+  "zone": "Wanie-Rukula",
+  "zone_norm": "wanierukula",
+  "contacts_a_suivre": 0,
+  "contacts_vus": 0,
+  "taux_suivi": null,
+  "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 14"
+ },
+ {
+  "date": "2026-12-02",
+  "province": "Tshopo",
+  "zone": "Lubunga",
+  "zone_norm": "lubunga",
+  "contacts_a_suivre": 78,
+  "contacts_vus": 69,
+  "taux_suivi": 88.5,
+  "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 14"
  }
 ]

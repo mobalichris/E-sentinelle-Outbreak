@@ -2206,5 +2206,76 @@
   "jour_pec": null,
   "cumul_pec": 21,
   "extrait": "Cumul des guérisons de 21 et de 2 décès en CTE"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": null,
+  "cumul": 3474,
+  "jour": 23,
+  "extrait": "23 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 12,
+  "cumul_pec": null,
+  "extrait": "153 admissions, 117 sorties (12 guéris dont 8 à Oicha, 2 à Butembo, 1 à Katwa et 1 à Kyondo"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 7,
+  "cumul_pec": null,
+  "extrait": "occupation des lits de 34 % (43 % pour les suspects et 25 % pour les confirmés), 89 nouvelles admissions, 82 sorties (7 guéris, 59 non-cas, 2 sorties sans avis médical et 14 décès dont 5 confirmés)"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": 3,
+  "cumul_pec": null,
+  "extrait": "77 patients aux lits (36 confirmés et 41 suspects), 18 nouvelles admissions (17 suspects et 1 confirmé), 10 sorties (3 guéris et 7 non-cas) et 0 décès, avec un taux d'occupation global de 43 % (45 % pour"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": "Bas-Uélé",
+  "jour_resume": null,
+  "jour_pec": 0,
+  "cumul_pec": null,
+  "extrait": "s après analyses biologiques négatives (5 dans la ZS de Ganga et 4 dans la ZS de Viadana), 12 nouvelles admissions et 0 guéri ce jour (cumul: 8 guéris)"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": 1,
+  "cumul_pec": null,
+  "extrait": "17 patients pris en charge aux lits (7 confirmés et 10 suspects), 2 nouvelles admissions (suspects) et 4 sorties (1 guéri et 3 non-cas, 0 décès) ce jour"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": "Sud-Ubangi",
+  "jour_resume": null,
+  "jour_pec": 0,
+  "cumul_pec": null,
+  "extrait": "ts s'étant avérés non-cas: 2 à Zongo et 2 à Mbaya), aucun cas confirmé hospitalisé, 0 nouvelle admission, 0 sortie et 0 guéri ce jour (cumul: 1 guéri)"
+ },
+ {
+  "date": "2026-12-01",
+  "sitrep": 201,
+  "province": "Nord-Ubangi",
+  "jour_resume": null,
+  "jour_pec": 5,
+  "cumul_pec": 0,
+  "extrait": "2 nouveaux cas suspects admis (cumul de 12 cas suspects et 0 confirmé en isolement), et 0 sortie (0 guéri"
  }
 ]
