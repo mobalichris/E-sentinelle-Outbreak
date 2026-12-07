@@ -2134,5 +2134,61 @@
   "deaths": 56,
   "regle": "tableau par zone de santé",
   "source": "02_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 7"
+ },
+ {
+  "date": "2026-12-03",
+  "province": "Bas-Uélé",
+  "cases": 13,
+  "deaths": 4,
+  "regle": "carte « cumul des cas »",
+  "source": "2026_12_03 SITREP BAS_UELE.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-03",
+  "province": "Haut-Uélé",
+  "cases": 603,
+  "deaths": 261,
+  "regle": "carte « cumul des cas »",
+  "source": "SGI DPS HUE03122026VAA.pptx, diapositive 2"
+ },
+ {
+  "date": "2026-12-03",
+  "province": "Ituri",
+  "cases": 8396,
+  "deaths": 4318,
+  "regle": "carte « cumul des cas »",
+  "source": "PRESENTATION ITURI MVE 03 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-03",
+  "province": "Nord-Kivu",
+  "cases": 3620,
+  "deaths": 2162,
+  "regle": "carte « cumul des cas »",
+  "source": "NK SYNTHESE DU 03 12 2026 VF.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-03",
+  "province": "Nord-Ubangi",
+  "cases": 11,
+  "deaths": 2,
+  "regle": "carte « cumul des cas »",
+  "source": "Nord-Ubangi_Présentations_03 Decembre 2026.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-03",
+  "province": "Sud-Ubangi",
+  "cases": 2,
+  "deaths": 1,
+  "regle": "tableau par zone de santé",
+  "source": "PRESENTATION SU DU 03-12-2026.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-03",
+  "province": "Tshopo",
+  "cases": 119,
+  "deaths": 56,
+  "regle": "« cumul des cas : N »",
+  "source": "03_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 4"
  }
 ]

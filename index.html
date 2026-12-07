@@ -29,7 +29,7 @@ h1,h2,h3,h4{margin:0 0 6px;line-height:1.25}h2{font-size:20px}h3{font-size:16px}
 <script src="lib/d3.min.js"></script>
 <script>
 window.dash=(function(){
-  var IDS=['evolution','nk_zs','ituri_zs','provinces','national','pil_texte','pil_defi','pil_chiffres','pil_zones','points_saillants','defis','recos','sitrep_provinces','zs_cumul','pil_situation','dps_contenu','gueris','gueris_dps','chiffres_sitrep','contacts_zs','labo_dps'];
+  var IDS=['evolution','nk_zs','ituri_zs','provinces','national','pil_texte','pil_defi','pil_chiffres','pil_zones','points_saillants','defis','recos','sitrep_provinces','zs_cumul','pil_situation','dps_contenu','gueris','gueris_dps','chiffres_sitrep','contacts_zs','labo_dps','labo_zs'];
   var store={},draws={},calcs={},ready=false;
   function data(id){return store[id]||{status:'loading'}}
   function run(name){var fn=draws[name];if(!fn)return;
@@ -409,11 +409,13 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       <li>Nouvelles zones : une zone de santé nouvellement touchée, ou un nouveau cas après plus de 21 jours sans cas. Une ligne ajoutée au tableau d'une DPS sous le nom d'une zone déjà touchée d'une autre province n'est pas comptée comme nouvelle zone.</li>
       <li>Létalité : létalité de la fenêtre supérieure d'au moins 5 points à la létalité cumulée, ou une zone d'au moins 20 cas à 70 % ou plus.</li>
       <li>Suivi des contacts : taux sous 80 % (cible 95 %), pour la sélection ou pour une province d'au moins 100 contacts.</li>
-      <li>Écarts SitRep / DPS : au moins 100 cas et décès d'écart au total.</li>
+      <li>Écarts SitRep / DPS : au moins 100 cas et décès d'écart au total, au jour choisi ; si ce jour n'a pas de SitRep ou pas de présentation, au dernier jour de la fenêtre où les deux sont lus.</li>
+      <li>Zones sans nouveau cas (jamais prioritaire) : d'après la date du dernier cas donnée par la DPS ; quand la DPS ne la donne pas, d'après le dernier jour où le cumul de la zone a augmenté dans ses tableaux, ce qui donne une durée minimale.</li>
       <li>Rapports manquants : pas de SitRep pour le jour choisi, ou une DPS présente moins de 6 jours sur 10.</li>
       <li>Défis qui reviennent : au moins 10 défis répétés 3 jours ou plus sans solution proposée.</li>
       <li>Thèmes tirés des défis (intrants, PCI, CTE, résistances…) : les 4 thèmes les plus souvent signalés, s'ils figurent dans au moins 60 % des présentations, et chez au moins 3 DPS quand toutes les provinces sont affichées.</li>
-      <li>Les repères chiffrés (alertes, lits, EDS, prestataires infectés, vaccination) viennent du dernier SitRep de la fenêtre qui les donne ; les zones de santé où le suivi des contacts décroche, de la dernière présentation de chaque DPS dans la fenêtre.</li>
+      <li>Les repères chiffrés (alertes, hospitalisés, lits, laboratoire, EDS, prestataires infectés, vaccination) viennent du dernier SitRep de la fenêtre qui les donne ; les zones de santé où le suivi des contacts décroche, de la dernière présentation de chaque DPS dans la fenêtre ; la positivité du laboratoire, des présentations des DPS de la fenêtre (positifs sur échantillons analysés, au moins 20 analysés).</li>
+      <li>Recul : pour la transmission et la létalité, les fenêtres précédentes de même durée sont rappelées quand les SitRep les couvrent.</li>
     </ul>
   </details>
 </section>
@@ -883,8 +885,35 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
   function pilChiffres(c){return PCS.rows}
   // zones de santé : surveillance = présentations des DPS (contacts_zs, zs_cumul), dernière de chaque DPS jusqu'au jour choisi ;
   // autres piliers : saisie manuelle (17 novembre)
-  function pilZones(z){return (S.pilier==='surveillance'&&PZS.length?PZS:z.filter(function(r){return r.pilier===S.pilier})).filter(function(r){return !S.prov||r.province===S.prov})}
-  var PZS=[];
+  function pilZones(z){return (S.pilier==='laboratoire'?PZL:(S.pilier==='surveillance'&&PZS.length?PZS:z.filter(function(r){return r.pilier===S.pilier}))).filter(function(r){return !S.prov||r.province===S.prov})}
+  var PZS=[],PZL=[];
+  // laboratoire : tableau par zone de santé de la dernière présentation de chaque DPS qui en donne un (labo_zs)
+  function labZones(lz){var D=SIT.date,out=[];
+    ORDER.forEach(function(p){var d=null;lz.forEach(function(r){if(r.province===p&&r.date<=D&&(!d||r.date>d))d=r.date});
+      if(d)out.push({p:p,d:d,rows:lz.filter(function(r){return r.province===p&&r.date===d})})});return out}
+  function labZoneNom(r){var z=String(r.zone||'');if(z===z.toUpperCase()||z===z.toLowerCase())z=z.toLowerCase().replace(/(^|[\s-])([a-zà-ÿ])/g,function(m,a,b){return a+b.toUpperCase()});return z+(r.origine?' ('+r.origine+')':'')}
+  function labZonesInd(lz){var out=[],vu={};
+    labZones(lz).forEach(function(g){var suf=g.d===SIT.date?'':' · '+fmtJ(g.d);
+      g.rows.forEach(function(r){[['Échantillons reçus',r.recus],['Échantillons analysés',r.analyses],['Résultats positifs',r.positifs]].forEach(function(x){if(x[1]==null)return;
+        var zn=labZoneNom(r)+suf,k=g.p+'|'+zn+'|'+x[0];
+        if(vu[k])vu[k].valeur+=x[1];else out.push(vu[k]={pilier:'laboratoire',province:g.p,zone:zn,indicateur:x[0],valeur:x[1]})})})});
+    return out}
+  function labZonesTable(el,lz,ev){var D=SIT.date,gs=labZones(lz).filter(function(g){return !S.prov||g.p===S.prov});
+    if(S.prov&&!gs.length){msg(el,'Aucune présentation de la DPS '+S.prov+' lue jusqu’au '+jour(D)+' ne donne de tableau du laboratoire par zone de santé.');return}
+    var vide=function(t){var d=document.createElement('div');d.style.cssText='color:var(--color-fg-muted);font-size:13.5px;padding-top:6px';d.textContent=t;return {full:d}};
+    var nd={t:'—',tip:'non donné dans le tableau de la DPS'},groups=[];
+    ORDER.forEach(function(p){if(S.prov&&p!==S.prov)return;var g=gs.find(function(x){return x.p===p});
+      if(!g){if(ev.some(function(r){return r.province===p&&r.date<=D}))groups.push({title:p,rows:[vide('Aucune présentation de cette DPS lue jusqu’au '+jour(D)+' ne donne de tableau du laboratoire par zone de santé.')]});return}
+      var r0=g.rows[0],rows=g.rows.map(function(r){var pv=r.positifs!=null&&r.analyses>0?pct(100*r.positifs/r.analyses)+' ('+nf(r.positifs)+' sur '+nf(r.analyses)+')':nd;
+        return [{t:labZoneNom(r),tip:r.regle},r.recus==null?nd:nf(r.recus),r.analyses==null?nd:nf(r.analyses),r.positifs==null?nd:nf(r.positifs),pv]});
+      var tot=function(k){return g.rows.every(function(r){return r[k]!=null})?nf(d3.sum(g.rows,function(r){return r[k]})):nd};
+      if(g.rows.length>1){var b=function(t){var e=document.createElement('strong');e.textContent=t;return e};rows.push([b('Total des zones'),tot('recus'),tot('analyses'),tot('positifs'),''])}
+      if(r0.remarque)rows.push(vide('À vérifier : '+r0.remarque+'.'));
+      groups.push({title:p+' · présentation du '+jour(g.d)+(g.d<D?' (dernière qui donne le détail par zone)':'')+(r0.a_verifier&&!r0.remarque?' (à vérifier)':''),
+        src:uniq(String(r0.source||'').split(' ; ').map(srcDiapo)).join(', '),rows:rows})});
+    if(!groups.length){msg(el,'Aucune présentation lue jusqu’au '+jour(D)+' ne donne de tableau du laboratoire par zone de santé.');return}
+    var R='text-align:right';
+    el.replaceChildren(psTable([['Zone de santé','30%'],['Échantillons reçus','16%',R],['Analysés','15%',R],['Positifs','14%',R],['Positivité','25%',R]],groups))}
   function zonesAuto(cz,zs){var out=[],D=SIT.date,der=function(rows,p){var d=null;rows.forEach(function(r){if(r.province===p&&r.date<=D&&(!d||r.date>d))d=r.date});return d};
     ORDER.forEach(function(p){var dc=der(cz,p),dz=der(zs,p);
       if(dc)cz.forEach(function(r){if(r.province!==p||r.date!==dc)return;
@@ -1071,18 +1100,20 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       return {title:r.province+' · '+r.rubrique+' ('+fmtJ(r.date)+')',src:srcDiapo(r.source),
         rows:it.map(function(t){return [String(++n),t]}).concat((r.tableaux||[]).map(function(t){return {full:contenuTable(t)}}))}}).filter(function(g){return g.rows.length})));
   });
-  dr('pil_ztab',['pil_zones','contacts_zs','zs_cumul'],function(el,z,cz,zs){PZS=zonesAuto(cz,zs);var hz=document.getElementById('pil-h-zones');if(hz)hz.textContent='Zones de santé'+(S.pilier==='surveillance'&&PZS.length?' (présentations des DPS, dernière avant le '+jour(SIT.date)+')':(pilZones(z).length?' (saisie manuelle, 17 novembre)':''));
+  dr('pil_ztab',['pil_zones','contacts_zs','zs_cumul','labo_zs','evolution'],function(el,z,cz,zs,lz,ev){PZS=zonesAuto(cz,zs);PZL=labZonesInd(lz);var hz=document.getElementById('pil-h-zones');
+    if(S.pilier==='laboratoire'){if(hz)hz.textContent='Zones de santé : échantillons du laboratoire (présentations des DPS)';labZonesTable(el,lz,ev);return}
+    if(hz)hz.textContent='Zones de santé'+(S.pilier==='surveillance'&&PZS.length?' (présentations des DPS, dernière avant le '+jour(SIT.date)+')':(pilZones(z).length?' (saisie manuelle, 17 novembre)':''));
     var rows=pilZones(z);
     if(!rows.length){msg(el,'Le SitRep ne donne pas de chiffres par zone de santé pour ce pilier'+(S.prov?' et cette province':'')+'. Ils sont à extraire des présentations provinciales.');return}
     var multi=uniq(rows.map(function(r){return r.province})).length>1;
     rows=rows.slice().sort(function(a,b){return provRank(a.province)-provRank(b.province)});
     pivot(el,rows,function(r){return multi?r.zone+' ('+r.province+')':r.zone},'Zone de santé');
   });
-  dr('pil_zind',['pil_zones','contacts_zs','zs_cumul'],function(sel,z,cz,zs){PZS=zonesAuto(cz,zs);
+  dr('pil_zind',['pil_zones','contacts_zs','zs_cumul','labo_zs'],function(sel,z,cz,zs,lz){PZS=zonesAuto(cz,zs);PZL=labZonesInd(lz);
     var opts=uniq(pilZones(z).map(function(r){return r.indicateur}));
     S.zind=fillSelect(sel,opts,S.zind,function(v){S.zind=v;dash.draw('pil_zchart')});
   });
-  dr('pil_zchart',['pil_zones','contacts_zs','zs_cumul'],function(el,z,cz,zs){PZS=zonesAuto(cz,zs);
+  dr('pil_zchart',['pil_zones','contacts_zs','zs_cumul','labo_zs'],function(el,z,cz,zs,lz){PZS=zonesAuto(cz,zs);PZL=labZonesInd(lz);
     if(!S.zind||!pilZones(z).some(function(r){return r.indicateur===S.zind})){var f1=pilZones(z)[0];S.zind=f1?f1.indicateur:''}
     var rows=pilZones(z).filter(function(r){return r.indicateur===S.zind});
     if(!rows.length){msg(el,'Aucun indicateur à comparer par zone pour cette sélection.');return}
@@ -1823,13 +1854,13 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     items.filter(function(i){return i.t.length>=30}).sort(function(a,b){return d3.descending(a.date,b.date)||note(a)-note(b)}).forEach(function(i){var k=anCle(i.t);if(out.length>=n||vu[i.prov]||vu[k])return;vu[i.prov]=vu[k]=1;out.push(i)});return out}
   function anZones(X,liste){return anTheme(X,new RegExp(liste.map(function(x){return x.z.replace(/[^A-Za-zÀ-ÿ0-9 \-]/g,'.')}).join('|'),'i'))}
 
-  function anBuild(nat,sp,evo,zs,ps,defis,pv,chif0,nkz,itz,chs,czs){
+  function anBuild(nat,sp,evo,zs,ps,defis,pv,chif0,nkz,itz,chs,czs,lab){
     var W=anWin(),P=SIT.prov,D=SIT.date,A=[],X=anTextes(ps,defis,W,P),TH={};
     Object.keys(AN_TH).forEach(function(k){TH[k]=anTheme(X,AN_TH[k])});
     var inW=function(r){return r.date>=W.a&&r.date<=W.b},inP=function(r){return r.date>=W.pa&&r.date<=W.pb},mine=function(r){return !P||r.province===P};
     // repères chiffrés (27/11) : dernier SitRep de la fenêtre qui donne chaque pilier (chiffres_sitrep ; le 17 novembre, saisie manuelle à défaut)
     var CP={},cpd=function(k){if(!CP[k])CP[k]=chifPil(chs,chif0,k,W.b,W.a);return CP[k]},
-        chif=['surveillance','pci','eds','prise-en-charge','vaccination'].reduce(function(a,k){return a.concat(cpd(k).rows)},[]),
+        chif=['surveillance','pci','eds','prise-en-charge','vaccination','laboratoire'].reduce(function(a,k){return a.concat(cpd(k).rows)},[]),
         rep17=chif.length>0,somme=function(k){var m={alertes:['surveillance','Alertes reçues'],alertes_validees:['surveillance','Alertes validées'],alertes_deces_validees:['surveillance','Alertes validées de personnes décédées'],
           ppl_infectes:['pci','Professionnels de première ligne infectés (cumul)'],eds_alertes:['eds',"Alertes d'enterrement"],eds_realises:['eds','Enterrements réalisés']}[k];
           return d3.sum(chif.filter(function(r){return r.pilier===m[0]&&r.indicateur===m[1]&&mine(r)&&r.valeur!=null}),function(r){return r.valeur})},
@@ -1874,6 +1905,9 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       if(!P&&jp){var by=d3.rollups(cw,function(g){return d3.sum(g,function(r){return r.nouveaux_cas})/jw},function(r){return r.province}).map(function(e){return {p:e[0],m:e[1],d:e[1]-d3.sum(cp.filter(function(r){return r.province===e[0]}),function(r){return r.nouveaux_cas})/jp}});
         var up=by.filter(function(x){return x.d>=1}).sort(function(a,b){return b.d-a.d}).slice(0,2),dn=by.filter(function(x){return x.d<=-1}).sort(function(a,b){return a.d-b.d}).slice(0,2),f=function(x){return x.p+' ('+nf1(x.m)+' par jour, '+(x.d>0?'+':'')+nf1(x.d)+')'};
         if(up.length)o.c+=' En hausse : '+up.map(f).join(', ')+'.';if(dn.length)o.c+=' En baisse : '+dn.map(f).join(', ')+'.'}
+      // recul (06/12) : moyennes par jour des fenêtres précédentes de même durée, de la plus ancienne à la fenêtre en cours
+      var hist=[];for(var kh=4;kh>=1;kh--){(function(ha,hb){var hr=sp.filter(mine).filter(function(r){return r.date>=ha&&r.date<=hb}),hj=uniq(hr.map(function(r){return r.date})).length;if(hj)hist.push(d3.sum(hr,function(r){return r.nouveaux_cas})/hj)})(jMoinsN(W.a,kh*W.n),jMoinsN(W.a,(kh-1)*W.n+1))}
+      if(hist.length>=3&&d3.max(hist.concat([mw]))>0)o.c+=' Les '+(hist.length+1)+' dernières fenêtres de '+plur(W.n,'jour')+', par jour : '+hist.map(nf1).join(' ; ')+' puis '+nf1(mw)+(mw<d3.min(hist)?' (la plus basse)':mw>d3.max(hist)?' (la plus haute)':'')+'.';
       if(nw>=20&&v!=null&&v>=10){o.lvl='p';o.pq='moyenne par jour en hausse de '+Math.round(v)+' %'}
       add(o)})();
 
@@ -1910,14 +1944,32 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       if(neuves.length||rech.length){o.lvl='p';o.pq=neuves.length?'nouvelle zone de santé touchée':'nouveau cas après plus de 21 jours sans cas';o.th=anZones(X,neuves.concat(rech));o.zones=true}
       add(o)})();
 
-    // 4. zones sans nouveau cas
+    // 4. zones sans nouveau cas (06/12 : toutes les provinces ; sans date du dernier cas, dernier jour où le cumul de la zone a augmenté)
     (function(){
       var o={id:'sans-cas',dom:'Transmission',poids:40,th:null,t:'Quelles zones approchent de la fin de transmission ?',q:'Combien de zones n\'ont plus de cas depuis 21 jours, depuis 42 jours ?',
         a:'Garder la recherche active et la remontée des alertes pendant 42 jours après le dernier cas avant d\'alléger le dispositif.',w:'« Sans cas » ne vaut que si les alertes continuent de remonter : vérifier le nombre d\'alertes de ces zones.'};
-      var G=Z.filter(function(x){return x.der&&x.cas>0}).map(function(x){return Object.assign({j:Math.round((Date.parse(x.d0)-Date.parse(x.der))/864e5)},x)});
-      if(!G.length){o.lvl='m';o.c='Les tableaux lus ne donnent pas la date du dernier cas par zone de santé'+(P?' pour '+P:'')+'.';return add(o)}
-      var a=G.filter(function(x){return x.j>=42}),b=G.filter(function(x){return x.j>=21&&x.j<42}).sort(function(x,y){return y.j-x.j}),c=G.filter(function(x){return x.j<21});
-      o.c='Sur '+plur(G.length,'zone')+' touchée'+(G.length>1?'s':'')+' dont la date du dernier cas est donnée ('+uniq(G.map(function(x){return x.p})).join(', ')+') : '+c.length+' avec un cas dans les 21 derniers jours, '+b.length+' entre 21 et 41 jours sans cas'+(b.length?' ('+b.slice(0,5).map(function(x){return x.z+' '+x.j+' j'}).join(', ')+')':'')+', '+a.length+' à 42 jours ou plus'+(a.length?' ('+a.slice(0,4).map(function(x){return x.z}).join(', ')+(a.length>4?'…':'')+')':'')+'.';
+      var parP={},serie=function(p){if(parP[p])return parP[p];
+        var rows=zs.filter(function(r){return r.province===p&&r.date<=D&&r.cas!=null}),K={},al={},S={};
+        zsLe(zs,p,D).forEach(function(r){K[zKey(r.zone)]=1});
+        uniq(rows.map(function(r){return zKey(r.zone)})).forEach(function(k){if(K[k])return;var c=Object.keys(K).filter(function(q){return q.slice(0,3)===k.slice(0,3)&&Math.abs(q.length-k.length)<=2});if(c.length===1)al[k]=c[0]});
+        rows.forEach(function(r){var k=zKey(r.zone);k=al[k]||k;if(!K[k])return;var m=S[k]=S[k]||{};m[r.date]=Math.max(r.cas,m[r.date]||0)});
+        return parP[p]=S};
+      var G=[],court=[];
+      Z.filter(function(x){return x.cas>0}).forEach(function(x){
+        if(x.der){G.push(Object.assign({j:Math.round((Date.parse(x.d0)-Date.parse(x.der))/864e5),src:'dps'},x));return}
+        var m=serie(x.p)[zKey(x.z)]||{},ds=Object.keys(m).sort(),up=null;
+        for(var i=1;i<ds.length;i++)if(m[ds[i]]>m[ds[i-1]])up=ds[i];
+        var depuis=up||ds[0],jj=depuis?Math.round((Date.parse(x.d0)-Date.parse(depuis))/864e5):0;
+        if(!up&&jj<21){court.push(x);return}   // pas assez de tableaux pour le dire
+        G.push(Object.assign({j:jj,src:'serie'},x))});
+      if(!G.length){o.lvl='m';o.c='Ni date du dernier cas ni suite de tableaux par zone de santé pour le dire'+(P?' pour '+P:'')+'.';return add(o)}
+      var a=G.filter(function(x){return x.j>=42}).sort(function(x,y){return y.j-x.j}),b=G.filter(function(x){return x.j>=21&&x.j<42}).sort(function(x,y){return y.j-x.j}),c=G.filter(function(x){return x.j<21});
+      o.c='Sur '+plur(G.length,'zone')+' touchée'+(G.length>1?'s':'')+' : '+c.length+' avec un nouveau cas dans les 21 derniers jours, '+b.length+' entre 21 et 41 jours sans nouveau cas'+(b.length?' ('+b.slice(0,6).map(function(x){return nomZ(x)+' '+x.j+' j'}).join(', ')+(b.length>6?'…':'')+')':'')+', '+a.length+' à 42 jours ou plus'+(a.length?' ('+a.slice(0,6).map(nomZ).join(', ')+(a.length>6?'…':'')+')':'')+'.';
+      if(!P){var finies=uniq(G.map(function(x){return x.p})).filter(function(p){return G.filter(function(x){return x.p===p}).every(function(x){return x.j>=42})&&!court.some(function(x){return x.p===p})});
+        if(finies.length)o.c+=' Provinces dont toutes les zones touchées sont à 42 jours ou plus : '+finies.join(', ')+'.'}
+      var est=uniq(G.filter(function(x){return x.src==='serie'}).map(function(x){return x.p}));
+      if(est.length)o.c+=' '+est.join(', ')+' : pas de date du dernier cas dans le tableau de la DPS ; durée comptée depuis le dernier jour où le cumul de la zone a augmenté (durée minimale).';
+      if(court.length)o.c+=' Pas assez de tableaux pour le dire pour '+plur(court.length,'zone')+' ('+uniq(court.map(function(x){return x.p})).join(', ')+').';
       add(o)})();
 
     // 5. létalité
@@ -1929,11 +1981,15 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
         if(l){cum={c:l.cas,d:l.deces,date:l.date};if(b0&&l.date>=W.a)rec={c:l.cas-b0.cas,d:l.deces-b0.deces}}}
       else{var ns=nat.filter(function(r){return r.date<=D}),ln=ns[ns.length-1],nw=nat.filter(inW);
         if(ln)cum={c:ln.cas_cumul,d:ln.deces_cumul,date:ln.date};if(nw.length)rec={c:d3.sum(nw,function(r){return r.nouveaux_cas}),d:d3.sum(nw,function(r){return r.nouveaux_deces||0})}}
+      // recul (06/12) : létalité des 3 fenêtres précédentes de même durée (au moins 20 cas chacune)
+      var lw=function(wa,wb){if(P){var q=sp.filter(function(r){return r.province===P&&r.date<=wb}).sort(function(x,y){return d3.ascending(x.date,y.date)}),e=q[q.length-1],s0=q.filter(function(r){return r.date<wa}).pop();return e&&s0&&e.date>=wa?{c:e.cas-s0.cas,d:e.deces-s0.deces}:null}
+        var q2=nat.filter(function(r){return r.date>=wa&&r.date<=wb});return q2.length?{c:d3.sum(q2,function(r){return r.nouveaux_cas}),d:d3.sum(q2,function(r){return r.nouveaux_deces||0})}:null};
+      var lh=[];for(var kl=3;kl>=1;kl--){var hl=lw(jMoinsN(W.a,kl*W.n),jMoinsN(W.a,(kl-1)*W.n+1));if(hl&&hl.c>=20&&hl.d>=0&&hl.d<=hl.c)lh.push(100*hl.d/hl.c)}
       var zz=Z.filter(function(x){return x.cas>=20}).map(function(x){return Object.assign({l:100*x.dc/x.cas},x)}).sort(function(a,b){return b.l-a.l}),haut=zz.filter(function(x){return x.l>=70});
       if(!cum&&!zz.length){o.lvl='m';o.c='Ni SitRep ni tableau par zone de santé lus jusqu\'au '+jour(D)+(P?' pour '+P:'')+'.';return add(o)}
       var lc=cum&&cum.c?100*cum.d/cum.c:null,lr=rec&&rec.c>=20?100*rec.d/rec.c:null;
       o.c=(cum?'Létalité cumulée : '+pct(lc)+' ('+nf(cum.d)+' décès sur '+nf(cum.c)+' cas, SitRep du '+jour(cum.date)+')'+(cum.c<20?', sur moins de 20 cas : peu fiable':'')+'.':'')
-        +(rec?(lr!=null?' Sur la fenêtre : '+nf(rec.d)+' décès pour '+nf(rec.c)+' nouveaux cas, soit '+pct(lr)+'.':' Sur la fenêtre : '+nf(rec.d)+' décès pour '+nf(rec.c)+' nouveaux cas, trop peu pour un taux.'):'')
+        +(rec?(lr!=null?' Sur la fenêtre : '+nf(rec.d)+' décès pour '+nf(rec.c)+' nouveaux cas, soit '+pct(lr)+'.'+(lh.length>=2?' Fenêtres précédentes : '+lh.map(function(x){return pct(x)}).join(' ; ')+(lr>d3.max(lh)?' : la fenêtre en cours est la plus haute':'')+'.':''):' Sur la fenêtre : '+nf(rec.d)+' décès pour '+nf(rec.c)+' nouveaux cas, trop peu pour un taux.'):'')
         +(zz.length?' Zones d\'au moins 20 cas les plus touchées : '+zz.slice(0,3).map(function(x){return nomZ(x)+' '+pct(x.l)}).join(', ')+'.':'');
       if(lr!=null&&lc!=null&&lr>=lc+5){o.lvl='p';o.pq='létalité de la fenêtre supérieure de '+Math.round(lr-lc)+' points à la létalité cumulée'}
       else if(haut.length){o.lvl='p';o.pq=plur(haut.length,'zone')+' d\'au moins 20 cas à 70 % ou plus'}
@@ -1967,11 +2023,21 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       {id:'alertes',dom:'Surveillance',k:'alertes',pil:'surveillance',t:'Les alertes remontent-elles, et assez tôt ?',q:'La surveillance capte-t-elle les malades avant leur décès dans la communauté ?',
         a:'Suivre par zone le nombre d\'alertes attendues et reçues, et la part des cas confirmés détectés après leur décès.',w:'Biais de survie et d\'indication : les cas graves sont signalés et isolés plus vite.',
         rep:function(){var al=somme('alertes'),va=somme('alertes_validees'),dv=somme('alertes_deces_validees');return al?{c:nf(al)+' alertes reçues, '+nf(va)+' validées ('+pct(100*va/al)+')'+(va?', dont '+nf(dv)+' concernent des personnes décédées ('+pct(100*dv/va)+')':''),p:va>=10&&100*dv/va>=25?auJ('surveillance')+', '+pc0(100*dv/va)+' des alertes validées concernent des personnes décédées':''}:null}},
-      {id:'labo',dom:'Surveillance',k:'labo',t:'Le laboratoire suit-il le rythme ?',q:'Les prélèvements, le transport des échantillons et le rendu des résultats freinent-ils la riposte ?',
-        a:'Mesurer le délai entre prélèvement et résultat, par laboratoire et par zone d\'origine.',w:'Un résultat tardif retarde aussi la sortie des non-cas et engorge les CTE.'},
+      {id:'labo',dom:'Surveillance',k:'labo',pil:'laboratoire',t:'Le laboratoire suit-il le rythme ?',q:'Les prélèvements, le transport des échantillons et le rendu des résultats freinent-ils la riposte ?',
+        a:'Mesurer le délai entre prélèvement et résultat, par laboratoire et par zone d\'origine.',w:'Un résultat tardif retarde aussi la sortie des non-cas et engorge les CTE.',
+        rep:function(){var r=chif.filter(function(x){return x.pilier==='laboratoire'&&/chantillons re[çc]us ou analys/i.test(x.indicateur)&&x.valeur!=null&&mine(x)}).sort(function(a,b){return b.valeur-a.valeur});return r.length?{c:nf(d3.sum(r,function(x){return x.valeur}))+' échantillons reçus ou analysés ('+r.map(function(x){return x.province+' '+nf(x.valeur)}).join(', ')+')',p:''}:null},
+        dps:function(){var L=(lab||[]).filter(function(r){return inW(r)&&mine(r)&&!r.a_verifier&&r.analyses>0&&r.positifs!=null});if(!L.length)return '';
+          var by=d3.rollups(L,function(g){var rr=g.filter(function(r){return r.recus!=null}),nn=g.filter(function(r){return r.nouveaux_testes>0&&r.nouveaux_positifs!=null});
+            return {an:d3.sum(g,function(r){return r.analyses}),po:d3.sum(g,function(r){return r.positifs}),bk:d3.sum(rr,function(r){return Math.max(0,r.recus-r.analyses)}),nt:d3.sum(nn,function(r){return r.nouveaux_testes}),np:d3.sum(nn,function(r){return r.nouveaux_positifs})}},function(r){return r.province})
+            .map(function(e){return Object.assign({p:e[0]},e[1])}).filter(function(x){return x.an>=20}).sort(function(a,b){return b.an-a.an}).slice(0,4);
+          if(!by.length)return '';var dts=L.map(function(r){return r.date}).sort();
+          return 'D\'après les présentations des DPS '+du(dts[0],dts[dts.length-1])+' : '+by.map(function(x){return x.p+' '+pct(100*x.po/x.an)+' de positifs sur '+nf(x.an)+' échantillons analysés'+(x.nt>=20?' ('+pct(100*x.np/x.nt)+' sur les nouveaux prélèvements)':'')+(x.bk>0?', '+nf(x.bk)+' reçus mais pas analysés le jour même':'')}).join(' ; ')+'.'}},
       {id:'cte',dom:PP,k:'cte',pil:'prise-en-charge',t:'Les CTE ont-ils la capacité d\'accueil ?',q:'Où les lits manquent-ils, et où les malades arrivent-ils dans un état critique ?',
         a:'Relever chaque jour les lits occupés et disponibles par CTE, et le délai d\'admission.',w:'Un taux d\'occupation dépend du nombre de lits déclarés, qui change d\'un jour à l\'autre.',
-        rep:function(){var r=chif.filter(function(x){return x.pilier==='prise-en-charge'&&/Occupation/.test(x.indicateur)&&x.valeur!=null&&mine(x)}).sort(function(a,b){return b.valeur-a.valeur});return r.length?{c:'occupation des lits la plus haute : '+r.slice(0,2).map(function(x){return x.province+' '+pct(x.valeur)}).join(', '),p:r[0].valeur>100?auJ('prise-en-charge')+', lits occupés à plus de 100 % ('+r[0].province+')':''}:null}},
+        rep:function(){var r=chif.filter(function(x){return x.pilier==='prise-en-charge'&&/Occupation/.test(x.indicateur)&&x.valeur!=null&&mine(x)}).sort(function(a,b){return b.valeur-a.valeur});var h=chif.filter(function(x){return x.pilier==='prise-en-charge'&&x.indicateur==='Patients hospitalisés'&&x.valeur!=null&&mine(x)}).sort(function(a,b){return b.valeur-a.valeur}),part=[];
+          if(h.length)part.push('patients hospitalisés : '+h.map(function(x){return x.province+' '+nf(x.valeur)}).join(', '));   // pas de total : toutes les provinces ne sont pas données chaque jour
+          if(r.length)part.push('occupation des lits la plus haute : '+r.slice(0,2).map(function(x){return x.province+' '+pct(x.valeur)}).join(', '));
+          return part.length?{c:part.join(' ; '),p:r.length&&r[0].valeur>100?auJ('prise-en-charge')+', lits occupés à plus de 100 % ('+r[0].province+')':''}:null}},
       {id:'pci',dom:PP,k:'pci',pil:'pci',t:'Les structures de soins protègent-elles soignants et patients ?',q:'Où manquent le triage, l\'eau et les intrants PCI, et combien de prestataires sont infectés ?',
         a:'Croiser les scores PCI des structures avec les infections de prestataires, structure par structure.',w:'Une structure non évaluée n\'est pas une structure conforme.',
         rep:function(){var n=somme('ppl_infectes');return n?{c:nf(n)+' prestataires de première ligne infectés (cumul)',p:''}:null}},
@@ -1996,6 +2062,7 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
         :(th.p.length?'Pas signalé comme défi '+du(W.a,W.b)+' ; cité '+nf(th.p.length)+' fois dans les points saillants.':'Rien dans les défis ni les points saillants '+du(W.a,W.b)+'.');
       if(r)o.c+=' Repère ('+(d.pil&&cpd(d.pil).date?chifLib(cpd(d.pil)):'SitRep')+') : '+r.c+'.';
       if(r&&r.p){o.lvl='p';o.pq=r.p}
+      if(d.dps){var sd=d.dps();if(sd)o.c+=' '+sd}
       if(!th.d.length&&!th.p.length&&!r)o.lvl='m';
       return o});
     TXT.filter(function(o){return o.th.freq>=60&&(P?o.th.pj>=3:o.th.provs.length>=3)}).sort(function(a,b){return b.th.freq-a.th.freq||b.th.d.length-a.th.d.length}).slice(0,4)
@@ -2006,11 +2073,16 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     (function(){
       var o={id:'ecarts',dom:'Données et pilotage',poids:70,th:TH.harmon,t:'Le SitRep et les DPS comptent-ils la même chose ?',q:'Où les cumuls de cas et de décès divergent-ils, et de combien ?',
         a:'Rapprocher les listes de cas des DPS et du niveau national, zone par zone, en commençant par les décès.',w:'Décès non encore attribués à une zone, changements de définition de cas, rattrapages.'};
-      var E=ecarts(sp,evo,pv,P),R=E.rows;
+      var E=ecarts(sp,evo,pv,P),R=E.rows,Dc=D,motif='';
+      if(!E.meta.sitrep||!R.length){
+        var cand=uniq(sp.filter(function(r){return r.date>=W.a&&r.date<D&&mine(r)}).map(function(r){return r.date})).filter(function(d){return evo.some(function(x){return x.date===d&&x.cases!=null&&mine(x)})}).sort(),d2=cand[cand.length-1];
+        if(d2){var sv=[SIT.date,SIT.from],per=RNG();
+          try{SIT.date=d2;if(!per)SIT.from=d2;var E2=ecarts(sp,evo,pv,P);if(E2.meta.sitrep&&E2.rows.length){motif='Pas de '+(E.meta.sitrep?'présentation lue':'SitRep lu')+' le '+jour(D)+' : comparaison au '+jour(d2)+', dernier jour où les deux sont lus. ';E=E2;R=E2.rows;Dc=d2}}
+          finally{SIT.date=sv[0];SIT.from=sv[1]}}}
       if(!E.meta.sitrep){o.lvl='m';o.c='Aucun SitRep lu pour le '+jour(D)+' : pas de comparaison possible.';return add(o)}
       if(!R.length){o.lvl='m';o.c='Aucun cumul de DPS à comparer au SitRep n° '+E.meta.sitrep+' du '+jour(D)+(P?' pour '+P:'')+'.';return add(o)}
       var ec=d3.sum(R,function(r){return Math.abs(r.e_cas)}),ed=d3.sum(R,function(r){return Math.abs(r.e_dc||0)}),tot=function(r){return Math.abs(r.e_cas)+Math.abs(r.e_dc||0)},gros=R.filter(tot).sort(function(a,b){return tot(b)-tot(a)}).slice(0,3);
-      o.c='Au '+jour(D)+', '+plur(R.length,'province')+' comparée'+(R.length>1?'s':'')+' au SitRep n° '+E.meta.sitrep+' : '+nf(ec)+' cas et '+nf(ed)+' décès d\'écart au total.'+(gros.length?' Plus grands écarts (DPS moins SitRep) : '+gros.map(function(r){return r.province+' '+sgn(r.e_cas)+' cas'+(r.e_dc!=null?', '+sgn(r.e_dc)+' décès':'')}).join(' ; ')+'.':' Aucun écart.');
+      o.c=motif+'Au '+jour(Dc)+', '+plur(R.length,'province')+' comparée'+(R.length>1?'s':'')+' au SitRep n° '+E.meta.sitrep+' : '+nf(ec)+' cas et '+nf(ed)+' décès d\'écart au total.'+(gros.length?' Plus grands écarts (DPS moins SitRep) : '+gros.map(function(r){return r.province+' '+sgn(r.e_cas)+' cas'+(r.e_dc!=null?', '+sgn(r.e_dc)+' décès':'')}).join(' ; ')+'.':' Aucun écart.');
       if(ec+ed>=100){o.lvl='p';o.pq=nf(ec+ed)+' cas et décès d\'écart au total'}
       add(o)})();
 
@@ -2023,8 +2095,10 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       var srJ=uniq(nat.filter(inW).map(function(r){return r.date})),srM=jours.filter(function(d){return srJ.indexOf(d)<0});
       var etat=(P?[P]:ORDER.slice(0,7)).map(function(p){var L=lu[p]||{},C=cu[p]||{};return {p:p,n:Object.keys(L).length,m:jours.filter(function(d){return !L[d]}),sc:Object.keys(L).filter(function(d){return !C[d]})}});
       var abs=etat.filter(function(e){return e.m.length}),faibles=etat.filter(function(e){return e.n<0.6*W.n}),img=etat.filter(function(e){return e.sc.length}),liste=function(a){return a.length>4?plur(a.length,'jour'):a.map(fmtJ).join(', ')};
+      var tousAbs=P?[]:jours.filter(function(d){return etat.every(function(e){return e.m.indexOf(d)>=0})}),abs2=etat.map(function(e){return {p:e.p,m:e.m.filter(function(d){return tousAbs.indexOf(d)<0})}}).filter(function(e){return e.m.length});
       o.c='Sur les '+W.n+' jours '+du(W.a,W.b)+' : '+srJ.length+' SitRep lu'+(srJ.length>1?'s':'')+(srM.length?' (manquent : '+liste(srM)+')':'')+'. '
-        +(abs.length?'Jours sans présentation lue : '+abs.map(function(e){return e.p+' ('+liste(e.m)+')'}).join(' ; ')+'.':'Chaque DPS a une présentation lue pour chaque jour.')
+        +(tousAbs.length?'Aucune présentation lue '+(tousAbs.length>4?'pendant '+plur(tousAbs.length,'jour'):'le '+tousAbs.map(fmtJ).join(', '))+' (aucune DPS).'+(abs2.length?' ':''):'')
+        +(abs2.length?'Jours sans présentation lue : '+abs2.map(function(e){return e.p+' ('+liste(e.m)+')'}).join(' ; ')+'.':(tousAbs.length?'':'Chaque DPS a une présentation lue pour chaque jour.'))
         +(img.length?' Présentation lue mais cumul des cas illisible : '+img.map(function(e){return e.p+' ('+liste(e.sc)+')'}).join(' ; ')+'.':'');
       if(!RNG()&&srJ.indexOf(D)<0){o.lvl='p';o.pq='pas de SitRep pour le '+jour(D)}
       else if(faibles.length){o.lvl='p';o.pq='présentations manquantes : '+faibles.map(function(e){return e.p}).join(', ')}
@@ -2056,8 +2130,8 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     ex.forEach(function(x){var li=document.createElement('li');li.textContent=cutS(x.t,170);var t=document.createElement('span');t.className='vm-tag';
       t.textContent=' ('+(a.ex?'':(deD?'défi, ':'point saillant, '))+x.prov+', '+fmtJ(x.date)+(x.n?', répété '+x.n+' jours':'')+')';li.appendChild(t);ul.appendChild(li)});
     td.appendChild(ul)}
-  dr('ana_list',['national','sitrep_provinces','evolution','zs_cumul','points_saillants','defis','provinces','pil_chiffres','nk_zs','ituri_zs','chiffres_sitrep','contacts_zs'],function(el,nat,sp,evo,zs,ps,defis,pv,chif,nkz,itz,chs,czs){
-    var B=anBuild(nat,sp,evo,zs,ps,defis,pv,chif,nkz,itz,chs,czs),W=B.W,A=B.A,ord={p:0,i:1,m:2};
+  dr('ana_list',['national','sitrep_provinces','evolution','zs_cumul','points_saillants','defis','provinces','pil_chiffres','nk_zs','ituri_zs','chiffres_sitrep','contacts_zs','labo_dps'],function(el,nat,sp,evo,zs,ps,defis,pv,chif,nkz,itz,chs,czs,lab){
+    var B=anBuild(nat,sp,evo,zs,ps,defis,pv,chif,nkz,itz,chs,czs,lab),W=B.W,A=B.A,ord={p:0,i:1,m:2};
     A.sort(function(a,b){return ord[a.lvl]-ord[b.lvl]||(b.poids||0)-(a.poids||0)});
     el.replaceChildren();
     var doms=AN_DOM.filter(function(d){return A.some(function(a){return a.dom===d})});if(doms.indexOf(AN.dom)<0)AN.dom='';

@@ -2277,5 +2277,128 @@
   "jour_pec": 5,
   "cumul_pec": 0,
   "extrait": "2 nouveaux cas suspects admis (cumul de 12 cas suspects et 0 confirmé en isolement), et 0 sortie (0 guéri"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "province": null,
+  "cumul": 3512,
+  "jour": 38,
+  "extrait": "38 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 15,
+  "cumul_pec": null,
+  "extrait": "117 nouvelles admissions (18 confirmés et 99 suspects) ainsi que 137 sorties (15 guéris, 112 non-cas et 10 décès), portant le nombre total de patients aux lits à 698"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 21,
+  "cumul_pec": null,
+  "extrait": "Les sorties s'élèvent à 92 au total, réparties en 21 guérisons, 57 non-cas et 14 décès (dont 8 confirmés)"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": 1,
+  "cumul_pec": 264,
+  "extrait": "Le CTE Durba (ZS Watsa) enregistre un cumul de 264 guérisons ainsi qu'un taux global d'occupation des lits de 35 %, avec 64 patients hos"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": 52,
+  "cumul_pec": null,
+  "extrait": "arge, on dénombre un cumul de 85 cas confirmés sous traitement (3 sous MBP134 et 82 sous Remdesivir), se soldant par 52 guérisons, 25 décès, 1 évadé et 7 patients encore en cours de traitement, tandis que"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "province": "Nord-Ubangi",
+  "jour_resume": null,
+  "jour_pec": 6,
+  "cumul_pec": null,
+  "extrait": "Cumul global: 11 cas confirmés, 108 suspects, 6 guéris et 1 décès en CTE"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "province": null,
+  "cumul": 3543,
+  "jour": 31,
+  "extrait": "31 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 13,
+  "cumul_pec": null,
+  "extrait": "99 sorties enregistrées (13 guéris, 74 non-cas, 12 décès) et 675 patients actifs aux lits (115 confirmés, 558 sus"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 488,
+  "cumul_pec": null,
+  "extrait": "2 488 guéris"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 267,
+  "extrait": "Cumul de 267 guéris"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "province": null,
+  "cumul": 3565,
+  "jour": 22,
+  "extrait": "22 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 5,
+  "cumul_pec": null,
+  "extrait": "115 nouvelles admissions (16 confirmés, 99 suspects) et 157 sorties enregistrées (5 guéris, 145 non-cas, 1 sortie sans avis médical et 6 décès), 629 patients présents da"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 11,
+  "cumul_pec": null,
+  "extrait": "310 patients aux lits (118 confirmés et 192 suspects), avec 62 nouvelles admissions et 24 malades critiques, 11 guéris, 65 non-cas, 7 décès (dont 5 confirmés) et 1 sortie sans avis médical enregist"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": 6,
+  "cumul_pec": 273,
+  "extrait": "patients pris en charge aux lits (dont 23 confirmés), 9 nouvelles admissions (8 suspects et 1 confirmé), 13 sorties (6 guéris, 6 non-cas et 1 décès, 1 décès enregistré ce jour et un cumul de 273 guéris"
  }
 ]

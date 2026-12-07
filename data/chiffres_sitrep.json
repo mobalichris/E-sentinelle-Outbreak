@@ -55075,6 +55075,36 @@
  {
   "date": "2026-11-30",
   "sitrep": 200,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 682,
+  "source": "texte",
+  "extrait": "Le nombre total de patients aux lits est de 682 (178 confirmés et 504 suspects), parmi"
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont confirmés",
+  "valeur": 178,
+  "source": "texte",
+  "extrait": "Le nombre total de patients aux lits est de 682 (178 confirmés et 504 suspects), parmi lesquels 79 enfants de moins de 5 ans (12 %) et 27 malades critiques (16 à Beni"
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont suspects",
+  "valeur": 504,
+  "source": "texte",
+  "extrait": "Le nombre total de patients aux lits est de 682 (178 confirmés et 504 suspects), parmi lesquels 79 enfants de moins de 5 ans (12 %) et 27 malades critiques (16 à Beni"
+ },
+ {
+  "date": "2026-11-30",
+  "sitrep": 200,
   "pilier": "laboratoire",
   "province": "Nord-Kivu",
   "indicateur": "Échantillons reçus ou analysés",
@@ -56038,5 +56068,2346 @@
   "valeur": 16361,
   "source": "texte",
   "extrait": "16 361 personnes vaccinées au total (9 686 hommes et 6 675 femmes) sur une"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Contacts à suivre",
+  "valeur": 16097,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Contacts vus",
+  "valeur": 13674,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 84.9,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Contacts à suivre",
+  "valeur": 18360,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Contacts vus",
+  "valeur": 14030,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 76.4,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Contacts à suivre",
+  "valeur": 3323,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Contacts vus",
+  "valeur": 2539,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 76.4,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Contacts à suivre",
+  "valeur": 868,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Contacts vus",
+  "valeur": 776,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 89.4,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Contacts à suivre",
+  "valeur": 29,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Contacts vus",
+  "valeur": 29,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 100.0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes reçues",
+  "valeur": 2664,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes validées",
+  "valeur": 218,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 96,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 109,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes reçues",
+  "valeur": 2619,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes validées",
+  "valeur": 274,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 64,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 137,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes reçues",
+  "valeur": 81,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes validées",
+  "valeur": 22,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 2,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 15,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes reçues",
+  "valeur": 176,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes validées",
+  "valeur": 10,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 1,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 3,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes reçues",
+  "valeur": 116,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes validées",
+  "valeur": 10,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 3,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes reçues",
+  "valeur": 30,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes validées",
+  "valeur": 4,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes reçues",
+  "valeur": 42,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes validées",
+  "valeur": 2,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 2,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 6,
+  "source": "texte",
+  "extrait": "6 échantillons analysés (5 de sang total et 1 écouvillon/swab):"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "indicateur": "Échantillons positifs",
+  "valeur": 0,
+  "source": "texte",
+  "extrait": "6 échantillons analysés (5 de sang total et 1 écouvillon/swab): 0 positif et 6 négatifs (2 du Bas-Uélé et 4 du Haut-Uélé/Isiro)"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "indicateur": "Positivité (%)",
+  "valeur": 0.0,
+  "source": "texte",
+  "extrait": "calculé : 0 positifs / 6 échantillons"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "crec",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes communautaires remontées",
+  "valeur": 15,
+  "source": "texte",
+  "extrait": "Par ailleurs, 15 alertes communautaires ont été notifiées et résolues dans les"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 64,
+  "source": "texte",
+  "extrait": "ainsi qu'un taux global d'occupation des lits de 35 %, avec 64 patients hospitalisés comprenant 8 nouvelles admissions (7 su"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 35.0,
+  "source": "texte",
+  "extrait": "egistre un cumul de 264 guérisons ainsi qu'un taux global d'occupation des lits de 35 %, avec 64 patients hospitalisés comprena"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 58,
+  "source": "texte",
+  "extrait": "58 échantillons analysés (56 sangs totaux et 2 swabs), dont 3 ré"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "eds",
+  "province": "Haut-Uélé",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 2,
+  "source": "texte",
+  "extrait": "2 EDS réalisés au total (1 dans la ZS Isiro et 1 dans"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "crec",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes communautaires remontées",
+  "valeur": 4,
+  "source": "texte",
+  "extrait": "Par ailleurs, 4 alertes communautaires ont été notifiées dans la zone de santé"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 355,
+  "source": "texte",
+  "extrait": "132 cas confirmés et 223 suspects hospitalisés, incluant 78 nouvelles admissions de su (calculé : 132 + 223)"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "dont confirmés",
+  "valeur": 132,
+  "source": "texte",
+  "extrait": "132 cas confirmés et 223 suspects hospitalisés, incluant 78 nouvelles admissions de su"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "dont suspects",
+  "valeur": 223,
+  "source": "texte",
+  "extrait": "132 cas confirmés et 223 suspects hospitalisés, incluant 78 nouvelles admissions de su"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 292,
+  "source": "texte",
+  "extrait": "292 échantillons reçus et testés au total, recensant 39 positifs, soit 1"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 92,
+  "source": "texte",
+  "extrait": "92 alertes EDS reçues (dont 14 reports), avec 74 EDS r"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 74,
+  "source": "texte",
+  "extrait": "92 alertes EDS reçues (dont 14 reports), avec 74 EDS réalisés (74/92, soit 80 %), 71 corps swabés sur"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Taux de réalisation (%)",
+  "valeur": 80.4,
+  "source": "texte",
+  "extrait": "calculé : 74 EDS réalisés / 92 alertes"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 698,
+  "source": "texte",
+  "extrait": "ies (15 guéris, 112 non-cas et 10 décès), portant le nombre total de patients aux lits à 698 (168 confirmés et 529 suspects, incluan"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont confirmés",
+  "valeur": 168,
+  "source": "texte",
+  "extrait": ", portant le nombre total de patients aux lits à 698 (168 confirmés et 529 suspects, incluant 62 enfants de moins de 5 ans et 26 malades critiques à Beni, Katwa et Oicha). Par ailleurs, l'appui nutrit"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont suspects",
+  "valeur": 529,
+  "source": "texte",
+  "extrait": ", portant le nombre total de patients aux lits à 698 (168 confirmés et 529 suspects, incluant 62 enfants de moins de 5 ans et 26 malades critiques à Beni, Katwa et Oicha). Par ailleurs, l'appui nutrit"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 274,
+  "source": "texte",
+  "extrait": "274 échantillons reçus et 188 analysés (86 en cours), recensan"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "indicateur": "dont analysés",
+  "valeur": 188,
+  "source": "texte",
+  "extrait": "274 échantillons reçus et 188 analysés (86 en cours), recensant 13 positifs su"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 80,
+  "source": "texte",
+  "extrait": "80 alertes reçues, 78 EDS réalisés, 75 corps swabés et 65"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 78,
+  "source": "texte",
+  "extrait": "80 alertes reçues, 78 EDS réalisés, 75 corps swabés et 65 en report au jou"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Taux de réalisation (%)",
+  "valeur": 97.5,
+  "source": "texte",
+  "extrait": "calculé : 78 EDS réalisés / 80 alertes"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "vaccination",
+  "province": "Nord-Kivu",
+  "indicateur": "Personnes vaccinées (cumul)",
+  "valeur": 7286,
+  "source": "texte",
+  "extrait": "l'étude Bravo et 50 pour la vaccination compassionnelle) et un cumul de 7 286 personnes vaccinées (6 265 PPL et 1 021 contacts, dont 40"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 7,
+  "source": "texte",
+  "extrait": "7 échantillons analysés (0 positif, 3 négatifs, 4 en cours)."
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "Échantillons positifs",
+  "valeur": 0,
+  "source": "texte",
+  "extrait": "7 échantillons analysés (0 positif, 3 négatifs, 4 en cours)."
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "Positivité (%)",
+  "valeur": 0.0,
+  "source": "texte",
+  "extrait": "calculé : 0 positifs / 7 échantillons"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Sud-Ubangi",
+  "indicateur": "dont suspects",
+  "valeur": 9,
+  "source": "texte",
+  "extrait": "9 suspects hospitalisés au total comprenant 6 non-cas à Mbaya e"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 14,
+  "source": "texte",
+  "extrait": "ties en 2 non-cas et 1 décès du cas confirmé n° 111, ce qui porte à 14 le nombre total de patients alités, dont 6 confirmés et 8 suspects, avec u"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "dont confirmés",
+  "valeur": 6,
+  "source": "texte",
+  "extrait": "irmé n° 111, ce qui porte à 14 le nombre total de patients alités, dont 6 confirmés et 8 suspects, avec un taux global d'occupation des lits de 31 % (36,3 % pour les suspects et 27,3 % pour les confir"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "dont suspects",
+  "valeur": 8,
+  "source": "texte",
+  "extrait": "irmé n° 111, ce qui porte à 14 le nombre total de patients alités, dont 6 confirmés et 8 suspects, avec un taux global d'occupation des lits de 31 % (36,3 % pour les suspects et 27,3 % pour les confir"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 31.0,
+  "source": "texte",
+  "extrait": "ités, dont 6 confirmés et 8 suspects, avec un taux global d'occupation des lits de 31 % (36,3 % pour les suspects et 27,3 % pou"
+ },
+ {
+  "date": "2026-12-02",
+  "sitrep": 202,
+  "pilier": "laboratoire",
+  "province": "Tshopo",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 16,
+  "source": "texte",
+  "extrait": "16 échantillons réceptionnés, 10 nouveaux suspects et 4 ré-prélèveme"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Contacts à suivre",
+  "valeur": 15231,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Contacts vus",
+  "valeur": 13797,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 90.6,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Contacts à suivre",
+  "valeur": 18022,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Contacts vus",
+  "valeur": 13626,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 75.6,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Contacts à suivre",
+  "valeur": 3064,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Contacts vus",
+  "valeur": 2511,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 82.0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Contacts à suivre",
+  "valeur": 884,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Contacts vus",
+  "valeur": 791,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 89.5,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Contacts à suivre",
+  "valeur": 16,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Contacts vus",
+  "valeur": 16,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 100.0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes reçues",
+  "valeur": 2158,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes validées",
+  "valeur": 190,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 80,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 101,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes reçues",
+  "valeur": 1875,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes validées",
+  "valeur": 185,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 54,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 105,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes reçues",
+  "valeur": 54,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes validées",
+  "valeur": 16,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 3,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 11,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes reçues",
+  "valeur": 198,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes validées",
+  "valeur": 29,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 15,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 8,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes reçues",
+  "valeur": 139,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes validées",
+  "valeur": 23,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 3,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes reçues",
+  "valeur": 29,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes validées",
+  "valeur": 2,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes reçues",
+  "valeur": 34,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes validées",
+  "valeur": 4,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 3,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Bas-Uélé",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 47,
+  "source": "texte",
+  "extrait": "Le total des patients en isolement s'élève à 47 suspects, sans aucun cas confirmé en is"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Bas-Uélé",
+  "indicateur": "dont confirmés",
+  "valeur": 0,
+  "source": "texte",
+  "extrait": "Le total des patients en isolement s'élève à 47 suspects, sans aucun cas confirmé en isolement."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 11,
+  "source": "texte",
+  "extrait": "11 échantillons sanguins analysés, tous revenus négatifs."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "indicateur": "Échantillons positifs",
+  "valeur": 0,
+  "source": "texte",
+  "extrait": "11 échantillons sanguins analysés, tous revenus négatifs. Encodage des données sur openELIS et transmission des résultats aux ZS."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "indicateur": "Positivité (%)",
+  "valeur": 0.0,
+  "source": "texte",
+  "extrait": "calculé : 0 positifs / 11 échantillons"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "crec",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes communautaires remontées",
+  "valeur": 14,
+  "source": "texte",
+  "extrait": "14 alertes communautaires notifiées et résolues."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 73,
+  "source": "texte",
+  "extrait": "73 patients hospitalisés aux lits (dont 29 confirmés et 86 suspects signa"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "dont confirmés",
+  "valeur": 29,
+  "source": "texte",
+  "extrait": "73 patients hospitalisés aux lits (dont 29 confirmés et 86 suspects signalés), 11 nouvelles admissions et 0 décès au CTE ce jour, Tau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "dont suspects",
+  "valeur": 86,
+  "source": "texte",
+  "extrait": "73 patients hospitalisés aux lits (dont 29 confirmés et 86 suspects signalés), 11 nouvelles admissions et 0 décès au CTE ce jour, Tau"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 41.0,
+  "source": "texte",
+  "extrait": "gnalés), 11 nouvelles admissions et 0 décès au CTE ce jour, Taux d'occupation global des lits de 41 % (47 % pour les suspects, 34 % pour les"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Haut-Uélé",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 5,
+  "source": "texte",
+  "extrait": "5 EDS réalisés (1 à Wamba, 4 à Watsa) avec 5 corps swa"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "pci",
+  "province": "Haut-Uélé",
+  "indicateur": "Professionnels de première ligne infectés (cumul)",
+  "valeur": 57,
+  "source": "texte",
+  "extrait": "Cumul de 57 PPL infectés."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "vaccination",
+  "province": "Haut-Uélé",
+  "indicateur": "Personnes vaccinées (cumul)",
+  "valeur": 6099,
+  "source": "texte",
+  "extrait": "personnes pré-enregistrées (3 169 femmes, 3 842 hommes) et 6 099 personnes vaccinées (3 323 hommes, 2 776 femmes), soit une couverture de 87 %."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 303,
+  "source": "texte",
+  "extrait": "303 patients hospitalisés aux lits (116 confirmés et 187 suspects)."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "dont confirmés",
+  "valeur": 116,
+  "source": "texte",
+  "extrait": "303 patients hospitalisés aux lits (116 confirmés et 187 suspects). 91 nouvelles admissions et 114 sorties (14 guéris, 65 non-cas, 12"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "dont suspects",
+  "valeur": 187,
+  "source": "texte",
+  "extrait": "303 patients hospitalisés aux lits (116 confirmés et 187 suspects). 91 nouvelles admissions et 114 sorties (14 guéris, 65 non-cas, 12"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 240,
+  "source": "texte",
+  "extrait": "240 échantillons reçus, avec un taux de positivité global de 1"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "indicateur": "Positivité des nouveaux échantillons (%)",
+  "valeur": 13.4,
+  "source": "texte",
+  "extrait": "40 échantillons reçus, avec un taux de positivité global de 13,4% pour les nouveaux échantillons et de 14,0% pour les ré-prélèvements."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 82,
+  "source": "texte",
+  "extrait": "82 alertes EDS traitées, 47 EDS réalisés sur 76 éligib"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 47,
+  "source": "texte",
+  "extrait": "82 alertes EDS traitées, 47 EDS réalisés sur 76 éligibles, avec 11 corps swabés"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Taux de réalisation (%)",
+  "valeur": 57.3,
+  "source": "texte",
+  "extrait": "calculé : 47 EDS réalisés / 82 alertes"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "psychosocial",
+  "province": "Ituri",
+  "indicateur": "Zones de santé couvertes",
+  "valeur": 15,
+  "source": "texte",
+  "extrait": "15/28 ZS affectées couvertes."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "psychosocial",
+  "province": "Ituri",
+  "indicateur": "Zones de santé à couvrir",
+  "valeur": 28,
+  "source": "texte",
+  "extrait": "15/28 ZS affectées couvertes."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 675,
+  "source": "texte",
+  "extrait": "9 sorties enregistrées (13 guéris, 74 non-cas, 12 décès) et 675 patients actifs aux lits (115 confirmés, 558 suspects), dont 20"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont confirmés",
+  "valeur": 115,
+  "source": "texte",
+  "extrait": "9 sorties enregistrées (13 guéris, 74 non-cas, 12 décès) et 675 patients actifs aux lits (115 confirmés, 558 suspects), dont 20 cas critiques (Beni, Katwa, Oicha) et taux d'occupation glob"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont suspects",
+  "valeur": 558,
+  "source": "texte",
+  "extrait": "9 sorties enregistrées (13 guéris, 74 non-cas, 12 décès) et 675 patients actifs aux lits (115 confirmés, 558 suspects), dont 20 cas critiques (Beni, Katwa, Oicha) et taux d'occupation glob"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 69.0,
+  "source": "texte",
+  "extrait": "58 suspects), dont 20 cas critiques (Beni, Katwa, Oicha) et taux d'occupation global de 69 % (387/562 lits occupés)"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 291,
+  "source": "texte",
+  "extrait": "291 échantillons reçus, 189 analysés et 102 en cours et 20 % d"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "indicateur": "dont analysés",
+  "valeur": 189,
+  "source": "texte",
+  "extrait": "291 échantillons reçus, 189 analysés et 102 en cours et 20 % de taux de posi"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 80,
+  "source": "texte",
+  "extrait": "74 EDS réalisés sur 80 alertes de décès communautaires (92,5 %)."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 74,
+  "source": "texte",
+  "extrait": "74 EDS réalisés sur 80 alertes de décès communautaires"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Taux de réalisation (%)",
+  "valeur": 92.5,
+  "source": "texte",
+  "extrait": "calculé : 74 EDS réalisés / 80 alertes"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "vaccination",
+  "province": "Nord-Kivu",
+  "indicateur": "Personnes vaccinées (cumul)",
+  "valeur": 7495,
+  "source": "texte",
+  "extrait": "à Katwa, 28 à Butembo), dont 33 contacts à haut risque pour un cumul de 7 495 personnes vaccinées (6 438 PPL et 1 057 contacts renseign"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 11,
+  "source": "texte",
+  "extrait": "Le nombre total de patients hospitalisés (cas actifs) est de 11 (3 confirmés et 8 suspects) et 37 lits"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "indicateur": "dont confirmés",
+  "valeur": 3,
+  "source": "texte",
+  "extrait": "Le nombre total de patients hospitalisés (cas actifs) est de 11 (3 confirmés et 8 suspects) et 37 lits montés au total entre les CTE de Yakoma (21 lits) et de Wapinda (16 lits)."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "indicateur": "dont suspects",
+  "valeur": 8,
+  "source": "texte",
+  "extrait": "Le nombre total de patients hospitalisés (cas actifs) est de 11 (3 confirmés et 8 suspects) et 37 lits montés au total entre les CTE de Yakoma (21 lits) et de Wapinda (16 lits)."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 25.0,
+  "source": "texte",
+  "extrait": "Le taux d'occupation global des lits est de 25 % (21 % à Yakoma, 30,7 % à Wapinda pour l"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 4,
+  "source": "texte",
+  "extrait": "4 nouveaux échantillons reçus et 2 analysés (aucun positif), avec des"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "dont analysés",
+  "valeur": 2,
+  "source": "texte",
+  "extrait": "4 nouveaux échantillons reçus et 2 analysés (aucun positif), avec des échantillons"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "crec",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes communautaires remontées",
+  "valeur": 4,
+  "source": "texte",
+  "extrait": "o et Bominenge (90 847 personnes sensibilisées), tandis que 4 alertes communautaires ont été notifiées, toutes s'étant révél"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 16,
+  "source": "texte",
+  "extrait": "Le nombre total de patients aux lits est de 16 (6 confirmés, 10 suspects)."
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "dont confirmés",
+  "valeur": 6,
+  "source": "texte",
+  "extrait": "Le nombre total de patients aux lits est de 16 (6 confirmés, 10 suspects). Le taux d'occupation global des lits est de 36,4% et utilisation des traitements expériment"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "dont suspects",
+  "valeur": 10,
+  "source": "texte",
+  "extrait": "Le nombre total de patients aux lits est de 16 (6 confirmés, 10 suspects). Le taux d'occupation global des lits est de 36,4% et utilisation des traitements expériment"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 36.4,
+  "source": "texte",
+  "extrait": "Le taux d'occupation global des lits est de 36,4% et utilisation des traitements expérime"
+ },
+ {
+  "date": "2026-12-03",
+  "sitrep": 203,
+  "pilier": "eds",
+  "province": "Tshopo",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 2,
+  "source": "texte",
+  "extrait": "Réalisation de 2 EDS avec succès."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Contacts à suivre",
+  "valeur": 9252,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Contacts vus",
+  "valeur": 8511,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 92.0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Contacts à suivre",
+  "valeur": 18872,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Contacts vus",
+  "valeur": 14663,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 77.7,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Contacts à suivre",
+  "valeur": 2835,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Contacts vus",
+  "valeur": 2339,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 82.5,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Contacts à suivre",
+  "valeur": 746,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Contacts vus",
+  "valeur": 612,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 82.0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Contacts à suivre",
+  "valeur": 16,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Contacts vus",
+  "valeur": 16,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Taux de suivi des contacts (%)",
+  "valeur": 100.0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes reçues",
+  "valeur": 2263,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes validées",
+  "valeur": 181,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 68,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Ituri",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 90,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes reçues",
+  "valeur": 2853,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes validées",
+  "valeur": 321,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 91,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Kivu",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 157,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes reçues",
+  "valeur": 93,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes validées",
+  "valeur": 17,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 1,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Haut-Uélé",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 13,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes reçues",
+  "valeur": 216,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes validées",
+  "valeur": 19,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 5,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Tshopo",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 3,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes reçues",
+  "valeur": 130,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes validées",
+  "valeur": 23,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 1,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Bas-Uélé",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes reçues",
+  "valeur": 36,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes validées",
+  "valeur": 2,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Sud-Ubangi",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 0,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes reçues",
+  "valeur": 60,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes validées",
+  "valeur": 4,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes validées de personnes décédées",
+  "valeur": 1,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "surveillance",
+  "province": "Nord-Ubangi",
+  "indicateur": "Suspects transférés au CT/CTE",
+  "valeur": 1,
+  "source": "tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Bas-Uélé",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 48,
+  "source": "texte",
+  "extrait": "48 suspects en cours d'isolement dans les différentes structures sanitai (aucun confirmé hospitalisé)"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Bas-Uélé",
+  "indicateur": "dont confirmés",
+  "valeur": 0,
+  "source": "texte",
+  "extrait": "ment dans les différentes structures sanitaires (ESS), sans aucun cas confirmé hospitalisé, 14 sorties déclarées comme non-cas apr"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Bas-Uélé",
+  "indicateur": "dont suspects",
+  "valeur": 48,
+  "source": "texte",
+  "extrait": "48 suspects en cours d'isolement dans les différentes structures sanitai"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 9,
+  "source": "texte",
+  "extrait": "Le laboratoire a reçu 9 échantillons (7 de sang total et 2 écouvillons/swabs"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Bas-Uélé",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 1,
+  "source": "texte",
+  "extrait": "1 alerte de décès enregistrée (ZS Koteli), mais aucune in"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 67,
+  "source": "texte",
+  "extrait": "67 patients pris en charge aux lits (dont 23 confirmés), 9 nouvelles admiss"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "dont confirmés",
+  "valeur": 23,
+  "source": "texte",
+  "extrait": "67 patients pris en charge aux lits (dont 23 confirmés), 9 nouvelles admissions (8 suspects et 1 confirmé), 13 sorties (6 guéris, 6 non"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 38.0,
+  "source": "texte",
+  "extrait": "Le taux d'occupation global des lits est de 38 % (47 % pour les suspects et 29 % pour le"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 40,
+  "source": "texte",
+  "extrait": "40 échantillons analysés (39 sang total et 1 écouvillon/swab), r"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "indicateur": "Échantillons positifs",
+  "valeur": 5,
+  "source": "texte",
+  "extrait": "échantillons analysés (39 sang total et 1 écouvillon/swab), révélant 5 positifs (dont 4 sang total), dont 3 positifs in"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "indicateur": "Positivité (%)",
+  "valeur": 12.5,
+  "source": "texte",
+  "extrait": "calculé : 5 positifs / 40 échantillons"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Haut-Uélé",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 3,
+  "source": "texte",
+  "extrait": "3 EDS réalisées (1 à Wamba, 1 à Pawa et 1 à Watsa) avec"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "vaccination",
+  "province": "Haut-Uélé",
+  "indicateur": "Personnes vaccinées (cumul)",
+  "valeur": 6099,
+  "source": "texte",
+  "extrait": "7 011 personnes pré-enregistrées, dont 6 099 vaccinées, soit une couverture vaccinale de 87 %."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 310,
+  "source": "texte",
+  "extrait": "310 patients aux lits (118 confirmés et 192 suspects), avec 6"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "dont confirmés",
+  "valeur": 118,
+  "source": "texte",
+  "extrait": "310 patients aux lits (118 confirmés et 192 suspects), avec 62 nouvelles admissions et 24 malades critiques, 11 guéris, 6"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "indicateur": "dont suspects",
+  "valeur": 192,
+  "source": "texte",
+  "extrait": "310 patients aux lits (118 confirmés et 192 suspects), avec 62 nouvelles admissions et 24 malades critiques, 11 guéris, 6"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 217,
+  "source": "texte",
+  "extrait": "217 échantillons reçus et testés (0 en cours): 9 positifs sur 107 nouvea"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 63,
+  "source": "texte",
+  "extrait": "63 alertes EDS traitées, 54 EDS réalisées (86 %) et 47"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 54,
+  "source": "texte",
+  "extrait": "63 alertes EDS traitées, 54 EDS réalisées (86 %) et 47 corps swabés."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Ituri",
+  "indicateur": "Taux de réalisation (%)",
+  "valeur": 86.0,
+  "source": "texte",
+  "extrait": "63 alertes EDS traitées, 54 EDS réalisées (86 %) et 47 corps swabés."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 629,
+  "source": "texte",
+  "extrait": "uéris, 145 non-cas, 1 sortie sans avis médical et 6 décès), 629 patients présents dans les structures, dont 163 confirmés et 466 suspects (pa"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont confirmés",
+  "valeur": 163,
+  "source": "texte",
+  "extrait": "édical et 6 décès), 629 patients présents dans les structures, dont 163 confirmés et 466 suspects (parmi lesquels 27 cas critiques localisés à Beni, Katwa et Oicha)."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "indicateur": "dont suspects",
+  "valeur": 466,
+  "source": "texte",
+  "extrait": "édical et 6 décès), 629 patients présents dans les structures, dont 163 confirmés et 466 suspects (parmi lesquels 27 cas critiques localisés à Beni, Katwa et Oicha)."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 269,
+  "source": "texte",
+  "extrait": "269 échantillons reçus au total, dont 263 analysés et 6 en cou"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 88,
+  "source": "texte",
+  "extrait": "88 alertes de décès reçues, 67 EDS réalisés et 76 corps swa"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 67,
+  "source": "texte",
+  "extrait": "88 alertes de décès reçues, 67 EDS réalisés et 76 corps swabés (1 échec de prélèvem"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "indicateur": "Taux de réalisation (%)",
+  "valeur": 76.1,
+  "source": "texte",
+  "extrait": "calculé : 67 EDS réalisés / 88 alertes"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "Échantillons reçus ou analysés",
+  "valeur": 7,
+  "source": "texte",
+  "extrait": "7 nouveaux échantillons et 3 ré-prélèvements reçus, 10 analysés"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "Échantillons positifs",
+  "valeur": 0,
+  "source": "texte",
+  "extrait": "7 nouveaux échantillons et 3 ré-prélèvements reçus, 10 analysés, tous négatifs et installation effective du GeneXpert et visite du laboratoire"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "indicateur": "Positivité (%)",
+  "valeur": 0.0,
+  "source": "texte",
+  "extrait": "calculé : 0 positifs / 7 échantillons"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Nord-Ubangi",
+  "indicateur": "Alertes d'enterrement",
+  "valeur": 1,
+  "source": "texte",
+  "extrait": "1 alerte de décès à Wapinda, 1 EDS réalisé et 1 corps."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Nord-Ubangi",
+  "indicateur": "Enterrements réalisés",
+  "valeur": 1,
+  "source": "texte",
+  "extrait": "1 alerte de décès à Wapinda, 1 EDS réalisé et 1 corps."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "eds",
+  "province": "Nord-Ubangi",
+  "indicateur": "Taux de réalisation (%)",
+  "valeur": 100.0,
+  "source": "texte",
+  "extrait": "calculé : 1 EDS réalisés / 1 alertes"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Sud-Ubangi",
+  "indicateur": "dont suspects",
+  "valeur": 10,
+  "source": "texte",
+  "extrait": "10 cas suspects hospitalisés (9 à Mbaya et 1 à Gemena) et 0 cas conf"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "Patients hospitalisés",
+  "valeur": 10,
+  "source": "texte",
+  "extrait": "Le CTE Météo enregistre 10 patients aux lits (6 confirmés et 4 suspects), pour un ta"
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "dont confirmés",
+  "valeur": 6,
+  "source": "texte",
+  "extrait": "Le CTE Météo enregistre 10 patients aux lits (6 confirmés et 4 suspects), pour un taux d'occupation global de 22 %."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "dont suspects",
+  "valeur": 4,
+  "source": "texte",
+  "extrait": "Le CTE Météo enregistre 10 patients aux lits (6 confirmés et 4 suspects), pour un taux d'occupation global de 22 %."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "indicateur": "Occupation des lits (%)",
+  "valeur": 22.0,
+  "source": "texte",
+  "extrait": "e 10 patients aux lits (6 confirmés et 4 suspects), pour un taux d'occupation global de 22 %."
+ },
+ {
+  "date": "2026-12-04",
+  "sitrep": 204,
+  "pilier": "vaccination",
+  "province": "Tshopo",
+  "indicateur": "Personnes vaccinées (cumul)",
+  "valeur": 15617,
+  "source": "texte",
+  "extrait": "Le programme de vaccination progresse avec un total de 15 617 personnes vaccinées (9 310 hommes et 6 307 femmes), attei"
  }
 ]
