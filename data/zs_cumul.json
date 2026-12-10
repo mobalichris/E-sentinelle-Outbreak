@@ -21306,5 +21306,1625 @@
   "deces_21j": 0,
   "dernier_cas": "2026-07-22",
   "source": "03_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Bas-Uélé",
+  "zone": "Buta",
+  "cas": 1,
+  "deces": 1,
+  "source": "2026_12_05 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Bas-Uélé",
+  "zone": "Ganga",
+  "cas": 5,
+  "deces": 2,
+  "source": "2026_12_05 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Bas-Uélé",
+  "zone": "Viadana",
+  "cas": 6,
+  "deces": 1,
+  "source": "2026_12_05 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Bas-Uélé",
+  "zone": "Dakwa",
+  "cas": 1,
+  "deces": 0,
+  "source": "2026_12_05 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Boma Mangbetu",
+  "cas": 59,
+  "deces": 20,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Isiro",
+  "cas": 127,
+  "deces": 58,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Pawa",
+  "cas": 162,
+  "deces": 71,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Wamba",
+  "cas": 210,
+  "deces": 97,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Rungu",
+  "cas": 13,
+  "deces": 9,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Gombari",
+  "cas": 2,
+  "deces": 1,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Dungu",
+  "cas": 1,
+  "deces": 1,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Haut-Uélé",
+  "zone": "Watsa",
+  "cas": 36,
+  "deces": 7,
+  "source": "SGI DPS HUE05122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Bunia",
+  "cas": 2126,
+  "deces": 1064,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Rwampara",
+  "cas": 1368,
+  "deces": 465,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Nizi",
+  "cas": 921,
+  "deces": 546,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Mongbwalu",
+  "cas": 734,
+  "deces": 390,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Mandima",
+  "cas": 770,
+  "deces": 503,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Mangala",
+  "cas": 539,
+  "deces": 262,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Nia Nia",
+  "cas": 382,
+  "deces": 269,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Lita",
+  "cas": 346,
+  "deces": 195,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Bambu",
+  "cas": 244,
+  "deces": 124,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Komanda",
+  "cas": 193,
+  "deces": 149,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Nyankunde",
+  "cas": 161,
+  "deces": 60,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Mambasa",
+  "cas": 189,
+  "deces": 98,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Fataki",
+  "cas": 107,
+  "deces": 47,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Tchomia",
+  "cas": 87,
+  "deces": 36,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Lolwa",
+  "cas": 43,
+  "deces": 24,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Damas",
+  "cas": 40,
+  "deces": 30,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Kilo",
+  "cas": 42,
+  "deces": 17,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Aru",
+  "cas": 28,
+  "deces": 5,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Rimba",
+  "cas": 34,
+  "deces": 15,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Drodro",
+  "cas": 23,
+  "deces": 14,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Logo",
+  "cas": 16,
+  "deces": 5,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Aungba",
+  "cas": 12,
+  "deces": 7,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Adja",
+  "cas": 11,
+  "deces": 3,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Ariwara",
+  "cas": 13,
+  "deces": 4,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Gety",
+  "cas": 11,
+  "deces": 8,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Kambala",
+  "cas": 5,
+  "deces": 1,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Mahagi",
+  "cas": 6,
+  "deces": 6,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Ituri",
+  "zone": "Boga",
+  "cas": 3,
+  "deces": 2,
+  "source": "PRESENTATION ITURI MVE 05 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Alimbongo",
+  "cas": 19,
+  "deces": 15,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-10-26",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Beni",
+  "cas": 1222,
+  "deces": 890,
+  "cas_21j": 327,
+  "deces_21j": 194,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Biena",
+  "cas": 30,
+  "deces": 14,
+  "cas_21j": 5,
+  "deces_21j": 1,
+  "dernier_cas": "2026-12-02",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Butembo",
+  "cas": 403,
+  "deces": 211,
+  "cas_21j": 25,
+  "deces_21j": 1,
+  "dernier_cas": "2026-12-04",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Goma",
+  "cas": 1,
+  "deces": 0,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-05-16",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Kalunguta",
+  "cas": 131,
+  "deces": 59,
+  "cas_21j": 20,
+  "deces_21j": 7,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Katwa",
+  "cas": 781,
+  "deces": 522,
+  "cas_21j": 59,
+  "deces_21j": 21,
+  "dernier_cas": "2026-12-04",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Kayna",
+  "cas": 16,
+  "deces": 4,
+  "cas_21j": 2,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-16",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Kibirizi",
+  "cas": 1,
+  "deces": 1,
+  "cas_21j": 1,
+  "deces_21j": 1,
+  "dernier_cas": "2026-11-22",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Kyondo",
+  "cas": 66,
+  "deces": 33,
+  "cas_21j": 17,
+  "deces_21j": 4,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Lubero",
+  "cas": 58,
+  "deces": 30,
+  "cas_21j": 9,
+  "deces_21j": 3,
+  "dernier_cas": "2026-12-03",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Mabalako",
+  "cas": 179,
+  "deces": 91,
+  "cas_21j": 48,
+  "deces_21j": 19,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Manguredjipa",
+  "cas": 16,
+  "deces": 7,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-10-18",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Masereka",
+  "cas": 72,
+  "deces": 22,
+  "cas_21j": 20,
+  "deces_21j": 4,
+  "dernier_cas": "2026-12-04",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Musienene",
+  "cas": 212,
+  "deces": 125,
+  "cas_21j": 38,
+  "deces_21j": 13,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Mutwanga",
+  "cas": 195,
+  "deces": 81,
+  "cas_21j": 90,
+  "deces_21j": 36,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Oicha",
+  "cas": 220,
+  "deces": 65,
+  "cas_21j": 95,
+  "deces_21j": 25,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Nord-Kivu",
+  "zone": "Vuhovi",
+  "cas": 72,
+  "deces": 27,
+  "cas_21j": 6,
+  "deces_21j": 1,
+  "dernier_cas": "2026-12-03",
+  "source": "NK SYNTHESE DU 05 12 2026 VF (1).pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Sud-Ubangi",
+  "zone": "Bulu",
+  "cas": 2,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-09-22",
+  "source": "PRESENTATION SU DU 05-12-2026.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Tshopo",
+  "zone": "Bafwasende",
+  "cas": 20,
+  "deces": 11,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-12",
+  "source": "05_12_2026_ PRESENTATION_SGI_ Tshopo .pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Tshopo",
+  "zone": "Makiso-Kis",
+  "cas": 45,
+  "deces": 22,
+  "cas_21j": 7,
+  "deces_21j": 3,
+  "dernier_cas": "2026-11-26",
+  "source": "05_12_2026_ PRESENTATION_SGI_ Tshopo .pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Tshopo",
+  "zone": "Kabondo",
+  "cas": 32,
+  "deces": 14,
+  "cas_21j": 9,
+  "deces_21j": 6,
+  "dernier_cas": "2026-12-05",
+  "source": "05_12_2026_ PRESENTATION_SGI_ Tshopo .pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Tshopo",
+  "zone": "Mangobo",
+  "cas": 13,
+  "deces": 8,
+  "cas_21j": 1,
+  "deces_21j": 1,
+  "dernier_cas": "2026-11-26",
+  "source": "05_12_2026_ PRESENTATION_SGI_ Tshopo .pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Tshopo",
+  "zone": "Tshopo",
+  "cas": 8,
+  "deces": 1,
+  "cas_21j": 1,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-14",
+  "source": "05_12_2026_ PRESENTATION_SGI_ Tshopo .pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Tshopo",
+  "zone": "Wanie-Rukula",
+  "cas": 1,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-07-28",
+  "source": "05_12_2026_ PRESENTATION_SGI_ Tshopo .pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-05",
+  "province": "Tshopo",
+  "zone": "Lubunga",
+  "cas": 1,
+  "deces": 0,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-07-22",
+  "source": "05_12_2026_ PRESENTATION_SGI_ Tshopo .pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Bas-Uélé",
+  "zone": "Buta",
+  "cas": 1,
+  "deces": 1,
+  "source": "2026_12_06 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Bas-Uélé",
+  "zone": "Ganga",
+  "cas": 5,
+  "deces": 2,
+  "source": "2026_12_06 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Bas-Uélé",
+  "zone": "Viadana",
+  "cas": 6,
+  "deces": 1,
+  "source": "2026_12_06 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Bas-Uélé",
+  "zone": "Dakwa",
+  "cas": 1,
+  "deces": 0,
+  "source": "2026_12_06 SITREP BAS_UELE.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Boma Mangbetu",
+  "cas": 59,
+  "deces": 20,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Isiro",
+  "cas": 128,
+  "deces": 58,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Pawa",
+  "cas": 162,
+  "deces": 71,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Wamba",
+  "cas": 213,
+  "deces": 97,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Rungu",
+  "cas": 13,
+  "deces": 8,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Gombari",
+  "cas": 2,
+  "deces": 1,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Dungu",
+  "cas": 1,
+  "deces": 1,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Haut-Uélé",
+  "zone": "Watsa",
+  "cas": 38,
+  "deces": 8,
+  "source": "SGI DPS HUE06122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Bunia",
+  "cas": 2132,
+  "deces": 1068,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Rwampara",
+  "cas": 1376,
+  "deces": 468,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Nizi",
+  "cas": 921,
+  "deces": 548,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Mandima",
+  "cas": 777,
+  "deces": 509,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Mongbwalu",
+  "cas": 736,
+  "deces": 391,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Mangala",
+  "cas": 540,
+  "deces": 262,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Nia Nia",
+  "cas": 382,
+  "deces": 269,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Lita",
+  "cas": 346,
+  "deces": 195,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Bambu",
+  "cas": 244,
+  "deces": 124,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Komanda",
+  "cas": 193,
+  "deces": 149,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Nyankunde",
+  "cas": 161,
+  "deces": 60,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Mambasa",
+  "cas": 194,
+  "deces": 102,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Fataki",
+  "cas": 108,
+  "deces": 47,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Tchomia",
+  "cas": 87,
+  "deces": 36,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Lolwa",
+  "cas": 45,
+  "deces": 24,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Damas",
+  "cas": 40,
+  "deces": 30,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Kilo",
+  "cas": 42,
+  "deces": 17,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Aru",
+  "cas": 28,
+  "deces": 5,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Rimba",
+  "cas": 34,
+  "deces": 15,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Drodro",
+  "cas": 23,
+  "deces": 14,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Logo",
+  "cas": 16,
+  "deces": 5,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Aungba",
+  "cas": 12,
+  "deces": 7,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Adja",
+  "cas": 11,
+  "deces": 3,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Ariwara",
+  "cas": 13,
+  "deces": 4,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Gety",
+  "cas": 11,
+  "deces": 8,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Kambala",
+  "cas": 5,
+  "deces": 1,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Mahagi",
+  "cas": 6,
+  "deces": 6,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Ituri",
+  "zone": "Boga",
+  "cas": 3,
+  "deces": 2,
+  "source": "PRESENTATION ITURI MVE 06 Décembre 2026.pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Alimbongo",
+  "cas": 19,
+  "deces": 15,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-10-26",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Beni",
+  "cas": 1247,
+  "deces": 903,
+  "cas_21j": 338,
+  "deces_21j": 199,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Biena",
+  "cas": 30,
+  "deces": 14,
+  "cas_21j": 4,
+  "deces_21j": 1,
+  "dernier_cas": "2026-12-02",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Butembo",
+  "cas": 408,
+  "deces": 211,
+  "cas_21j": 27,
+  "deces_21j": 1,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Goma",
+  "cas": 1,
+  "deces": 0,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-05-16",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Kalunguta",
+  "cas": 134,
+  "deces": 60,
+  "cas_21j": 22,
+  "deces_21j": 7,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Katwa",
+  "cas": 803,
+  "deces": 529,
+  "cas_21j": 80,
+  "deces_21j": 28,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Kayna",
+  "cas": 16,
+  "deces": 4,
+  "cas_21j": 2,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-16",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Kibirizi",
+  "cas": 1,
+  "deces": 1,
+  "cas_21j": 1,
+  "deces_21j": 1,
+  "dernier_cas": "2026-11-22",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Kyondo",
+  "cas": 66,
+  "deces": 33,
+  "cas_21j": 17,
+  "deces_21j": 4,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Lubero",
+  "cas": 58,
+  "deces": 30,
+  "cas_21j": 9,
+  "deces_21j": 3,
+  "dernier_cas": "2026-12-03",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Mabalako",
+  "cas": 179,
+  "deces": 91,
+  "cas_21j": 46,
+  "deces_21j": 17,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Manguredjipa",
+  "cas": 16,
+  "deces": 7,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-10-18",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Masereka",
+  "cas": 73,
+  "deces": 22,
+  "cas_21j": 21,
+  "deces_21j": 4,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Musienene",
+  "cas": 215,
+  "deces": 125,
+  "cas_21j": 41,
+  "deces_21j": 13,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Mutwanga",
+  "cas": 204,
+  "deces": 85,
+  "cas_21j": 98,
+  "deces_21j": 40,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Oicha",
+  "cas": 225,
+  "deces": 66,
+  "cas_21j": 94,
+  "deces_21j": 24,
+  "dernier_cas": "2026-12-06",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Nord-Kivu",
+  "zone": "Vuhovi",
+  "cas": 73,
+  "deces": 28,
+  "cas_21j": 7,
+  "deces_21j": 2,
+  "dernier_cas": "2026-12-05",
+  "source": "NK SYNTHESE DU 06 12 2026 VF (2).pptx, diapositive 5"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Sud-Ubangi",
+  "zone": "Bulu",
+  "cas": 2,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-09-22",
+  "source": "PRESENTATION_SGI_MVE_17 DPS_S-UB_06-12-2026.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Tshopo",
+  "zone": "Bafwasende",
+  "cas": 20,
+  "deces": 11,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-12",
+  "source": "06_12_2026_PRESENTATION_SGI_ Tshopo.pptx, diapositive 8"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Tshopo",
+  "zone": "Makiso-Kis",
+  "cas": 45,
+  "deces": 22,
+  "cas_21j": 7,
+  "deces_21j": 3,
+  "dernier_cas": "2026-11-26",
+  "source": "06_12_2026_PRESENTATION_SGI_ Tshopo.pptx, diapositive 8"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Tshopo",
+  "zone": "Kabondo",
+  "cas": 32,
+  "deces": 14,
+  "cas_21j": 5,
+  "deces_21j": 3,
+  "dernier_cas": "2026-12-05",
+  "source": "06_12_2026_PRESENTATION_SGI_ Tshopo.pptx, diapositive 8"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Tshopo",
+  "zone": "Mangobo",
+  "cas": 13,
+  "deces": 8,
+  "cas_21j": 1,
+  "deces_21j": 1,
+  "dernier_cas": "2026-11-26",
+  "source": "06_12_2026_PRESENTATION_SGI_ Tshopo.pptx, diapositive 8"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Tshopo",
+  "zone": "Tshopo",
+  "cas": 8,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-14",
+  "source": "06_12_2026_PRESENTATION_SGI_ Tshopo.pptx, diapositive 8"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Tshopo",
+  "zone": "Wanie-Rukula",
+  "cas": 1,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-07-28",
+  "source": "06_12_2026_PRESENTATION_SGI_ Tshopo.pptx, diapositive 8"
+ },
+ {
+  "date": "2026-12-06",
+  "province": "Tshopo",
+  "zone": "Lubunga",
+  "cas": 1,
+  "deces": 0,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-07-22",
+  "source": "06_12_2026_PRESENTATION_SGI_ Tshopo.pptx, diapositive 8"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Bas-Uélé",
+  "zone": "Buta",
+  "cas": 1,
+  "deces": 1,
+  "source": "2026_12_07 SITREP BAS_UELE (1).pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Bas-Uélé",
+  "zone": "Ganga",
+  "cas": 5,
+  "deces": 2,
+  "source": "2026_12_07 SITREP BAS_UELE (1).pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Bas-Uélé",
+  "zone": "Viadana",
+  "cas": 6,
+  "deces": 1,
+  "source": "2026_12_07 SITREP BAS_UELE (1).pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Bas-Uélé",
+  "zone": "Dakwa",
+  "cas": 1,
+  "deces": 0,
+  "source": "2026_12_07 SITREP BAS_UELE (1).pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Boma Mangbetu",
+  "cas": 59,
+  "deces": 20,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Isiro",
+  "cas": 128,
+  "deces": 58,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Pawa",
+  "cas": 163,
+  "deces": 71,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Wamba",
+  "cas": 213,
+  "deces": 97,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Rungu",
+  "cas": 13,
+  "deces": 8,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Gombari",
+  "cas": 2,
+  "deces": 1,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Dungu",
+  "cas": 1,
+  "deces": 1,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Haut-Uélé",
+  "zone": "Watsa",
+  "cas": 38,
+  "deces": 8,
+  "source": "SGI DPS HUE07122026VAA.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Bunia",
+  "cas": 2133,
+  "deces": 1069,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Rwampara",
+  "cas": 1380,
+  "deces": 470,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Nizi",
+  "cas": 922,
+  "deces": 549,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Mandima",
+  "cas": 778,
+  "deces": 511,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Mongbwalu",
+  "cas": 736,
+  "deces": 391,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Mangala",
+  "cas": 541,
+  "deces": 263,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Nia Nia",
+  "cas": 382,
+  "deces": 269,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Lita",
+  "cas": 346,
+  "deces": 195,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Bambu",
+  "cas": 244,
+  "deces": 124,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Komanda",
+  "cas": 193,
+  "deces": 149,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Nyankunde",
+  "cas": 161,
+  "deces": 60,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Mambasa",
+  "cas": 196,
+  "deces": 104,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Fataki",
+  "cas": 109,
+  "deces": 47,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Tchomia",
+  "cas": 87,
+  "deces": 36,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Lolwa",
+  "cas": 45,
+  "deces": 24,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Damas",
+  "cas": 40,
+  "deces": 30,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Kilo",
+  "cas": 42,
+  "deces": 17,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Aru",
+  "cas": 28,
+  "deces": 5,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Rimba",
+  "cas": 34,
+  "deces": 15,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Drodro",
+  "cas": 23,
+  "deces": 14,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Logo",
+  "cas": 16,
+  "deces": 5,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Aungba",
+  "cas": 12,
+  "deces": 7,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Adja",
+  "cas": 11,
+  "deces": 3,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Ariwara",
+  "cas": 13,
+  "deces": 4,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Gety",
+  "cas": 11,
+  "deces": 8,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Kambala",
+  "cas": 5,
+  "deces": 1,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Mahagi",
+  "cas": 6,
+  "deces": 6,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Ituri",
+  "zone": "Boga",
+  "cas": 3,
+  "deces": 2,
+  "source": "PRESENTATION ITURI MVE 07 Décembre 2026.pptx, diapositive 4"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Sud-Ubangi",
+  "zone": "Bulu",
+  "cas": 2,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-09-22",
+  "source": "PRESENTATION_SGI_MVE_17 DPS_S-UB_07-12-2026.pptx, diapositive 3"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Tshopo",
+  "zone": "Bafwasende",
+  "cas": 20,
+  "deces": 11,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-12",
+  "source": "07_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Tshopo",
+  "zone": "Makiso-Kis",
+  "cas": 45,
+  "deces": 22,
+  "cas_21j": 6,
+  "deces_21j": 2,
+  "dernier_cas": "2026-11-26",
+  "source": "07_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Tshopo",
+  "zone": "Kabondo",
+  "cas": 32,
+  "deces": 14,
+  "cas_21j": 5,
+  "deces_21j": 3,
+  "dernier_cas": "2026-12-05",
+  "source": "07_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Tshopo",
+  "zone": "Mangobo",
+  "cas": 13,
+  "deces": 8,
+  "cas_21j": 1,
+  "deces_21j": 1,
+  "dernier_cas": "2026-11-26",
+  "source": "07_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Tshopo",
+  "zone": "Tshopo",
+  "cas": 8,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-11-14",
+  "source": "07_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Tshopo",
+  "zone": "Wanie-Rukula",
+  "cas": 1,
+  "deces": 1,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-07-28",
+  "source": "07_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
+ },
+ {
+  "date": "2026-12-07",
+  "province": "Tshopo",
+  "zone": "Lubunga",
+  "cas": 1,
+  "deces": 0,
+  "cas_21j": 0,
+  "deces_21j": 0,
+  "dernier_cas": "2026-07-22",
+  "source": "07_12_2026_PRESENTATION_SGI_TSHOPO.pptx, diapositive 6"
  }
 ]

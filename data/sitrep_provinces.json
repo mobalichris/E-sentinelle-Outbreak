@@ -5476,5 +5476,181 @@
   "contacts_a_suivre": 16,
   "contacts_vus": 16,
   "taux_suivi": 100.0
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Ituri",
+  "nouveaux_cas": 43,
+  "cas": 8420,
+  "deces": 3994,
+  "contacts_a_suivre": 6756,
+  "contacts_vus": 6306,
+  "taux_suivi": 93.3
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Nord-Kivu",
+  "nouveaux_cas": 42,
+  "cas": 3593,
+  "deces": 2042,
+  "contacts_a_suivre": 18740,
+  "contacts_vus": 14343,
+  "taux_suivi": 76.5
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Haut-Uélé",
+  "nouveaux_cas": 4,
+  "cas": 597,
+  "deces": 251,
+  "contacts_a_suivre": 2088,
+  "contacts_vus": 1641,
+  "taux_suivi": 78.6
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Tshopo",
+  "nouveaux_cas": 1,
+  "cas": 120,
+  "deces": 38,
+  "contacts_a_suivre": 735,
+  "contacts_vus": 643,
+  "taux_suivi": 87.5
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Sud-Kivu",
+  "nouveaux_cas": 0,
+  "cas": 3,
+  "deces": 1,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Bas-Uélé",
+  "nouveaux_cas": 0,
+  "cas": 13,
+  "deces": 4,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Sud-Ubangi",
+  "nouveaux_cas": 0,
+  "cas": 2,
+  "deces": 1,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Nord-Ubangi",
+  "nouveaux_cas": 0,
+  "cas": 10,
+  "deces": 1,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Ituri",
+  "nouveaux_cas": 32,
+  "cas": 8452,
+  "deces": 4014,
+  "contacts_a_suivre": 9530,
+  "contacts_vus": 8683,
+  "taux_suivi": 91.1
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Nord-Kivu",
+  "nouveaux_cas": 49,
+  "cas": 3642,
+  "deces": 2073,
+  "contacts_a_suivre": 18728,
+  "contacts_vus": 12433,
+  "taux_suivi": 66.4
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Haut-Uélé",
+  "nouveaux_cas": 1,
+  "cas": 598,
+  "deces": 252,
+  "contacts_a_suivre": 2073,
+  "contacts_vus": 1534,
+  "taux_suivi": 74.0
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Tshopo",
+  "nouveaux_cas": 0,
+  "cas": 120,
+  "deces": 38,
+  "contacts_a_suivre": 747,
+  "contacts_vus": 666,
+  "taux_suivi": 89.2
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Sud-Kivu",
+  "nouveaux_cas": 0,
+  "cas": 3,
+  "deces": 1,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Bas-Uélé",
+  "nouveaux_cas": 0,
+  "cas": 13,
+  "deces": 4,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Sud-Ubangi",
+  "nouveaux_cas": 0,
+  "cas": 2,
+  "deces": 1,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Nord-Ubangi",
+  "nouveaux_cas": 0,
+  "cas": 11,
+  "deces": 2,
+  "contacts_a_suivre": null,
+  "contacts_vus": null,
+  "taux_suivi": null
  }
 ]

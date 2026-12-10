@@ -2400,5 +2400,75 @@
   "jour_pec": 6,
   "cumul_pec": 273,
   "extrait": "patients pris en charge aux lits (dont 23 confirmés), 9 nouvelles admissions (8 suspects et 1 confirmé), 13 sorties (6 guéris, 6 non-cas et 1 décès, 1 décès enregistré ce jour et un cumul de 273 guéris"
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": null,
+  "cumul": 3596,
+  "jour": 31,
+  "extrait": "31 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 11,
+  "cumul_pec": null,
+  "extrait": "tients en report, pour un total de 108 patients pris en charge, tandis que 95 sorties ont été enregistrées (incluant 11 guérisons, 77 non-cas et 7 décès)"
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 11,
+  "cumul_pec": 2510,
+  "extrait": "Les sorties enregistrées s'élèvent à 11 guéris, 47 non-cas, 12 décès (dont 6 confirmés) ainsi qu'une sortie sans avis médical"
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": 6,
+  "cumul_pec": null,
+  "extrait": "ts: 15 % (lits suspects: 16 %, lits confirmés: 15 %), 7 nouvelles admissions (4 suspects et 3 confirmés), 21 sorties (6 guéris, 14 non-cas et 1 décès), 1 décès enregistré le jour même et 3 repas chauds ser"
+ },
+ {
+  "date": "2026-12-05",
+  "sitrep": 205,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": 3,
+  "cumul_pec": null,
+  "extrait": "Mouvements des patients: 5 patients hospitalisés aux lits (2 confirmés et 3 suspects), 3 guéris sortis, 2 non-cas et 1 décès de moins de 24 heures, Taux d'occupation global d"
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": null,
+  "cumul": 3566,
+  "jour": 91,
+  "extrait": "91 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 81,
+  "cumul_pec": null,
+  "extrait": "omprenant 160 confirmés et 427 suspects), suite à l'enregistrement de 65 nouvelles admissions et de 91 sorties (dont 81 guéris et 10 décès)"
+ },
+ {
+  "date": "2026-12-06",
+  "sitrep": 206,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 10,
+  "cumul_pec": null,
+  "extrait": "Cette situation fait suite à l'enregistrement de 60 nouvelles admissions et de 51 sorties (comprenant 10 guéris, 43 non-cas et 7 décès confirmés), tandis que 26 malades critiques sont pris e"
  }
 ]
