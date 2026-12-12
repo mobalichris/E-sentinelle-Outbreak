@@ -25702,5 +25702,1981 @@
   "province": "Ituri",
   "genre": "defi",
   "texte": "le renforcement du suivi des contacts, de la détection précoce et du référencement rapide des cas, en vue de réduire la transmission et les décès communautaires."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "En date du 7 décembre 2026, 4400 alertes ont été notifiées dans les sept provinces ayant transmis leurs données (Bas-Uélé, Nord-Ubangi, Ituri, Haut-Uélé, Nord-Kivu, Sud-Ubangi et Tshopo), dont 4262 alertes de personnes vivantes et 138 décès; 4400 ont été vérifiées (100 %). Parmi elles, 499 (11,3%) ont été validées comme cas suspects et 3901 (88,7 %) invalidées. Sur les 499 cas suspects investigués, 262 ont été transférés vers les CT/CTE."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "Le taux de suivi des contacts s’établit à 81,2 % dans les quatre provinces ayant des contacts en cours de suivi en hausse par rapport à la veille (75,0 %) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au Nord-Kivu"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "defi",
+  "texte": "Améliorer le suivi des contacts, dont le taux a progressé de 75,0 % à 81,2 %, particulièrement au Nord-Kivu (76,8 %) et au Haut-Uélé (78,5 %), afin d’atteindre le seuil de performance de 95 %. Renforcer également le transfert rapide des cas suspects vivants vers les CT/CTE, en vue de réduire les délais d’isolement et de rompre les chaînes de transmission communautaire."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "167 640 voyageurs enregistrés (complétude 96,8 %, soit 60/62), avec 97 % screenés, 96,4 % de lavage des mains, 99,5 % sensibilisés et 5 alertes notifiées ce jour (2 vivantes, dont 1 validée et transférée au CTE; 3 corps sans vie interceptés, dont 1 sécurisé (cumul: 729 notifiées, 657 validées, 76 confirmées); deux corps sans vie liés à une attaque attribuée aux ADF à Mandima (Belabela) n'ont pas fait l'objet de prélèvement, et Lolwa ainsi que Bavamazuwa 2 n'ont pas rapporté à temps faute de connectivité;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "112 743 voyageurs enregistrés (complétude 91,3 %, soit 21/23), avec 98,1 % screenés, lavés les mains et sensibilisés (1,9 % de refus de lavage des mains); 4 alertes notifiées (3 vivantes, dont 2 validées à Mutwanga/Kasindi et Bulongo et 1 invalidée; 1 corps sans vie intercepté et validé au PoC PK5, Beni), avec des PoC non fonctionnels (Kyaghala et Butuhe fermé depuis l'incident sécuritaire du 26/09/2026);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Sud-Kivu",
+  "genre": "situation",
+  "texte": "7 304 voyageurs enregistrés (complétude 55,6 %, soit 5/9), avec 98 % screenés, 98 % de lavage des mains, 100 % sensibilisés et 4 alertes notifiées (2 vivantes validées, 1 corps sans vie intercepté et swabé, 2 transférés au CT/CTE); les activités portent sur la compilation des données, la sensibilisation et l'identification des besoins en dispositifs d'isolement et équipements."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "24 570 voyageurs enregistrés (100 % de complétude, soit 18/18), avec 98,8 % screenés, 98,6 % de lavage des mains, 100 % sensibilisés et 0 alerte notifiée; les équipes ont assuré le suivi aux PoE/PoC, le traitement des données et la participation aux réunions SGI et du pilier;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "44 830 voyageurs enregistrés (complétude 29,4 %, soit 5/17), avec 99,9 % screenés, 99 % de lavage des mains, 96,7 % sensibilisés et 1 alerte notifiée/validée/transférée/swabée; 3 PoC n'ont pas rap-porté (PK6 Route Niangara, Salisa, Mutowamba), et les équipes ont mené des supervisions, dotations ma-térielles et l'évaluation du site des déplacés de Magambe."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "6 982 voyageurs enregistrés (complétude 81,8 % / 18/22 PoC), avec 98,7 % screenés, 99 % de lavage des mains, 84 % (ou 88,2 % au total) sensibilisés et 1 alerte notifiée au PoC Sukisa (invalidée après vérification); 4 PoC n'ont pas rapporté (Viadana 2, Mainika, Aéroport sans vol, Gare Dingila sans bus), tan-dis que des briefings et dotations en intrants (PoC Pk4 Rive Gauche, PoE Bisangu) ont été réalisés."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "46 voyageurs enregistrés avec 100 % de complétude (10/10), 100 % de screening, 100 % de lavage des mains, 100 % de sensibilisation et 0 alerte; les activités se concentrent sur le rapportage, la supervision et la planification des briefings et rapports périodiques."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "3 802 voyageurs enregistrés (complétude 80 %, soit 4/5), avec 96 % screenés, 96 % de la-vage des mains, 100 % sensibilisés et 0 alerte; une descente des superviseurs nationaux a eu lieu au point de contrôle d'Akula pour briefer les agents sur les signes évocateurs de la MVE 17, avant une mission pré-vue à Zongo."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "points-d-entree",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le pilier PoE/PoC est confronté à des retards ou absences de paiement des primes/salaires des prestataires, à l'insuffisance d'équipements, d'infrastructures normées (isolement, abris, eau, ambulances, communication) et d'appuis partenaires, ainsi qu'à des contraintes sécuritaires, de connectivité et de renforcement des capacités des agents"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "181 échantillons reçus et 181 analysés (0 en cours), avec une 35 positifs hors ré-prélèvements: 22/93 nouveaux échantillons (23,7 %) et 13/53 échantillons de décès (24,5 %), ainsi que 13/39 ré-prélèvements positifs (33,3 %);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "laboratoire",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "sur un total de 9 cas signalés pour prélèvement (9 vivants et 0 décès), l'intégralité des 9 échantillons correspondants a été prélevée et réceptionnés. Ces échantillons se répartissent entre 4 nouveaux cas suspects prélevés (4 vivants et 0 décès), 4 cas négatifs reprélevés (tous vivants) et 1 cas positif reprélevé pour suivi virologique (tous vivants). Au terme des analyses, 0 cas confirmé et validé n’a été enregistré, tandis que 1 cas positif a été négativé (1 vivant);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "Sur les 189 échantillons reçus et testés dans 17 zones de santé (0 en cours), 24 résultats positifs ont été enregistrés répartis entre 7 nouveaux cas (11,5%), 13 re prélèvements (15,9%) et 4 décès (8,7 %)"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "32 échantillons réceptionnés (dont 20 sang total et 12 répertoriés au total, avec 3 non conformes principalement pour hémolyse et quantité insuffisante à Ganga et Dakwa), 20 échantillons analysés (sang total): 0 positif, 18 négatifs et 2 invalides; 1 nouvel échantillon reçu au labo (Buta) et 22 en report."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "22 échantillons (17 sang total et 5 swabs), 6 positifs (5 positifs initiaux 5 vivants et 1 décès et 1 sang total);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "laboratoire",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "0 échantillon analysé et 0 échantillon positif pour la journée."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "laboratoire",
+  "province": null,
+  "genre": "defi",
+  "texte": "Les laboratoires traitent quotidiennement les prélèvements de sang total et d’écouvillons ainsi que les re prélèvements et suivis virologiques, avec des taux de positivité notables et la nécessité de sécuriser en continu les réactifs, consommables et EPI"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "pci",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "35/49 rings ouverts (71,4 %), 25/36 ESS et 16/48 ménages décontaminés, 1 PPL infecté (Musienene);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "pci",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "Évaluation de la PCI menée dans 3 écoles et Briefing de 8 hygiénistes du CTE de Yakoma sur le respect strict des mesures de décontamination et la préparation des corps;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "pci",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "70/70 prestataires (100 %) et 15/15 hygiénistes (100 %) briefés dans 20 ESS (Buta, Viadana, Ganga), mais infrastructures et triages très limités; 0 EDS réalisé;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "pci",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "1 ZS touchée / 1 cas confirmé du jour; 3/4 rings ouverts (75 %) et 1/1 ménage décontaminé (100 %); en cumul: 57 PPL infectés, 1 ESS décontaminée et 3 ménages décontaminés dans la ZS Watsa;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "eds",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "24/30 rings ouverts, 45/48 ménages et 14/16 FOSA décontaminés, 39/54 EDS réalisés (72,2 %) et 35/42 corps swabés (7 échecs soit 13 %);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "pci",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "114/114 ESS et 68/71 ménages décontaminés en cumul; 24 ESS accompagnées et 223 prestataires briefés dans 5 ZS;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "87 alertes en report de la veille, 84 nouveaux décès notifiés, 69 EDS réalisés, 77 corps swabés (0 échec de prélèvement) et 99 reports au jour suivant; répartition des décès: 18 dans la communauté (21,4 %), 56 dans les ESS (66,7 %) et 10 dans les CTE/CT (11,9 %);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "eds",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "54 alertes EDS (dont 7 reports de la veille), 39 EDS réalisés (72,2 %), 35 corps swabés sur 42 (7 échecs) et 8 reports en fin de journée;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "eds",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "11 alertes de morgues et 1 swab en EDS; en CEHS-CHS, évaluation d’ESS (ex. CS Coso à Ma-kiso), plans de redressement et suivi des PPL;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "eds",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "3 alertes, 2 EDS réalisées (1 à Watsa, 1 à Wamba), 2 corps swabés (1 à Watsa, 1 à Wamba) et 1 report en fin de journée."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "eds",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "3 alertes EDS signalées, 0 EDS réalisé et 0 corps swabé (2 à Buta, 1 à Poko)."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "eds",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le pilier réalise l’ouverture des rings, la décontamination des ménages, lieux publics et structures sanitaires, l’évaluation des ESS, le briefing des prestataires et les enterrements dignes et sécurisés (EDS), mais se heurte à des scores PCI encore faibles, à l’insuffisance d’intrants, d’eau ou de triage et à des refus familiaux ou de sacs mortuaires."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "616 patients aux lits (170 confirmés et 446 suspects), après 189 admissions (24 confirmés et 165 suspects) et 160 sorties (2 guéris, 145 non-cas et 13 décès); 25 malades critiques; taux d’occupation global des lits de 63,9 % (359/562);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "321 patients aux lits (112 confirmés, 209 suspects), taux d’occupation global des lits à 30 % (39 % suspects, 20 % confirmés), 15 malades critiques, 45 ambulances (38 opérationnelles, 7 en panne), 83 nouvelles admissions (tous suspects) et 92 sorties (13 guéris, 68 non-cas, 9 décès dont 5 confirmés et 2 sorties sans avis médical);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "21 patients aux lits (13 confirmés et 8 suspects), 10 nouvelles admissions (8 suspects et 2 confirmés), 6 sorties (4 guéris et 2 non-cas), 1 décès du jour (confirmé, CTE Isiro); taux d’occupation des lits de 7 % global (8 % suspects, 15 % confirmés). En appui clinique: 21 patients, 27 PPL et 26 accompagnants ont reçu 3 repas chauds dans les ZS de Boma Mangbetu, Wamba, Pawa, Isiro et Watsa, avec 5 mouvements d’ambulance (4 ZS Watsa, 1 ZS Wamba, 0 sans alimentation et 0 évadés signalés."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "4 patients actifs aux lits (2 confirmés et 2 suspects au CTE Météo; taux d’occupation global 4/36 soit 11,1 %; 0 au CT Kongakonga et 0 au CT Bafwasende), 2 nouvelles admissions (suspects) et 2 sorties (non-cas) dans le tableau détaillé; traitement expérimental cumulé sur 85 cas confirmés (55 guéris, 27 décédés, 1 évadé, 2 en cours) et 900 sous PEP (699 achevés, 70 interrompus, 130 en cours, 1 absent). En nutrition: 2 confirmés et 2 suspects avec repas chauds, 47 PPL avec repas, 0 confirmé instable sous régime spécifique, 0 SLM."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "5 lits pour cas confirmés et 32 lits pour cas suspects (répartis entre les CTE de Yakoma et Wapinda) et 0 cas confirmé et 9 cas suspects (4 à Yakoma, 5 à Wapinda), après 2 admissions et 1 sortie (non-cas);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "6 suspects aux lits (5 à Mbaya, 1 déchargé à Gemena) et 0 cas confirmé hospitalisé et Capacité d'occupation globale de 10 % (6/60) et occupation des lits de suspects de 20 % (6/30);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "35 malades suspects en isolement (0 confirmé; 17 nouvelles admissions réparties entre Ango, Bondo, Buta, Ganga, Monga et Viadana) et 14 sorties déclarées non cas (8 à Ganga, 6 à Dakwa); clôture de la formation sur la PEC holistique sur les axes Aketi-Likati et Bondo-Monga avec l’appui de l’OMS."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "prise-en-charge",
+  "province": null,
+  "genre": "defi",
+  "texte": "Les centres de traitement et d’isolement assurent l’hospitalisation, les soins, les traitements expérimentaux ou la PEP et l’appui nutritionnel aux patients et PPL, tout en devant gérer des patients critiques, des retards de réhabilitation de centres, des mouvements de grève et des ruptures ou besoins en EPI et nutriments spécifiques."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "vaccination",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "3 842 hommes et 3 169 femmes préenregistrés (7 011 au total); 3 323 hommes et 2 776 femmes vaccinés (6 099 au total, soit 87 % de couverture); 6 100 doses reçues, 6 099 utilisées, 0 dose restante, avec l’arrivée d’un nouveau stock de 4 000 doses d’Ervebo à Durba (80 vaccinés le 05/12/2026)."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "vaccination",
+  "province": null,
+  "genre": "defi",
+  "texte": "Assurer la continuité des activités de vaccination à travers un approvisionnement régulier en vaccins, une gestion optimale des stocks et l’intensification de la vaccination des personnes éligibles non encore vaccinées, afin d’améliorer la couverture vaccinale, actuellement de 87 % au Haut-Uélé"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "crec",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "forte mobilisation communautaire en CREC (visites à domicile, causeries, communication de masse, dialogues) et capitalisation de la sortie de 4 guéris à Beni;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "crec",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "470 alertes communautaires notifiées (dont 193 décès), 22/22 feedbacks/infodémies et 4/6 incidents communautaires résolus en 48 h;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "crec",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "activités de VAD, causeries, sensibilisation de masse et émissions radios (dont 67 000 personnes touchées par radio à Titule), mais faible complétude des rapports CREC des ZS (5/13);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "crec",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "164 ménages visités et 984 personnes vues lors des visites à domicile (VAD), 88 personnes touchées par 7 causeries éducatives, 420 élèves sensibilisés à l'institut Hoto Mbanza (dont 284 filles), 3 séances de plaidoyer auprès des autorités scolaires et 5 alertes communautaires enregistrées (3 à Wapinda, 2 à Yakoma) et prises en compte;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "crec",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "3 805 personnes touchées en visites à domicile, 163 en causeries éducatives, 380 en sensibilisation de masse, dialogues communautaires (ex. Kilanga) et appui aux zones à problème;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "crec",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "72 causeries éducatives (1 146 personnes touchées), 2 VAD (105 personnes touchées), 0 sensibilisation, 6 incidents communautaires résolus, 5 alertes communautaires (1 137 personnes touchées), appui à la décontamination de ménages à Watsa et facilitation d’EDS à Watsa et Isiro."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "crec",
+  "province": null,
+  "genre": "defi",
+  "texte": "Transformer les acquis de la mobilisation communautaire en changements durables de comportements favorables à la riposte, notamment l’adhésion au suivi des contacts, la notification précoce des alertes et l’acceptation des soins dans les CTE. Intensifier la gestion des rumeurs et des réticences communautaires, particulièrement en Ituri et au Nord-Kivu, tout en apportant des réponses concrètes aux préoccupations des communautés concernant la qualité et la gratuité des soins."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psychosocial",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "interventions SMSPS déployées dans 9/9 ZS notifiant des cas (40/49 nouveaux confirmés, 221/254 nouveaux suspects, 4/4 en crèche, 66/66 enfants orphelins/séparés suivis, 9 guéris réinsérés);"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psychosocial",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "7/7 ZS couvertes en SMSPS; appui autour des cas (dont brisement de résistance autour du cas 120 à Kabondo, gestion du refus/fuite de suspects), 1/1 guéri suivi en communauté"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psychosocial",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "prise en charge psychosociale active (143 enfants suivis, 58/61 guéris suivis en communauté) et pré-paration/début de formation sur la gratuité des soins;"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psychosocial",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "6/8 ZS touchées couvertes; 21 patients suivis (13 confirmés et 8 suspects), 21 accompagnants, 27 PPL, 15 enfants suivis, 14 annonces de résultats (dont 4 positifs) et 2 appuis EDS."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psychosocial",
+  "province": null,
+  "genre": "defi",
+  "texte": "Les équipes déploient le soutien psychosocial, la psychoéducation, l’accompagnement des familles, des orphelins/enfants séparés et des guéris ainsi que la levée des résistances autour des cas, malgré des manques de ressources logistiques/humaines et l’absence de crèches dans certaines zones."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "logistique",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "réception de 30 colis vers Walikale et livraison de 315 colis à Oicha et 3 000 doses de vaccination disponibles"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "logistique",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "suivi de la réhabilitation de l’isolement de Makiso (INSP) et de Lubunga (MSF), espace pour équipes mobiles, appui à la mobilité des piliers et gestion des stocks."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "logistique",
+  "province": null,
+  "genre": "defi",
+  "texte": "Logistique: Les équipes assurent l’acheminement et la livraison d’intrants ou colis, l’appui à la mobilité des piliers, la gestion des stocks et le suivi de réhabilitation d’infrastructures d’isolement, tout en faisant face à des déficits de mobilité (besoin de motos), des manques d’équipements (comme des thermoflashs) et des risques de pré-rupture d’intrants tels que le chlore."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "securite",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "situation provinciale jugée calme sauf imprévu, garde et sécurisation actives, mais conditions lo-gistiques difficiles sur le terrain."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "securite",
+  "province": null,
+  "genre": "defi",
+  "texte": "La riposte assure l’escorte et la sécurisation des équipes d’EDS, des opérations de décontamination et des mouve-ments dans des zones sensibles, face aux risques de résistances communautaires, de tensions ou d’agressions contre les acteurs de la riposte."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psea",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "sensibilisation PSEAH de 1 562 personnes à Kalunguta (Butuhe)"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psea",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "Formation de 58 acteurs humanitaires et prestataires de soins à Bunia (27 femmes et 31 hommes);  Affichage de messages et distribution de dépliants de sensibilisation sur le code de conduite et les mécanismes de signalement."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le pilier mène des actions de sensibilisation communautaire sur la protection contre l’exploitation et les abus sexuels, mais reste marqué par une très faible couverture du rapportage des partenaires et l’absence de certains briefings quotidiens enregistrés."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Du 24 avril au 15 mai 2026, l'épidémie est passée de la détection des premiers cas suspects à la confirmation biologique du virus Ebola Bundibugyo, conduisant à la déclaration officielle de la 17ᵉ épidémie de Maladie à Virus Ebola en République Démocratique du Congo."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, accompagnée de la mobilisation des fonds."
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Toutefois, 48 nouveaux cas confirmés ont été notifiés dans trois provinces, soit une diminution de 41,5 % par rapport à la veille (82 cas). La transmission reste particulièrement marquée dans les zones de santé de Rwampara (4)"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "pilier": "psea",
+  "province": "Ituri",
+  "genre": "defi",
+  "texte": "ainsi que de Beni (21) et Oicha (7) au Nord-Kivu. Les 32 décès confirmés, dont 15 communautaires et 17 intra-CTE, représentent une baisse de 38,5 % par rapport à la veille. Le taux de suivi des contacts s’établit à 81,2 % (25 659 / 31 581), contre 75,0 % la veille. Il demeure inférieur au seuil de 95 %, particulièrement au Nord-Kivu (76,8 %). La priorité demeure l’intensification des interventions dans les foyers actifs, l’amélioration du suivi des contacts et la réduction des décès communautaires."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "En date du 8 décembre 2026,5944 alertes ont été notifiées dans les sept provinces ayant transmis leurs données (Bas-Uélé, Nord-Ubangi, Ituri, Haut-Uélé, Nord-Kivu, Sud-Ubangi et Tshopo), dont 5765 alertes de personnes vivantes et 179 décès; 5856 ont été vérifiées (98,5 %). Parmi elles, 566 (6,4%) ont été validées comme cas suspects et 5290 (89 %) invalidées. Sur les 566 cas suspects investigués, 385 ont été transférés vers les CT/CTE."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "Le taux de suivi des contacts s’établit à 81,6 % dans les cinq provinces ayant des contacts en cours de suivi en hausse par rapport à la veille (81,2%) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au Haut-"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "defi",
+  "texte": "Améliorer le suivi des contacts, dont le taux a haussé de 81,6 % à 82,2 %, particulièrement au Haut-Uélé (77,2 %) et au Nord-Kivu (77,5 %), afin d’atteindre le seuil de performance de 95 %. Renforcer également le transfert rapide des cas suspects vivants vers les CT/CTE, en vue de réduire les délais d’isolement et de rompre les chaînes de transmission communautaire."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "159 671 voyageurs enregistrés le 08/12 (98,0 % screenés, 97,6 % lavage des mains, 99,4 % sensibilisés), avec une complétude des rapports de 93,5 % (58/62) et un cumul de 77 cas confirmés (dont un corps sans vie positif à Nzebi/Mongbwalu). Sur la journée, 9 alertes ont été notifiées et 4 alertes vivantes validées (2 référés, 2 refus de transfert au CTE à Mambasa et Nizi, et 5 corps sans vie interceptés sans swab)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "97 121 voyageurs enregistrés avec 94 509 dépistés, sensibilisés et ayant pratiqué le lavage des mains (97,31 %; 2 612 refus de lavage des mains, soit 2,69 %), 16/23 sites stratégiques déclarés, complétude des rapports de 82,6 % (19/23), et 1 alerte vivante notifiée et validée au PoC Mususa (ZS Musienene) puis référée au CT ITAV (cumul: 453 alertes notifiées, 187 validées dont 81 corps sans vie, 12 confirmés);"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "Activation de 8 PoC « Fleuve sans Ebola » (ports privés Général, Jaloux Jaloux, Kalay, Bomani, La Forestière, Cimesta, Wangina et Dorothée), 26 836 personnes passées (14 985 H, 11 851 F), 26 557 screenées (279 refus de screening, soit 1,0 %), 26 515 ayant lavé les mains (321 refus, soit 1,1 %) et 26 836 sensibilisées, avec complétude des rapports à 92,3 % (24/26) et 4 alertes notifiées (dont 2 à PK 15 axe Banalia validées mais non référées au CTE par retard de l'équipe d'investigation)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "77 291 passagers enregistrés dont 75 535 screenés (98,0 %) et 1 756 non screenés (2,0 %). Une alerte a été remontée au PoC Pont Nzoro (ZS Watsa), vérifiée et testée négative; complétude des rapports de 14/17 (82,3 %)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "22/61 PoC activés (36 %) avec 18/22 rapports reçus (82 %); 5 536 voyageurs enregistrés, dont 97 % screenés, 95 % ayant pratiqué le lavage des mains et 79,2 % sensibilisés; 1 alerte validée au PoC Pk4 Rive Gauche (Buta) a été transférée à l'HGR Buta."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "Maintien du dispositif de contrôle aux points d'entrée/contrôle (notamment à Yakoma avec NSAE, OFIDA et LIMASA, et 2 pirogues identifiées dans l'appui CREC), avec 0 suspect identifié et 0 corps sans vie intercepté sur la période rapportée."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "Accompagnement des agents du PNHF à l'aéroport de Gemena et briefing des agents du point de contrôle d'Akula sur les signes évocateurs de MVE-17 (données rapportées au 06–07/12/2026): 3 802 voyageurs passés, 3 644 screenés (96 %, 158 refus), 3 644 ayant lavé les mains (96 %, 158 refus), 3 802 sensibilisés, 0 alerte détectée/notifiée sur la période (cumul: 10 alertes notifiées, 10 validées dont 3 corps sans vie, 0 confirmé) et complétude des rapports à 80 %."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "points-d-entree",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le pilier doit renforcer l'opérationnalité, la couverture des points stratégiques et la disponibilité des données et outils de suivi, tout en améliorant la complétude des rapports journaliers (notamment au Nord-Kivu et au Sud-Ubangi) et en réduisant les refus de lavage des mains. Il est également confronté aux retards des équipes d'investigation limitant le transfert des alertes validées vers les CTE, à la finalisation de la dotation matérielle des PoC retardataires, au renforcement des capacités des agents sur les signes évocateurs de MVE-17 et au plaidoyer pour la construction de cabanes sur les sites."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèvements (22 testés, 8 positifs, 36 % de positivité)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "laboratoire",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "Suivi quotidien des prélèvements, transports, analyses, résultats et disponibilité des réactifs/consommables/EPI en lien avec les partenaires (JHPIEGO, RTI International, AFENET, CDC Atlanta), avec descente de travail au CT Konga-Konga et DHKIS sur le prélèvement prompt et déclaration d'1 nouveau cas MVE confirmé/validé (1 vivant, 0 décès), 12 nouveaux suspects prélevés (11 vivants, 1 décès) et 11 cas négatifs reprélevés."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "270 échantillons reçus et 270 testés (0 en cours), répartis entre vivants (135 testés, 25 positifs, 15,6 % de positivité), décès (52 testés, 27,7 % de positivité) et nouveaux/reprélèvements (55 testés, 85,2 % de positivité)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "3 nouveaux échantillons reçus (3 sang total, 0 swab: 2 à Buta et 1 à Viadana/Isiro), 3 analysés et 0 positif enregistré sur la journée (dans un contexte de cumul de 63 sangs et 30 swabs enregistrés dans le suivi/traçabilité)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "21 échantillons traités (19 sang total et 2 swabs), pour un total de 63 positifs / 55 positifs initiaux (dont 52 vivants), avec une complétude de 3/13 ZS (23,0 %);  Nord-Ubangi; Suivi des prélèvements en provenance notamment de Yakoma (3 sang total, 3 négatifs) et Wapinda (5 sang total en cours), avec poursuite des analyses et du suivi des échantillons et réactifs."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "laboratoire",
+  "province": null,
+  "genre": "defi",
+  "texte": "Les défis portent sur la conservation des échantillons accumulés et des kits de détection (RP033 et RP038) face à l'absence de congélateur et aux besoins en réactifs au Nord-Ubangi, ainsi que sur le suivi continu de la disponibilité des réactifs, consommables, EPI et de la promptitude des prélèvements au niveau zonal dans la Tshopo. Sur le plan communautaire, le pilier doit également restaurer la confiance face aux doutes et rumeurs concernant la fiabilité et les délais des résultats de laboratoire, comme observé à Katwa."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "pci",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "22/36 rings ouverts, 22/24 ESS décontaminées (91,6 %), 19/34 ménages décontaminés (50 %), score moyen PCI/WASH de 34,9 % dans 16 ESS évaluées, 1 PPL infecté (Beni) et 12/24 personnels à haut risque"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "pci",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "Évaluation de la PCI menée dans 3 écoles et Briefing de 8 hygiénistes du CTE de Yakoma sur le respect strict des mesures de décontamination et la préparation des corps; Évaluation PCI/WASH de 2 écoles primaires à Wapinda (EP Nzenge et EP Basa), évaluation PCI du CTE de Yakoma (score de 74 %) et briefing de 5 prestataires du CTE sur le circuit, en plus de la préparation et décontamination de 2 ménages/sites liés aux CTE de Wapinda et Yakoma avec l'appui CREC."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "pci",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "Suivi de 20/20 ESS dans 3 ZS (Buta, Viadana, Ganga) et briefing de 70/70 prestataires (100 %) et 15/15 hygiénistes (100 %), mais seulement 130/632 prestataires sont formés en PCI-WASH (20,6 %);"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "pci",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "8/13 ZS touchées, 1 cas confirmé du jour, 2/2 rings ouverts (100 %), 2/2 ménages décontaminés (100 %), 0 établissement de soins (ESS) décontaminé et un cumul de 57 PP;"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "pci",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "0 cas du jour et 0 ring ouvert aujourd'hui (cumul: 8 cas confirmés, 2 rings ouverts et fermés, 16 ménages décontaminés, 0 FOSA décontaminée); 0 EDS réalisé et 0 corps swabé sur la journée (cumul: 8 EDS, 8 corps swabés, 146 reports), avec suivi de la réhabilitation du CTE de Gemena."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "pci",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "10/10 rings ouverts, 22/24 ménages décontaminés, 5/5 FOSA décontaminées et 0 école décontaminée rapportées sur la journée."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "pci",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "Au 09/12, investigation de 13 PPL, assainissement du site d'isolement de l'HGR Bafwasende (appui MSF), briefing intégré à Bafwasende (appui OMS), décontamination de 2 ménages autour du 120e cas à Kabondo, dotation en kits d'hygiène à Makiso (appui MSF) et kits M2 à Bafwasende (appui OMS), suivi de 15 ESS dans 5 ZS (156 prestataires briefés),"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene;"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "eds",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "84 alertes EDS (dont 8 reports de la veille), 62/84 EDS réalisées (74 %), 59/70 corps swabés (9 échecs, soit 11 %), 13 fin de journée et 14 reports.;"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "eds",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "1 EDS réalisé (et 12 alertes communautaires de morgues/1 swab/1 EDS complet rapportés);"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "eds",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "2 alertes EDS, 2 EDS réalisées (1 à Watsa et 1 à Wamba; 0 à Isiro) et 2 corps swabés (1 à Watsa et 1 à Wamba)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "eds",
+  "province": null,
+  "genre": "defi",
+  "texte": "Les équipes doivent combler les déficits d'ouverture des rings et de décontamination des ménages, relever les faibles scores PCI/WASH des établissements de soins, et pallier les pénuries d'intrants PCI, d'EPI, d'eau, d'hygiénistes et d'infrastructures de triage normées. Elles doivent également sécuriser et prélever (swab) les corps non pris en charge (notamment à Musienene) et résoudre les difficultés d'organisation/acceptation des EDS."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "652 patients aux lits (184 confirmés, 468 suspects; occupation globale 425/562 lits soit 76 %, confirmés 180/289 soit 62 %, suspects 245/273 soit 90 %), 179 admissions (30 confirmés, 165 suspects), 143 sorties (8 guéris à Beni et Butembo, 125 non cas, 10 décès dont 8 confirmés et 2 suspects, 0 sortie sans avis médical), 19 malades critiques (17 à Beni, 2 à Oicha), 25 ambulances disponibles (43 courses réalisées et réussies sur 43 appels), et appui nutritionnel incluant 2 enfants séparés en crèche, 4 confirmés instables sous régime spécifique, 2 enfants/FEFA avec malnutrition aiguë et 2 nourrissons sous SLM,"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "322 patients aux lits (112 confirmés, 210 suspects; taux global d'occupation de 30 %: 20 % confirmés, 39 % suspects), 80 nouvelles admissions, 73 sorties (10 guéris, 55 non cas, 7 décès dont 6 confirmés, 1 sortie sans avis médical à Rwankole) et 2 543 guéris cumulés (complétude 28/28). Côté appui clinique, 291/292 patients (99,6 %) ont reçu des repas chauds, les régimes spécifiques et nutritionnels sont couverts à 100 %, 38/45 ambulances sont opérationnelles et 22 femmes enceintes confirmées ont été transférées de Nizi vers CME."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "25 patients aux lits (9 confirmés, 16 suspects), 8 nouvelles admissions, 2 sorties, 2 décès du jour, 286 guéris cumulés et un taux global d'occupation des lits de 14 %. Côté appui clinique, 25 patients, 27 PPL et 26 accompagnants ont reçu 3 repas chauds dans 5 ZS; 0 mouvement d'ambulance et 0 évadés signalés."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "6 patients actifs aux lits (2 confirmés et 3 suspects au CTE Météo, 1 suspect au CT Konga-Konga; occupation globale de 5/44 lits soit 11,4 %), 2 nouvelles admissions de suspects et 0 sortie, sur un cumul de 972 patients (dont 85 confirmés: 55 guéris, 27 décédés, 1 évadé, 2 en traitement; 3 traités au MBP134, 82 au Remdesivir) et 900 sous traitement post-expositionnel (699 achevés, 70 interrompus, 130 en cours, 1 absent); côté nutrition, repas chauds servis à 2 confirmés, 3 suspects et 47 PPL."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "0 cas confirmé en isolement (cumul de 11 cas confirmés: 9 vivants dont 9 guéris, 2 décès), 14 suspects hospitalisés au stade léger (6 au CTE Yakoma, 8 au CTE Wapinda; taux d'occupation des lits de 34,3 % pour les suspects et 0 % pour les confirmés, sur un cumul de 125 suspects et 9 guéris), avec 5 nouvelles admissions de suspects et 14 prélèvements réalisés."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "65 jours sans cas positif et supervision conjointe (Logistique, PCI et PECH) au CTE de Gemena; 3 suspects aux lits (1 à Gemena, 2 à Libenge), 0 confirmé hospitalisé (occupation totale 3/60 lits soit 5 %), 2 nouvelles admissions de suspects, 5 sorties (non cas), 0 décès/évadé/guéri, sur un cumul de 67 personnes enregistrées (62 non-cas, 3 résultats en attente, 2 confirmés dont 1 décès au CSR Gwaka, létalité 50 %), avec appui alimentaire effectif au CTE de Gemena (1/3 patients, 33,3 %);"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "0 nouveau cas confirmé, 18 nouveaux suspects isolés (51 suspects en isolement au total, 0 confirmé), 2 sorties déclarées non cas (Buta et Viadana) et un cumul de 13 confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "prise-en-charge",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le pilier doit maintenir une prise en charge clinique rigoureuse des patients isolés et des 19 malades critiques au Nord-Kivu tout en évitant toute rupture de suivi ou d'isolement. Il est fortement affecté par la grève des prestataires au CT de Masereka, les données manquantes (Kyondo et Masereka), la faible motivation des prestataires liée au suivi du paiement des primes au Sud-Ubangi, ainsi que par les contraintes matérielles et d'infrastructures dans la Tshopo (pré-rupture d'EPI au CTE, retards de réhabilitation/construction des CT et manque de mobilier)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "vaccination",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "7 011 personnes pré-enregistrées (3 842 hommes, 3 169 femmes) et 6 099 vaccinées (3 323 hommes, 2 776 femmes), soit 87 % de couverture. Les 6 100 doses initiales ont été quasi intégralement utilisées (0 dose restante), et un nouveau lot de 4 000 doses d'Ervebo est arrivé à Durba (80 vaccinés le 05/12/2026)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "vaccination",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "232 personnes vaccinées le 08/12 (4 fiches: 186 à Beni dont 31 contacts à haut risque à Kanzulinzuli, 30 à Katwa, 16 à Butembo); cumul de 7 731 vaccinés (6 654 PPL et 1 077 contacts dont 469 à haut risque) dans 7 ZS déclarantes (Beni à 5 018, soit 64,9 %), avec 2 768 doses restantes sur 10 500 reçues (954 étude BRAVO, 1 814 compassionnelle), 1 dose perdue, 23 MAPI non graves et 1 MAPI grave (déjà sortie)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "vaccination",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le pilier doit optimiser la gestion des stocks de doses restantes entre l'étude BRAVO et la vaccination compassionnelle, élargir la déclaration des zones de santé au Nord-Kivu, et répondre aux besoins de mobilisation et de moyens logistiques (tels que la mise à disposition de véhicules) pour soutenir les équipes de vaccination sur le terrain."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "Forte mobilisation communautaire (4 677 visites à domicile touchant 137 834 personnes, 4 270 causeries éducatives pour 119 951 personnes, 176 communications de masse pour 93 171 personnes, 11 dialogues communautaires pour 398 personnes, sensibilisation de 59 leaders à Manguredjipa, médiatisation de la sortie de 5 guéris à Oicha) et appui aux autres piliers (décontamination de ménages/écoles/structures, listage de contacts, facilitation d'EDS, recherche de perdus de vue/évadés à Vuhovi);"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "Mobilisation communautaire soutenue (visites à domicile touchant 103 591 personnes, causeries éducatives pour 5 615 personnes, débats communautaires pour 290 personnes, sensibilisations de masse pour 2 421 personnes, émissions radios sur 8 radios, formations/dialogues à Komanda, Bunia et Rwampara) et appui aux autres piliers (pré-listage de 350 contacts, 63/63 ménages décontaminés, 17/22 EDS, 43/46 suspects transférés au CTE, 92 cas confirmés réinsérés);"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "Poursuite des activités de proximité (visites à domicile touchant 1 187 personnes, causeries éducatives pour 127 personnes, sensibilisations de masse pour 108 personnes, émissions radios touchant 114 personnes, sensibilisations scolaires à Viadana et Ganga) et appui autour des cas (2 en surveillance, 1 en PCI),"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "Réalisation de 4/6 activités planifiées (66,6 %): visites dans 14 quartiers/villages (6 AS à Wapinda et Yakoma), 124 ménages visités (784 personnes vues), 374 personnes sensibilisées hors ménages (marché de Wapinda), 5 leaders touchés, 7 alertes communautaires enregistrées (6 à Wapinda, 1 à Yakoma) et appui à la PCI et à la prise en charge médicale;"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "Descente mixte CREC/surveillance à Kabondo (cas 120 décédé le 05/12 à 23h avec lieu de deuil inconnu et contact injoignable, cas 119, suspects 349, 352 et 353 en suivi avec les RECO), 5 alertes communautaires notifiées dans l'AS Malikia (ZS Tshopo) et 1 infodémie (« Ebola business » à Malikia) résolue dans les 48h;"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "142 causeries éducatives (3 521 personnes), 2 VAD (223 personnes), 38 sensibilisations (852 personnes) incluant les sites de déplacés internes et les écoles, 7 alertes communautaires notifiées et 3 alertes décès, avec appui à la décontamination et aux EDS."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "3 alertes communautaires notifiées (toutes vivantes), 825 visites à domicile touchant 4 125 personnes (1 856 H, 2 269 F) dans les ZS de Bominenge, Gemena, Mbaya et Zongo, et sensibilisations de masse à l'Institut Mwinda (ZS Mbaya) et au port de Zongo touchant 640 personnes (340 H, 300 F)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "crec",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le pilier doit atteindre ses objectifs de réalisation d'activités et renforcer la mobilité et la communication des équipes de terrain (Nord-Ubangi), tout en levant les réticences communautaires liées à la décontamination, au transfert vers les CTE, aux sacs mortuaires et aux refus d'investigation. Il est en outre confronté aux agressions d'acteurs, à la grève du personnel de santé, à la faible remontée des données communautaires des AS, à la démotivation ou au retard de paiement des relais et membres du pilier, ainsi qu'à la résorption des écarts sur les alertes notifiées et les infodémies/incidents résolus dans les 48 heures."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psychosocial",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "Déploiement des interventions d'accompagnement psychosocial, d'annonce des résultats et de soutien aux patients, familles et guéris dans les zones affectées;"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psychosocial",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "Couverture de 7/7 ZS ayant notifié, avec appui à la levée d'une résistance pour le prélèvement d'un suspect isolé à la polyclinique Rekapi (Kabondo), soutien psychologique aux 2 confirmés et psychoéducation à 2 suspects au CTE Météo ainsi qu'aux 3 enfants orphelins du cas 120, accompagnement à la décontamination du ménage du cas 120, réinsertion d'1 guéri et psychoéducation de 281 personnes (dont 260 élèves/enseignants à Lubunga)."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psychosocial",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "15/28 ZS affectées couvertes; prise en charge de 9/11 derniers cas confirmés et 57/91 en cours de suivi, 34/78 nouveaux suspects et 89/132 en cours de suivi, 212 accompagnants, 81 PPL, 35/37 guéris en communauté, 84 enfants suivis, 23 en crèche, 8/10 guéris réinsérés, 1 réunification familiale et 39 annonces de résultats (dont 9 positifs);"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psychosocial",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "6 des 8 ZS touchées sont couvertes; 25 patients (9 confirmés, 16 suspects), 26 accompagnants, 27 PPL et 15 enfants sont suivis, tandis que les réinsertions de guéris et réunifications familiales affichent 0."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psychosocial",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "1 nouveau cas suspect et 4 accompagnants au CTE ont reçu un appui psychosocial, tandis que les indicateurs de réinsertion des guéris, de réunification familiale et de suivi des enfants affichent 0 sur la journée."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psychosocial",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le défi consiste à assurer la continuité de l'accompagnement psychosocial et l'annonce rapide des résultats auprès des patients, familles et guéris dans l'ensemble des zones affectées, tout en renforçant les capacités et les moyens d'action, notamment par la formation des APS (comme à Wanie-Rukula) et la dotation en unités de communication et motos pour les déplacements."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "logistique",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "Réception de 90 kg de chlore (JHPIEGO) et 44 colis de vitamine A (UNICEF), poursuite des travaux de réhabilitation des centres d'isolement de Makiso (chambres individuelles avec sanitaire, financement INSP) et de Lubunga (appui MSF), aménagement de l'espace des équipes mobiles et appui à la mobilité des piliers.."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "logistique",
+  "province": null,
+  "genre": "defi",
+  "texte": "Logistique: Les équipes assurent l’acheminement et la livraison d’intrants ou colis, l’appui à la mobilité des piliers, la gestion des stocks et le suivi de réhabilitation d’infrastructures d’isolement, tout en faisant face à des déficits de mobilité (besoin de motos), des manques d’équipements (comme des thermoflashs) et des risques de pré-rupture d’intrants tels que le chlore."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "securite",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "Situation sécuritaire provinciale jugée calme; participation à la coordination, garde et sécurisation de la riposte, et analyse d'un cas positif évadé de Viadana dont le statut reste à clarifier."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "securite",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "Escorte et couverture sécuritaire assurées pour l'équipe EDS lors de l'enterrement d'un cas confirmé au cimetière public de Bundji (ZS Beni) et pour l'équipe PCI lors de la décontamination d'un ménage à Benengule (ZS Beni), en appui à la logistique de la riposte."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "securite",
+  "province": null,
+  "genre": "defi",
+  "texte": "Les défis consistent à maintenir la sécurisation continue des équipes de terrain (EDS, PCI, surveillance) dans les zones à forte tension ou insécurité, et à combler d'importants besoins logistiques, notamment en matière de mobilité (comme le déficit de motos pour les ZS dans la Tshopo) et d'équipements de terrain tels que les thermoflashs pour le suivi des contacts.."
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psea",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "Briefing de 10 prestataires (9 femmes, 1 homme) sur la PSEAH et les voies de signalement dans la ZS de Beni avec l'appui de Care, avec signature du code de bonne conduite (1 seul partenaire rapportant sur la période)"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le défi majeur est d'étendre la diffusion et la connaissance du mécanisme de signalement (encore très faible au Nord-Kivu) et d'accroître le reporting régulier des partenaires sur les activités PSEAH. suspects à la confirmation biologique du virus Ebola Bundibugyo, conduisant à la déclaration officielle de la 17ᵉ épidémie de Maladie à Virus Ebola en République Démocratique du Congo. nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Toutefois, 68 nouveaux cas confirmés ont été notifiés dans trois provinces, soit une diminution de 17,2 % par rapport à la veille (58 cas). La transmission reste particulièrement marquée dans les zones de santé de Nizi (8) et Bunia (5) en Ituri, ainsi que de Beni (13) et katwa (4) et … au Nord-Kivu. Les 29 décès confirmés, dont 15 communautaires et 14 intra-CTE, représentent une baisse de -38,5 % par rapport à la veille. Le taux de suivi des contacts s’établit à 81,6 % (24 647/ 30 215), contre 81,2 % la veille. Il demeure inférieur au seuil de 95 %, particulièrement au Haut-Uélé (77,2 %). La priorité demeure l’intensification des interventions dans les foyers actifs, l’amélioration du suivi des contacts et la réduction des décès communautaires."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "En date du 9 Décembre 2026, 4 955 alertes ont été notifiées dans les sept provinces ayant transmis leurs données (Bas-Uélé, Ituri, Nord Kivu, Sud Ubangi, Haut Uélé, Nord Ubangi et Tshopo), dont 4 775 alertes de personnes vivantes et 180 décès. Au total 4 955 ont été vérifiées (100 %). Parmi elles, 566 (11,4%) ont été validées comme cas suspects et 4 389 (88,6%) invalidées. Sur les 566 alertes validées, seulement 444 ont été investiguées (78,4 %) dont 267 ont"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "Le taux de suivi des contacts s’établit à 83,8 % dans les quatre provinces ayant des contacts en cours de suivi en hausse par rapport à la veille (81,6%) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au Haut-Uélé"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "defi",
+  "texte": "Améliorer le suivi des contacts, dont le taux est passé de 81,6 % à 83,8 %, particulièrement au Haut-Uélé (79,7 %) afin d’atteindre le seuil de performance de 95 %. Renforcer également le transfert rapide des cas suspects vivants vers les CT/CTE, en vue de réduire les délais d’isolement et de rompre les chaînes de transmission communautaire."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "155 123 voyageurs enregistrés le 09/12 (après 159 671 le 08/12); 93,5 % de complétude des rapports (58/62), 96,0 % de voyageurs screenés, 96,4 % de lavage des mains et 100 % sensibilisés."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "101 944 voyageurs passés, 99 403 dépistés/screenés (97,51 %), 99 403 ayant lavé les mains (97,51 %) et 99 403 sensibilisés (97,51 %); 2 541 refus de lavage des mains (2,49 %); 0 alerte notifiée/validée ce jour; complétude des rapports de 91,30 % (21/23); 16/23 sites stratégiques (69,56 %) déclarés;"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "26 836 voyageurs sensibilisés (100 %), 26 557/26 836 screenés (99 %, 279 refus / 1,0 %), 26 515/26 836 ayant lavé les mains (98,8 %, 321 refus / 1,2 %); 4 alertes notifiées (2 invalidées, 2 non transfé-rées), 0 alerte validée, 0 corps sans vie intercepté."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "39 507 passagers enregistrés, 39 387 screenés (99,7 %), 120 non screenés (0,3 %), 0 alerte remontée; complétude des rapports de 4/17 (23,5 %)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "7 115 passagers enregistrés, 7 014 screenés (98,6 %), 98,8 % ayant lavé les mains et 80 % sensibilisés; 19/22 PoC ayant rapporté (86,4 %; 19/22 ou 82 % sur la fiche indicatrice; couverture 22/61 soit 36 %); 1 alerte notifiée/validée au PoC PK2 Poko (homme de 46 ans venant d'Amadi vers Isiro avec fièvre à 40,3 °C, céphalées, anorexie, toux, arthralgies, prélevé et pris en charge au CH Siona, en attente de résultat). Cumul PoE/PoC: 223 alertes notifiées, 38 validées, 18 corps sans vie, 0 confirmé et 39 suspects en report, 11 nouvelles admissions de suspects (0 confirmé), 12 sorties non-cas (0 guéri, 0 sans avis médical), 50 suspects restant au lit (0 confirmé; taux d'occupation des lits affiché à 00 %)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "52 voyageurs passés aux PoC NSAE et OFIDA de Yakoma (LIMASA: ND), 52 screenés (100 %), 52 ayant lavé les mains (100 %), 52 sensibilisés (100 %); complétude des rapports de 100 %; 0 alerte notifiée, 0 corps sans vie intercepté."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "5 065 voyageurs passés, 4 908 screenés (96,9 %), 4 908 ayant lavé les mains (96,9 %), 5 065 sensibilisés (100 %); complétude des rapports de 80 %; 4 alertes détectées (notamment 4 alertes avec fièvre élevée 38–40 °C, yeux rouges et fatigue au PoC de Bokuda 1 à Gemena), 1 alerte notifiée dans le délai (100 %) et 1 cas suspect référé."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "points-d-entree",
+  "province": null,
+  "genre": "defi",
+  "texte": "L’activation incomplète des points, la faible complétude des rapports dans certaines provinces (comme au Haut-Uélé avec 4/17 rapports, soit 23,5 %, en raison de la connectivité et de la mobilité) et les refus ou transferts incomplets."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "301 échantillons reçus, 299 analysés, 2 en cours; positivité de 11 % sur nouveaux (20/188), 30 % sur reprélèvements (16/54) et 36,8 % (21/57) sur les échantillons de décès."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "laboratoire",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "6 échantillons prélevés et réceptionnés (5 vivants, 1 décès), tous de nouveaux suspects, 0 reprélèvement; 1 nouveau cas confirmé et validé (vivant)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "244 échantillons reçus et testés (0 en cours): 92 nouveaux échantillons de vivants (24 positifs, 26,1 %), 68 reprélèvements (11 positifs, 16,2 %) et 84 échantillons de décès (15 positifs, 17,9 %)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "16 nouveaux échantillons reçus le 09/12/2026 (0 reprélèvement), 12 analysés, 0 positif, 3 en cours (après 1 échantillon non conforme signalé à Bondo et des analyses de 9 à 20 échantillons les 06–08/12)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "3/13 laboratoires (23,1 %); 17 échantillons (14 sang total et 3 swab); 60 positifs (55 / 50; 0 vivant et décès positifs initiaux; 0 sang total)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "laboratoire",
+  "province": null,
+  "genre": "defi",
+  "texte": "la réalisation effective des prélèvements et swabs face aux refus familiaux (par exemple en Tshopo avec 2/13 swabs réalisés et 10/28 suspects prélevés) ainsi que la gestion des échantillons non conformes ou en attente."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "pci",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages dotés (20,8 %), 0 PPL infecté sur 40 cas remontés (évaluation du risque: 22/49 à haut risque); 21 évaluations score card réalisées (score moyen 32,5 %, 0/21 > 80 %); 4/21 ESS avec triage à circuit unidirectionnel; 53 780 L d'approvisionnement en eau notés."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "pci",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "0 cas confirmé du jour; évaluation PCI/WASH de 2 écoles (Wapinda et Libando) et 2e évaluation PCI/WASH du CS Wapinda 1; évaluation PCI de l'ITM Sarazo à Yakoma (score de 16,8 %); 0 alerte décès."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "pci",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "suivi et accompagnement des prestataires de soins dans 20/20 ESS prioritaires sur 3 ZS (Buta, Viadana, Ganga); briefing de 96/96 prestataires de soins (100 %) et 19/19 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards PCI/WASH. Fonctionnalité des DLM constatée à l'HGR Viadana (6/6), CS Kavio (2/2), HGR Buta (8/8) et CS Nakeldi (3/3); triage fonctionnel à l'HGR Ganga (non fonctionnel à l'HGR Buta);"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "pci",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "1 ZS touchée sur 8/13; 1/1 cas confirmé du jour (taux d'ouverture 100 %); 1/0 ring ouvert (100 %); 1/0 ménage décontaminé (100 %, notamment décontamination d'un ménage dans la ZS Wamba et du CH Kibali); 0 ESS décontaminé; cumul de 57 PPL infectés."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "pci",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "0 cas confirmé du jour; 0 ring ouvert/planifié à ce jour (cumul rings ouverts et fermés: 2; cumul ménages décontaminés: 16; cumul FOSA décontaminées: 8; cumul cas confirmés: 2; aucun PPL infecté). Suivi de la réhabilitation du CTE de Gemena."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "pci",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "18/38 ambulances opérationnelles (7 en panne); 27 patients évacués; 19/23 rings ouverts; 55/59 ménages décontaminés et 9/11 FOSA décontaminées."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "pci",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "activités de formation, dotation en gel hydroalcoolique (122 flacons de 100 ml à Bafwasende), décontamination de ménage/ESS,"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "eds",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "108 alertes (dont 13 reports de la veille), 62/108 EDS réalisées (57,4 %), 79/91 corps swabés (16 échecs / 15 %), 27 reports en fin de journée (notamment à Bunia, Nizi, Mambasa, Mandima)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "eds",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "réalisation d'EDS et swabs (dont 1 EDS et 1 swab sur 8 alertes communautaires dans le tableau EDS)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "eds",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "7 alertes du jour, 6 EDS réalisées (3 à Watsa, 1 à Isiro, 2 à Wamba), 1 échec, 6 corps swabés (2 à Watsa, 2 à Isiro, 2 à Wamba), 0 report en fin de journée."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "eds",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le déficit d'infrastructures WASH, d'eau potable/stockage, de zones de triage et d'équipements ou véhicules — particulièrement marqué au Bas-Uélé (17/20 ESS prioritaires sans eau/stockage 72 h, 16/20 sans triage fonctionnel, seulement 20,6 % de prestataires formés) et en Ituri (seulement 18/38 ambulances opération-nelles). Les reports d'alertes en fin de journée, les échecs de prélèvement ou refus familiaux et le manque de moyens/incinérateurs — notamment au Nord-Kivu (76 reports au jour suivant), en Ituri (27 reports et 15 % d'échecs de swabs) et en Tshopo (absence d'incinérateurs dans les morgues et faible mobilisation des agents de morgue formés)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "679 patients aux lits (194 confirmés, 485 suspects), dont 19 malades critiques (17 à Beni, 2 à Oicha); 186 admissions (24 confirmés, 162 suspects; 0 refus, 0 réadmission); 159 sorties (4 guéris, 143 non-cas, 0 sortie sans avis médical, 12 décès dont 1 suspect et 11 confirmés). Occupation des lits: 448/562 global (80 %), 184/289 confirmés (64 %), 264/273 suspects (97 %) et 2 enfants séparés pris en charge à la crèche, 4 confirmés instables sous régime spécifique, 0 ménage ayant reçu une DGV, 2 enfants (0–59 mois) et FEFA avec malnutrition aiguë pris en charge, 2 nourrissons séparés/orphelins (0–23 mois) sous SLM,"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "prise-en-charge",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "29 % d'occupation globale des lits (37 % suspects, 21 % confirmés); 313 patients aux lits (113 confirmés, 200 suspects); 60 nouvelles admissions (tous suspects, dont 4 en phase avancée); 69 sorties (7 guéris, 49 non-cas, 12 décès dont 5 confirmés, 1 sortie sans avis médical à Niania); 29 malades critiques et 287/289 patients (99,3 %) ont reçu un repas chaud; prise en charge nutritionnelle assurée pour les nourrissons sous LNPE/SLM (12/12 au CTE, 10/10 à la crèche, 100/100 en communauté), cas MAS (2/2), MAM (3/3) et adultes dénutris (7/7)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés); 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 guéris, 6 non-cas et 1 décès confirmé au CTE de Durba), 1 décès du jour, 6 mouvements d'ambulance (2 ZS Watsa, 2 ZS Isiro, 2 ZS Rungu), 0 sans alimentation, 0 évadé et 21 patients, 27 PPL et 20 accompagnants ont reçu 3 repas chauds dans les ZS de Boma Mangbetu, Wamba, Pawa, Isiro et Watsa."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "61 guéris cumulés; réhabilitation du CT Lubunga; 4 patients aux lits (1 confirmé, 3 suspects), 1 nouvelle admission (confirmé), 3 sorties (2 guéris, 1 non-cas), 0 décès du jour, 1/1 course d'ambulance réalisée (100 %). Occupation: CTE Météo à 3/36 global (8,3 %: suspects 2/18 soit 11,1 %, confirmés 1/18 soit 5,6 %), CT Kongakonga à 1/4 (25 %), CT Bafwasende à 0/4 (0 %) et soutien alimentaire et nutritionnel assuré à 100 % des confirmés (1), suspects (3) et PPL (47); PECH pour bébés séparés de mères positives MVE (1 confirmé, 3 suspects; 2 guéris, 1 non-cas, 0 décès); PEP: cumul de 972 cas dont 753 CHR sous traitement, 914 traitements post-expositionnels (725 terminés, 70 interrompus, 119 en cours, 10 sans consentement signé)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "12 suspects aux lits (4 au CTE de Yakoma, 8 au CTE de Wapinda), 0 cas confirmé hospitalisé, 1 nouvelle admission (suspect), 3 sorties (non-cas), 0 décès. Taux d'occupation des lits suspects de 37,5 % (0 % pour les confirmés); cumul de 11 cas confirmés, 9 guéris et 2 décès."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "prise-en-charge",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "3 suspects aux lits (1 à Gemena, 2 à Libenge), 0 cas confirmé hospitalisé, 0 nouvelle admission, 0 PPL, 0 sortie, 0 patient évacué. Taux d'occupation global de 3/60 (5 %) (3/30 soit 10 % pour les suspects; 1/16 soit 6 % en zone confirmée); cumul de 1 guéri déclaré et 67 personnes enregistrées (62 non-cas / 92 %, 2 cas confirmés / 4 % dont 1 décès au CSR Gwaka — létalité 50 % sur confirmés, et 34 % en attente de résultat) et appui alimentaire effectif dans les CTE de Gemena, Zongo et Mbaya (1/3 repas patients, 33,3 %); visite et supervision conjointe (Logistique, PCI, PECH) au CTE de Gemena; réunions journalières et suivi clinique planifiés."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "prise-en-charge",
+  "province": null,
+  "genre": "defi",
+  "texte": "La motivation et la disponibilité des prestataires ainsi que l'approvisionnement en intrants et régimes spécifiques illustré au Nord-Kivu par la grève des prestataires du CT de Masereka, en Tshopo par le manque de produits de spécialité au CTE et d'un nombre suffisant de CT, ou au Sud-Ubangi par la faible motivation des prestataires."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "vaccination",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "4 237 hommes pré-enregistrés, 3 234 femmes pré-enregistrées, 7 471 totaux pré-enregistrés; 3 718 hommes vaccinés, 2 841 femmes vaccinées, 6 559 total vaccinés (87,8 % de couverture); 10 100 doses reçues, 6 559 utilisées, 3 541 restantes; ZS qui vaccine: Watsa."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "vaccination",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "288 vaccinés le 09/12/2026 (181 à Beni, 73 à Katwa, 34 à Butembo, dont 48 contacts à haut risque); 8 019 vaccinés cumulés (4 345 hommes, 3 674 femmes; 6 897 PPL et 1 122 contacts déclarés dont 517 à haut risque) dans 7 ZS déclarantes (Beni à 64,8 % avec 5 199 vaccinés)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "vaccination",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "16 663 personnes vaccinées (9 849 hommes, 6 814 femmes) pour 14 960 cibles planifiées (111,4 %) et 3 549 pré-enregistrés (469,5 %); 16 800 doses reçues, 16 663 utilisées, 134 restantes; 76 contacts vaccinés; 1 591 MAPI non graves et 0 MAPI grave."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "vaccination",
+  "province": null,
+  "genre": "defi",
+  "texte": "Atteindre une couverture vaccinale complète des contacts autour de chaque cas confirmé dans les zones où la couverture des contacts listés reste partielle (comme en Tshopo avec 25 % à Lubunga et 37,5 % à Tshopo) tout en assurant la pharmacovigilance des MAPI."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "crec",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "48 106 visites à domicile (136 201 personnes atteintes), 1 392 causeries éducatives (157 142 personnes), 226 communications de masse (154 382 personnes), 27 dialogues communautaires (802 personnes), 82 briefings (77 personnes); 920/2 800 alertes cas suspects/décès notifiées, 21/27 feedbacks/infodémies résolus dans les 48 h, 2 844/4 750 personnes engagées, 1/134 incidents résolus dans les 48 h; réinsertion scolaire de 2 écoliers guéris à Katwa, consultation de 43 responsables de structures privées à Beni avec dotation en thermoflashs, et riposte autour des cas à Beni, Mabalako, Oicha et Masereka."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "crec",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "529 alertes communautaires notifiées (dont 235 décès); 34 feedbacks/infodémies et 11 incidents communautaires résolus dans les 48 h; appui aux autres piliers (pré-listage de 477 contacts autour de 18 cas confirmés, facilitation de 21/21 décontaminations et de 48/57 EDS, transfert de 31/47 suspects au CTE, annonce de 9/9 résultats positifs); activités de sensibilisation (visites à domicile, causeries, débats, sensibilisation de masse et 12 émissions radio interactives sur 8 radios)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "crec",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "visites à domicile dans les ZS de Bondo et Ganga (1 129 personnes touchées), sensibilisation de masse à Bondo (152 personnes), causerie éducative à Ganga (50 personnes) et émission radio à Bondo (43 140 personnes),"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "crec",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "causeries éducatives (6 causeries, 694 personnes touchées), VAD (1 VAD, 135 personnes touchées), sensibilisation (160 sensibilisations, 758 personnes touchées), 7 incidents communautaires résolus, 0 plaidoyer réalisé; réunion pédagogique à Bafwasende (DPS, ECZ, OMS) pour planifier la reprise des activités; formation de 80 RECO (18 F, 62 H) sur 8 aires de santé riveraines du fleuve Congo à Lubunga avec l'appui de FHI 360; descentes mixtes CREC/surveillance à Kabondo (cas n° 119 et n° 120, et suspects n° 349, n° 352, n° 353)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "crec",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "58 causeries éducatives (2 841 personnes touchées), 3 VAD (308 personnes touchées), 0 sensibilisation (474 personnes touchées), 0 incident communautaire résolu, 7 alertes communautaires (dont 3 alertes décès); actions sur sites de déplacés internes, appui PCI (décontamination ménages ZS Watsa), facilitation EDS (Watsa et Isiro), sensibilisation d'élèves (ZS Wamba) et appui à la surveillance (listage des contacts)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "crec",
+  "province": null,
+  "genre": "defi",
+  "texte": "La persistance des résistances, refus de collaboration et rumeurs/plaintes communautaires ainsi que la complétude ou la mobilité des équipes — illustrées au Nord-Kivu par les réticences autour de la décontamination/EDS et les plaintes sur les repas ou résultats de laboratoire à Beni, en Tshopo par les refus à Kabondo, ou en Ituri par la complétude des rapports CREC à 36 % (10/28) et la mobilité insuffisante."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psychosocial",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "7/7 ZS ayant notifié couvertes; 1/1 nouveau cas confirmé; 1/1 dernier cas confirmé (100 %) et 2/2 cas confirmés en suivi (100 %) pris en charge; 2/2 nouveaux suspects (100 %) et 3/3 suspects en suivi (100 %) pris en charge; 3 ménages accompagnés, 1 PPL soutenu, 1 résistance notifiée, 5 annonces de résultats (dont 1 positif)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psychosocial",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "15/28 ZS affectées couvertes; 21/28 derniers cas confirmés et 57/99 cas confirmés en suivi pris en charge; 38/60 nouveaux suspects et 66/140 suspects en suivi pris en charge; 173 accompagnants et 44 PPL soutenus; 38/39 guéris suivis en communauté; 41 annonces de résultats (dont 21 positifs) et 21/28 nouveaux cas confirmés suivis; 9/9 enfants suivis en crèche; 5/7 ménages d'enfants séparés/orphelins accompagnés; 58 guéris réinsérés; 653 guéris reçus sur 2 550 cumulés (25,6 %);"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psychosocial",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "6/8 ZS touchées couvertes; 2 nouveaux cas confirmés; 12 enfants suivis; 0 enfant séparé ou orphelin; 0 guéri réinséré; 21 patients suivis (7 confirmés et 14 suspects), 24 accompagnants, 27 PPL et 0 membre de ménage; 0/0 enfant suivi en crèche (66,6 % indiqué); 0 admission en crèche; 0/0 réunification familiale; 2 annonces de résultats; 2 appuis EDS."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psychosocial",
+  "province": null,
+  "genre": "defi",
+  "texte": "L’insuffisance de couverture ou de ressources d'appui et d'accueil — comme la faible proportion de guéris reçus/suivis et l'insuffisance de kits pour ménages d'orphelins en Ituri (25,6 % de guéris reçus), l'absence de crèche au Haut-Uélé ou le besoin de formation des APS et d'unités/motos en Tshopo."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "logistique",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "livraison d'intrants PCI à Beni (50 flacons de gel 100 ml, 100 thermoflashs), colisage pour Mutwanga/Kasindi Lubiria et nutrition pour Lubero, déploiement de 3 véhicules (vaccination à Beni/Ngongolio, psychosocial à Kalunguta, PCI/WASH à Oicha). 10 500 doses reçues, 8 019 utilisées, 2 480 restantes (847 études BRAVO, 1 633 vaccination compassionnelle), 1 dose perdue; 24 MAPI non graves et 1 MAPI grave (déjà sortie)"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "logistique",
+  "province": null,
+  "genre": "defi",
+  "texte": "Particulièrement marqué au Bas-Uele (17/20 ESS prioritaires sans eau/stockage 72 h, 16/20 sans triage fonctionnel, seulement 20,6 % de prestataires formés) et en Ituri (seulement 18/38 ambulances opérationnelles)."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "securite",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "présence permanente d'éléments de garde et d'intervention, sécurisation de la riposte, participa-tion aux réunions de coordination provinciale et nationale (demande de cartographie des zones d'accès diffi-cile) et évaluation d'une situation sécuritaire provinciale jugée calme sauf imprévu."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "securite",
+  "province": null,
+  "genre": "defi",
+  "texte": "La protection et le soutien logistique des agents engagés — notamment la non-érection de guérites exposant policiers et militaires aux intempéries, la non-prise en compte de leur ration alimentaire, le manque de partage de données avec les autres piliers, le manque de mobilité et les défis communicationnels."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psea",
+  "province": null,
+  "genre": "situation",
+  "texte": " Nord-Kivu formation de 46 membres de 6 CBCM à Beni (27 F, 19 H), briefing de 128 ouvriers du site CTE de Beni (tous signataires du code de bonne conduite) et sensibilisations à Beni, Butembo et Mutwanga."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le principal défi PSEA est la faible connaissance du mécanisme de signalement et la sous-déclaration des activités par les partenaires sur le terrain, avec seulement 3/34 zones de santé (8,8 %) informées et 2 partenaires rapportant leurs activités au Nord-Kivu (aucune donnée PSEA spécifique n'apparaissant dans les présentations du Bas-Uele, de la Tshopo et du Sud-Ubangi."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Du 24 avril au 15 mai 2026, l'épidémie est passée de la détection des premiers cas suspects à la confirmation biologique du virus Ebola Bundibugyo, conduisant à la déclaration officielle de la 17ᵉ épidémie de Maladie à Virus Ebola en République Démocratique du Congo."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, accompagnée de la mobilisation des fonds."
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Toutefois, 81 nouveaux cas confirmés ont été notifiés dans trois provinces, soit une augmentation de 19,1 % par rapport à la veille (68 cas). La transmission reste particulièrement marquée dans les zones de santé de Rwampara (8), Lolwa (5) et Bunia (4) en Ituri, ainsi que de Beni (26), Mutwanga (4) et Kyondo (3) au Nord-Kivu. Les 50 décès confirmés, dont 35 communautaires et 15 intra-CTE, représentent une hausse de 72,4 % par rapport à la veille. Le taux de suivi des contacts s’établit à 83,8 % (25 394 / 30 309), contre 81,6 % la veille. Il demeure inférieur au seuil de 95 %, particulièrement au Haut-"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "La priorité demeure l’intensification des interventions dans les foyers actifs, l’amélioration du suivi des contacts et la réduction des décès communautaires."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "En date du 10 Décembre 2026, 4 593 alertes ont été notifiées dans les sept provinces ayant transmis leurs données (Bas-Uélé, Ituri, Nord Kivu, Sud Ubangi, Haut-Uélé, Nord Ubangi et Tshopo), dont 4 450 alertes de personnes vivantes et 143 décès. Au total 4 593 ont été vérifiées (100 %). Parmi elles, 439 (9,6%) ont été validées comme cas suspects et 4 154 (90,4%) invalidées. Sur les 439 alertes validées, seulement 370 ont été investiguées (84,3%) dont 216 ont été transférés"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "Le taux de suivi des contacts s’établit à 80,0 % dans les quatre provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (83,8 %) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au Nord-Kivu"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "situation",
+  "texte": "Au 10 décembre 2026, aucun contact n'est sous suivi dans les provinces du Bas-Uélé, du Nord-Ubangi et du Sud-Ubangi. Ces provinces n'ont notifié aucun nouveau cas confirmé de maladie à virus Ebola depuis plus de 21 jours, soit la période d'incubation maximale (Bas-Uélé: 62 jours; Nord-Ubangi: 30 jours; Sud-Ubangi: 79 jours). Tous les contacts recensés ont donc achevé leur suivi de 21 jours, sans qu'aucun cas secondaire n'ait été détecté. Pour ces provinces, le taux de suivi est non applicable (NA). Le Bas-Uélé et le Sud-Ubangi ont franchi le seuil de 42 jours sans nouveau cas confirmé"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "surveillance",
+  "province": null,
+  "genre": "defi",
+  "texte": " Insécurité, déplacements de population, refus et résistances communautaires entravant le suivi des contacts (perdus de vue, refus, zones non couvertes ou partiellement couvertes) et la recherche active.  Écarts entre alertes attendues et notifiées, refus de transfert vers les CTE/CT, cas suspects non acheminés et cas admis en phase avancée ou en état critique."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "167 697 voyageurs passés au 10/12/2026 (contre 155 123 le 09/12), avec 95,1 % de complétude des rapports (59/62), 96,0 % screenés, 95,6 % ayant lavé les mains et 99,6 % sensibilisés; cumul de 77 cas confirmés et 201 corps sans vie rapportés."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "début des travaux de construction de cabanes et d’installations sanitaires au PoC Foner Kasindi; 105 443 voyageurs passés, dont 103 420 (98,1 %) dépistés, lavés les mains et sensibilisés (2 023 refus de lavage des mains, soit 1,9 %); 0 alerte notifiée/validée le jour; complétude des rapports de 91,3 % (21/23) et 16/23 sites stratégiques déclarés (69,6 %);"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "100 % des PoC activés (30) et complétude des rapports de 100 % (26/26); 33 378 voyageurs passés (18 575 hommes, 14 803 femmes), 99,3 % screenés, 99,1 % ayant lavé les mains et 100 % sensibili-sés."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "88 812 passagers enregistrés, dont 88 591 screenés (99,8 %) (221 non screenés / 0,2 %), 0 alerte remontée et complétude des rapports de 14/17 (82,4 %)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "5 588 passagers enregistrés, dont 97,2 % screenés (5 429; 169 refus / 3 %, 98 % ayant lavé les mains (5 297; 95 refus / 2 %) et 81 % sensibilisés (4 546), avec complétude des rapports de 18/22 (82 %) (couverture 22/61 ou 36 %; 0 PoE/PoC stratégique activé); 2 alertes notifiées au PoC PK4 Rive Gauche, invalidées après vérification, 0 alerte vivante validée, 0 corps sans vie intercepté et cumul de 225 alertes notifiées (38 validées, 18 corps sans vie, 0 confirmé)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "72 voyageurs enregistrés sur la période rapportée, avec 100 % de dépistage (screening), 100 % de lavage des mains et 100 % de sensibilisation et 0 alerte notifiée ou validée, 0 corps sans vie intercepté et complétude des rapports indiquée à 66 %."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "4 409 voyageurs passés, dont 96 % screenés, 96 % ayant lavé les mains et 100 % sensibilisés, avec 80 % de complétude des rapports; 0 alerte notifiée, 0 corps sans vie intercepté et 0 cas confirmé (0 % pour les sites stratégiques déclarés)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "points-d-entree",
+  "province": null,
+  "genre": "defi",
+  "texte": "• incidents sécuritaires, hostilité ou refus de contrôle sanitaire/lavage des mains par des voyageurs, entraînant parfois l’interruption temporaire d’activités. • Déficits d’infrastructures, d’eau, d’outils de sensibilisation ou de services PNHF fonctionnels, ainsi que des rap-ports incomplets ou non transmis."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "laboratoire",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "217 échantillons reçus, 210 analysés et 7 en cours; positivité rapportée à 15 % sur les nouveaux (15/98), 10 % sur les reprélèvements (4/40) et 20 % sur les échantillons de décès (14/70), avec notamment des analyses à Beni, Mangina, Katwa, Kalunguta, Biena, Butembo, Kyondo, Masereka, Musienene, Vuhovi, Mutwanga et Oicha."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "laboratoire",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "15 échantillons prélevés et réceptionnés (12 nouveaux suspects prélevés et 3 cas négatifs reprélevés), 0 cas positif reprélevé pour suivi virologique, 0 nouveau cas confirmé validé."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "laboratoire",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "206 échantillons reçus et testés au 10/12/2026 (58 nouveaux, 74 reprélèvements, 74 échantillons de décès); 14 positifs sur 58 nouveaux (24,1 %), 11 sur 74 reprélèvements (14,9 %) et 10 sur 74 échantillons de décès (13,5 %)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "laboratoire",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "14 nouveaux échantillons reçus (14 sang total / 0 swab: 1 à Buta et 13 à Ganga), plus 3 en report (3 sang total); 12 échantillons analysés (12 sang total / 0 swab: 12 négatifs, 0 positif, 0 en cours); (passage supprimé: « 14 positifs … 14 de Buta et 0 d’Isiro »; ces 14 sont les nouveaux échantillons reçus et leur provenance, 0 positif; source: 2026_12_10_SITREP_BAS_UELE.pptx, diapo 13) 5 échantillons non conformes à Ganga (5 sang total hémolysés et 1 insuffisant noté dans le tableau motifs)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "laboratoire",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "18 échantillons traités (17 sang total et 1 swab), avec 3 positifs (3 sang total), dont 2 positifs initiaux (2 vivants, 0 décès) sur un suivi de 3/13 laboratoires (23,1 %)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "laboratoire",
+  "province": null,
+  "genre": "defi",
+  "texte": "• Problèmes de conservation des échantillons et réactifs (chaleur excessive dans les salles, manque de réfrigé-rateurs/congélateurs) menaçant la stabilité des réactifs et le fonctionnement des équipements. • Échantillons non conformes (notamment hémolyse ou volume insuffisant) compromettant l’analyse."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "pci",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "31/43 rings ouverts (72 %), 31/32 ESS décontaminés (96,9 %) et 24/44 ménages décontaminés (54,5 %) (9/24 dotés, 37,5 %); 2 PPL infectés sur 37 cas remontés (Beni et Butembo) et 2/2 évalués à haut risque à Musienene; 12 évaluations score card PCI/WASH réalisées (score moyen 44,5 %)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "pci",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "suivi et accompagnement des prestataires de 20/20 ESS dans 3/3 ZS (10 à Buta, 5 à Viadana, 5 à Ganga); 80/80 prestataires de soins (100 %) et 27/27 hygiénistes (100 %) briefés sur l’hygiène hospitalière en contexte MVE et les précautions standards PCI/WASH; suivi des DLM (fonctionnels à HGR Viadana 6/6, CS Kavio 2/2, HGR Buta 8/8, CS Nakeldi 3/3) et des triages (fonctionnel à HGR Ganga, non fonctionnel à HGR Buta).  Haut-Uélé 1 ZS touchée (0/0 nouveau cas confirmé du jour), 1/1 ring ouvert (100 %), 1/1 ménage décontaminé (100 %) et décontamination d’1 ménage et 1 ESS dans la ZS de Wamba (cumul de 57 PPL infectés)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "pci",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "20/23 rings ouverts, 33/43 ménages décontaminés et 16/19 FOSA décontaminées; le 10/12/2026, 33 ménages et 16 ESS décontaminés (notamment à Bunia, Mandima, Mangala, Rwampara, Mambasa, Komanda, Fataki, Mongbwalu)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "pci",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "réunion du pilier à Bafwasende et début de formation de 15 superviseurs et 3 équipes d’hygiénistes sur la PCI de base; décontamination autour du 121e cas (ménage, CTE, lieux/ESS); dotation de 2 kits d’hygiène (CSR Nehema, CS Développement); suivi de 32 ESS dans 5 ZS avec 192 prestataires briefés; évaluation de 13 PPL au CTE Météo (2 à haut risque)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "eds",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "75 alertes décès reçues (plus 98 en report), 62 EDS réalisés (57 corps swabés, 5 échecs de prélèvement) et 89 en report le lendemain."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "eds",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "rapport de 13 alertes EDS (7 à Makiso, 3 à Mangobo, 3 à Tshopo) avec 0 swab et 0 EDS réalisé à ce stade du report."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "eds",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "3 alertes EDS du jour et 3 EDS réalisés (1 à Watsa, 1 à Isiro, 1 à Dungu), avec 3 corps swabés (1 à Watsa, 1 à Isiro, 1 à Dungu) et 0 report en fin de journée."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "eds",
+  "province": null,
+  "genre": "defi",
+  "texte": "Retards ou écarts dans l’ouverture des rings et la décontamination des ménages/ESS, manque de partenaires WASH dédiés, faible proportion de prestataires formés en PCI-WASH et infrastructures WASH/triage dégra-dées ou absentes (notamment l’accès à l’eau)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "679 en report (194 confirmés, 485 suspects), 137 admissions (10 confirmés, 127 suspects), 131 sorties (6 guéris, 110 non-cas, 15 décès) et 685 aux lits (183 confirmés, 502 suspects) dont 27 malades critiques (Beni 24, Katwa 2, Mutwanga 1); occupation des lits rapportée à 451/562 global, 183/289 confirmés et 268/273 suspects; 25 ambulances disponibles (12/25 utilisées, 48 %; capacité 25/28, 89 %), 41 appels reçus / 41 courses réalisées et réussies (100 %) et 3 enfants séparés pris en charge à la crèche, 4 confirmés instables sous régime spécifique, 3 enfants (0–59 mois) et FEFA MVE avec malnutrition aiguë pris en charge, 6 nourrissons séparés/orphelins (0–23 mois) sous SLM, et 0 ménage ayant reçu une DGV.  Ituri 292 patients aux lits (115 confirmés, 177 suspects), 66 nouvelles admissions (tous suspects, dont 7 en phase avancée) et 69 sorties (6 guéris, 50 non cas, 13 décès dont 9 confirmés); taux d’occupation global de 27 % (33 % suspects, 21 % confirmés); 24 malades critiques signalés; complétude des données à 27/28 (CTE Mangala injoignable)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "prise-en-charge",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "cumul de 288 guéris; taux global d’occupation des lits de 11 % (8 % suspects, 15 % confirmés), avec 20 patients aux lits (7 confirmés) et 13 suspects; 5 nouvelles admissions (5 suspects), 3 sorties (3 non-cas) et 0 décès du jour; 5 mouvements d’ambulance; distribution de 3 repas chauds à 20 patients, 62 PPL et 26 accompagnants dans les ZS de Boma Mangbetu, Wamba, Pawa, Isiro et Watsa et de nutriments pour régimes spécifiques (2 ZS Watsa, 1 ZS Isiro, 2 ZS Wamba)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "prise-en-charge",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "2 nouvelles admissions de suspects au CTE, 3 sorties (dont 3 non cas); 3 patients actifs aux lits (1 confirmé, 2 suspects), taux d’occupation global faible (6,8 %, soit 3/44 lits); 2 appels/courses d’ambulance réussis et poursuite du traitement expérimental (cumul de 86 cas confirmés traités: 3 au MBP134 et 83 au Remdesivir; réception d’un lot de médicaments) et du traitement post-expositionnel (PEP); distribution de repas chauds aux patients (1 confirmé, 2 suspects) et à 47 PPL."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "prise-en-charge",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "12 suspects en report, 0 nouvelle admission (après 5 le 08/12 et 1 le 09/12), 7 sorties de non-cas et 5 suspects restant au lit (0 confirmé) et Taux d’occupation des lits global de 13,5 % (15,6 % pour les suspects, 0 % pour les confirmés  admissions de suspects (0 confirmé), 0 sortie, 0 décès et 2 suspects restant au lit (0 confirmé) au 10/12/2026; taux d’occupation des lits de 3 % (3 % suspects, 0 % confirmés)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "prise-en-charge",
+  "province": null,
+  "genre": "defi",
+  "texte": "• Parc d’ambulances limité ou en panne réduisant les capacités d’évacuation/transfert, et cas d’évasions ou de refus d’hospitalisation. • Manques ponctuels de vivres/alimentation pour des malades et besoins en nutriments ou régimes spécifiques."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "vaccination",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "7 471 personnes pré-enregistrées (4 237 hommes, 3 234 femmes) et 6 559 vaccinés (3 718 hommes, 2 841 femmes), soit 87,8 % de couverture (10 100 doses reçues, 6 559 utilisées, 3 541 restantes;"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "vaccination",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "346 vaccinés du jour (223 à Beni, 58 à Katwa, 65 à Butembo) et 89 contacts à haut risque (Butsili 76, Butanuka 13); cumul de 8 365 personnes vaccinées (4 499 hommes, 3 866 femmes; 7 209 PPL et 1 156 contacts dont 606 à haut risque, 99,2 % à Beni) sur 10 500 doses reçues (2 134 restantes: 724 étude BRAVO, 1 410 vaccination compassionnelle); 27 MAPI non graves et 1 MAPI grave (déjà sorti)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "vaccination",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "cumul de 6 017 personnes vaccinées (dont 2 640 femmes, 3 452 hommes, 62 femmes enceintes, 201 femmes allaitantes, 3 enfants de 1–5 ans et 12–17 ans), avec notamment 3 vaccinés du jour à Bunia (cumul 3 118) et 25 à Rwampara (cumul 2 025)"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "vaccination",
+  "province": null,
+  "genre": "defi",
+  "texte": "Atteindre une couverture vaccinale complète des contacts autour de chaque cas confirmé dans les zones où la couverture des contacts listés reste partielle (comme en Tshopo avec 25 % à Lubunga et 37,5 % à Tshopo) tout en assurant la pharmacovigilance des MAPI."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "briefings d’artistes musiciens et de personnes vivant avec handicap; sensibilisation d’étudiants déplacés à l’UCG de Butembo; actions dans les 48 h autour des derniers cas à Beni, Butembo, Katwa, Oicha et Lubero; 38 577 visites à domicile (114 241 personnes), 436 causeries éducatives (19 692), 153 communications de masse (20 720), 24 dialogues communautaires (855) et 7 briefings (493) (385 VAD (11 424 personnes), 1 436 causeries, 207 207 personnes, 207 briefings; source: NK_SYNTHESE_DU_1012_2026_VF_1.pptx, diapo 40); 23/29 infodémies/feedbacks et 13/22 incidents résolus dans les 48 h; appui aux EDS et transferts de suspects."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": "Sud-Ubangi",
+  "genre": "situation",
+  "texte": "visites à domicile dans les ZS de Bominenge, Gemena, Mbaya et Zongo (1 420 personnes touchées), causeries éducatives dans les ZS de Gemena et Zongo (47 personnes touchées) et sensibilisation de masse dans les ZS de Bulu et Mbaya (570 personnes touchées)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "37 suspects en report (0 confirmé), 9 nouvelles admissions de suspects (0 confirmé), 13 sorties (0 guéri, 13 non-cas, 0 sans avis médical, 0 décès) et 46 suspects restant au lit (0 confirmé) au 10/12/2026 (taux d’occupation des lits affiché à 0 %)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "1 visite à domicile (19 personnes), 5 causeries éducatives (11 personnes) et 1 sensibilisation de masse (60 personnes); dialogue communautaire à Kilanga (PK8, 49 leaders) et sensibilisation scolaire à Kibibi (142 personnes); appui aux réunions SGI des AS Umoja et Bolonge et suivi des refus/résistances (suspects n° 371, 372, 374, 381); résolution de feedbacks/rumeurs (notamment dans l’AS Marie Antoinette)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "58 causeries éducatives (2 841 personnes touchées, notamment avec des motards), 3 visites à domicile (308 personnes), appui à la décontamination d’1 ménage (ZS Wamba), facilitation d’EDS (Watsa, Isiro), sensibilisation d’élèves (Wamba, 474 personnes) et appui au listage des contacts; 6 alertes communautaires (dont 2 décès) et 2 feedbacks/infodémies reçus, dont 0 résolu dans les 48 h."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": "Nord-Ubangi",
+  "genre": "situation",
+  "texte": "2 087 personnes touchées (843 hommes, 1 244 femmes) dans les ZS de Yakoma et Wapinda, dont 1 519 personnes lors de visites à domicile (217 ménages), 420 élèves lors d’une sensibilisation de masse (Hoto Mbanza), 145 leaders et enseignants lors de causeries éducatives, et 3 plaidoyers auprès d’autorités scolaires."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "visites à domicile dans la ZS de Ganga (547 personnes touchées), sensibilisation de masse dans la ZS de Poko (167 personnes), causerie éducative dans la ZS de Ganga (23 personnes) et émission radio dans la ZS de Bondo (43 140 personnes)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "crec",
+  "province": null,
+  "genre": "defi",
+  "texte": "Rumeurs, défiance, plaintes sans réponse perçue et résistances communautaires face aux mesures de riposte, nécessitant de renforcer l’engagement de proximité et la gestion rapide des feedbacks et incidents."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psychosocial",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "soutien psychologique à 1 cas confirmé au CTE Météo; psychoéducation de 7 cas suspects (dont 4 au CTE Météo) et de 22 personnes/accompagnants/PPL sur les gestes barrières; annonce de résultats à 2 cas négatifs et descentes sur le terrain pour des cas suspects (n° 352, n° 353 à Kibibi/Kabondo et cas de 47 ans au CM La Famille); accompagnement de ménages et appui au brisement des résistances."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psychosocial",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "15/28 ZS affectées couvertes; prise en charge de 30/39 derniers cas confirmés et 73/92 en cours de suivi, 38/66 nouveaux suspects et 83/111 en cours de suivi, 223 accompagnants, 41 PPL, 19/26 guéris suivis en communauté et 53 annonces de résultats (dont 30 positifs); 70 enfants suivis, 13/15 ménages d’enfants séparés/orphelins accompagnés, 5/6 guéris réinsérés et 24/24 enfants suivis en crèche (1 admission)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psychosocial",
+  "province": "Haut-Uélé",
+  "genre": "situation",
+  "texte": "couverture de 6/8 ZS touchées; prise en charge de 20 patients, suivi de 24 accompagnants, 62 PPL et 0 membre des ménages; 8 annonces de résultats, 12 enfants suivis, 0 enfant séparé/orphelin et 0 guéri réinséré."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psychosocial",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "appui au briefing des membres SMSPS et APS de Lubero et Biena avec l’OMS; couverture de 8/8 ZS ayant notifié des cas (100 %); prise en charge de 34/41 cas confirmés du jour (dont 9 reports, 82,9 %) et 89 anciens cas suivis, 228/254 nouveaux suspects (89,8 %) et 121 anciens suspects suivis; 123 an-nonces de résultats (41 positifs, 33,3 %); accompagnement de 4/6 enfants en crèche, 45/66 orphelins/enfants séparés en communauté (avec l’UNICEF), psychoéducation de 111 hommes, 129 femmes et 75 enfants, 142 ménages accompagnés, 45 PPL soutenus, 14/20 guéris suivis en communauté (70 %), 12 réinsérés et brise-ment de résistances pour transferts de cas confirmés (2 Beni, 1 Mutwanga, 2 Oicha)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psychosocial",
+  "province": null,
+  "genre": "defi",
+  "texte": "Attente de paiement de primes par des membres du pilier, manque de moyens logistiques, absence de crèches dans plusieurs zones affectées et insuffisance de kits de réinsertion ou d’assistance pour les guéris, orphelins/enfants séparés et ménages vulnérables."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "logistique",
+  "province": null,
+  "genre": "situation",
+  "texte": " Nord-Kivu livraison d’intrants nutritionnels à la ZS de Lubero (150 cartons de Plumpy’Nut, 15 de F75, 10 de F100, 80 d’ENOV Nutributter) et déploiement de 2 véhicules mobiles; livraison d’intrants PCI à la ZS de Mutwanga / AS Kasindi et Lubiria (100 sacs poubelles, 200 combinaisons Tyvek, 140 écrans faciaux, 500 masques médicaux, 20 lunettes de protection, 20 paires de bottes en plastique, 500 blouses jetables, 20 paires de gants de ménage, 50 boîtes de gants nitrile et 30 thermoflashs)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "logistique",
+  "province": "Tshopo",
+  "genre": "situation",
+  "texte": "réception d’intrants de laboratoire (OMS); suivi des travaux de réhabilitation des centres d’isolement de Makiso (financement INSP) et de Lubunga (MSF); gestion des stocks et appui au transport/déploiement des intrants pour les piliers."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "logistique",
+  "province": null,
+  "genre": "defi",
+  "texte": "Manque de mobilité, absence de guérites exposant les agents de garde/intervention aux intempéries et non-prise en compte de rations alimentaires pour les équipes déployées sur le terrain."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "securite",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "Escorte et sécurisation: accompagnement et couverture sécuritaire des équipes EDS pour des enterrements de cas confirmés au cimetière de Bundji (ZS Beni) et des équipes PCI pour la décontamination de ménages (Benengule, Kasanga, Mukulya) et de centres médicaux (CM Amani Ni Dawa et CM Beracau à Kasanga, ZS Beni)."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "securite",
+  "province": "Bas-Uélé",
+  "genre": "situation",
+  "texte": "présence permanente d’éléments de garde et d’intervention, sécurisation de la riposte et évaluation sécuritaire provinciale jugée calme sauf imprévu."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "securite",
+  "province": null,
+  "genre": "defi",
+  "texte": "La protection et le soutien logistique des agents engagés — notamment la non-érection de guérites exposant policiers et militaires aux intempéries, la non-prise en compte de leur ration alimentaire, le manque de partage de données avec les autres piliers, le manque de mobilité et les défis communicationnels."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psea",
+  "province": "Nord-Kivu",
+  "genre": "situation",
+  "texte": "briefing de 11 prestataires de chantiers à Butembo (avec signature du code de bonne conduite, appui IOM); sensibilisations et dialogues à Beni (227 personnes à l’église CBCA), Butembo (35 participants à un dialogue communautaire et 22 femmes enceintes au CH Maman Musai) et Katwa (63 responsables d’ONG/leaders communautaires, 17 déplacés au stade Mabaga et 30 soignants au CH pour handicapés) avec vulgarisation des numéros verts 495555 et 151."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psea",
+  "province": "Ituri",
+  "genre": "situation",
+  "texte": "briefings/formations à Bunia (25 participants Croix-Rouge/hygiénistes), Komanda (100 participants sur 20 focus groupes) et Mambasa (21 hôteliers), sensibilisation de 35 femmes/filles à Bunia et poursuite de l’affichage/distribution de dépliants."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Le principal défi PSEA est la faible connaissance du mécanisme de signalement et la sous-déclaration des activités par les partenaires sur le terrain, avec seulement 3/34 zones de santé (8,8 %) informées et 2 partenaires rapportant leurs activités au Nord-Kivu (aucune donnée PSEA spécifique n'apparaissant dans les présentations du Bas-Uélé, de la Tshopo et du Sud-Ubangi."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Du 24 avril au 15 mai 2026, l'épidémie est passée de la détection des premiers cas suspects à la confirmation biologique du virus Ebola Bundibugyo, conduisant à la déclaration officielle de la 17ᵉ épidémie de Maladie à Virus Ebola en République Démocratique du Congo."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, accompagnée de la mobilisation des fonds."
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "pilier": "psea",
+  "province": null,
+  "genre": "defi",
+  "texte": "Toutefois, 68 nouveaux cas confirmés ont été notifiés dans trois provinces, soit une diminution de 16,0 % par rapport à la veille (81 cas). La transmission reste particulièrement marquée dans les zones de santé de Beni (19 cas), Bunia (8), Katwa(7), Rwampara (4), Butembo (4), Kyondo (4), Lita (3), Mandima(3) et Kalunguta(3) Les 50 décès confirmés, dont 27 communautaires et 23 intra-CTE, représentent une stabilité (0,0 %) par rapport à la veille. Le taux de suivi des contacts s’établit à 80,0 % (24 700/ 30 877), contre 83,8 % la veille. Il demeure inférieur au seuil de 95 %, particulièrement au Nord-Kivu (76,5%) et Haut-Uélé (63,9 %). La priorité demeure l’intensification des interventions dans les foyers actifs, l’amélioration du suivi des contacts et la réduction des décès communautaires."
  }
 ]

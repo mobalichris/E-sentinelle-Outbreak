@@ -2470,5 +2470,190 @@
   "jour_pec": 10,
   "cumul_pec": null,
   "extrait": "Cette situation fait suite à l'enregistrement de 60 nouvelles admissions et de 51 sorties (comprenant 10 guéris, 43 non-cas et 7 décès confirmés), tandis que 26 malades critiques sont pris e"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "province": null,
+  "cumul": 3637,
+  "jour": 25,
+  "extrait": "25 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 2,
+  "cumul_pec": null,
+  "extrait": "atients aux lits (170 confirmés et 446 suspects), après 189 admissions (24 confirmés et 165 suspects) et 160 sorties (2 guéris, 145 non-cas et 13 décès)"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 13,
+  "cumul_pec": null,
+  "extrait": "es critiques, 45 ambulances (38 opérationnelles, 7 en panne), 83 nouvelles admissions (tous suspects) et 92 sorties (13 guéris, 68 non-cas, 9 décès dont 5 confirmés et 2 sorties sans avis médical)"
+ },
+ {
+  "date": "2026-12-07",
+  "sitrep": 207,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": 4,
+  "cumul_pec": null,
+  "extrait": "21 patients aux lits (13 confirmés et 8 suspects), 10 nouvelles admissions (8 suspects et 2 confirmés), 6 sorties (4 guéris et 2 non-cas), 1 décès du jour (confirmé, CTE Isiro)"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "province": null,
+  "cumul": 3658,
+  "jour": 21,
+  "extrait": "21 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 8,
+  "cumul_pec": null,
+  "extrait": ", confirmés 180/289 soit 62 %, suspects 245/273 soit 90 %), 179 admissions (30 confirmés, 165 suspects), 143 sorties (8 guéris à Beni et Butembo, 125 non cas, 10 décès dont 8 confirmés et 2 suspects, 0 sor"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 10,
+  "cumul_pec": 2543,
+  "extrait": "taux global d'occupation de 30 %: 20 % confirmés, 39 % suspects), 80 nouvelles admissions, 73 sorties (10 guéris, 55 non cas, 7 décès dont 6 confirmés, 1 sortie sans avis médical à Rwankole)"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 286,
+  "extrait": "25 patients aux lits (9 confirmés, 16 suspects), 8 nouvelles admissions, 2 sorties, 2 décès du jour, 286 guéris cumulés et un taux global d'occupation des lits de 14 %"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "province": "Bas-Uélé",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 8,
+  "extrait": "ment au total, 0 confirmé), 2 sorties déclarées non cas (Buta et Viadana) et un cumul de 13 confirmés (9 vivants dont 8 guéris, 4 décès)"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 55,
+  "extrait": "lits soit 11,4 %), 2 nouvelles admissions de suspects et 0 sortie, sur un cumul de 972 patients (dont 85 confirmés: 55 guéris, 27 décédés, 1 évadé, 2 en traitement"
+ },
+ {
+  "date": "2026-12-08",
+  "sitrep": 208,
+  "province": "Nord-Ubangi",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 9,
+  "extrait": "0 cas confirmé en isolement (cumul de 11 cas confirmés: 9 vivants dont 9 guéris, 2 décès), 14 suspects hospitalisés au stade léger (6 au CTE Yakoma, 8 au CTE"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "province": null,
+  "cumul": 3671,
+  "jour": 13,
+  "extrait": "13 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 4,
+  "cumul_pec": null,
+  "extrait": "159 sorties (4 guéris, 143 non-cas, 0 sortie sans avis médical, 12 décès dont 1 suspect et 11 confir"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 7,
+  "cumul_pec": null,
+  "extrait": "69 sorties (7 guéris, 49 non-cas, 12 décès dont 5 confirmés, 1 sortie sans avis médical à Niania)"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": 2,
+  "cumul_pec": null,
+  "extrait": "21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 guéris, 6 non-cas et 1 décès confirmé au CTE de Durba), 1 décès du jour, 6 mouvements"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": 2,
+  "cumul_pec": 61,
+  "extrait": "61 guéris cumulés"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "province": "Sud-Ubangi",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 1,
+  "extrait": "cumul de 1 guéri déclaré et 67 personnes enregistrées (62 non-cas / 92 %, 2 cas confirmés / 4 %"
+ },
+ {
+  "date": "2026-12-09",
+  "sitrep": 209,
+  "province": "Nord-Ubangi",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 9,
+  "extrait": "cumul de 11 cas confirmés, 9 guéris et 2 décès"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "province": null,
+  "cumul": 3683,
+  "jour": 12,
+  "extrait": "12 patients ont été déclarés guéris"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 6,
+  "cumul_pec": null,
+  "extrait": "679 en report (194 confirmés, 485 suspects), 137 admissions (10 confirmés, 127 suspects), 131 sorties (6 guéris, 110 non-cas, 15 décès) et 685 aux lits (183 confirmés, 502 suspects) dont 27"
+ },
+ {
+  "date": "2026-12-10",
+  "sitrep": 210,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 288,
+  "extrait": "cumul de 288 guéris"
  }
 ]

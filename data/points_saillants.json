@@ -10032,5 +10032,636 @@
   "texte": "DÉFIS / DÉCISIONS · RÉALISATIONS / CAPACITÉS · ALERTES: 80 · Cumul Décès: 264 · AS touchées: 60/213 ((28,1 %)) · CUMUL GUERIS: 283 · CUMUL PPL TOUCHES: 57 · ZS touchées: 8/13 (61,5 %) · Cumul confirmé: 617 · 13 alertes vérifiées et validées · CAS DU JOUR: 1 (1 vivants, 0 décès) · Haut-Uele · 1 nouveau cas confirmé vivant dans la ZS Pawa, autochtone",
   "source": "SGI DPS HUE07122026VAA.pptx, diapositive 2",
   "pilier": null
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-08",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 1/2 · Coordination → ZS · M → F · BAS-UELE → BUTA · PoC RIVE GAUCHE → 462 · PoC BALE → 175 · KOTELI → PoC SUKISA · PoC KOTELI → 118 · TITULE → PoC MOKENI · GANGA → PoC MOKEZO · PoC BAMBESA → 3% · PoC GARRE DINGILA → ND · PoC MANGITE → 8% · POKO → PoC PK6 · PoC PK2 → 4% · VIADANA → PoC PK12 ISIRO · PoC PK 63 → 464 · PoC NAWIWI → 231 · PoC VIADANA 1 → 179 · PoC ZAMBASENDE → 2% · PoC VIADANA 2 → ND",
+  "source": "2026_12_08 SITREP BAS_UELE.pptx, diapositive 20",
+  "pilier": "points-d-entree",
+  "pil_puces": [
+   "points-d-entree",
+   null,
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree"
+  ]
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-08",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 2/2 · Commentaire: · 18/22 PoC ont rapportés, soit 82% · 5536 personnes sont passés par les PoC/PoE dont 97% ont été screenés, 95% ont lavés les mains et seulement 79,2% ont été sensibilisées à la MVE aux PoE/PoC; · 1 alerte notifiée au PoC Pk4 rive gauche, validée et transféré à l’HGR BUTA · Coordination → ZS · M → F · BAS-UELE → ANGO · DAKWA → BOENDI · DAKWA → MAINIKA · DAKWA → PK5 DAKWA · TOTAL → 5536 · % → 100%",
+  "source": "2026_12_08 SITREP BAS_UELE.pptx, diapositive 21",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-08",
+  "rubrique": "25/11/2026",
+  "texte": "POINTS D’ENTRÉE ET POINTS DE CONTRÔLE:POINT SAILLANT · 1 Alerte vivante a été notifiée et validée après investigation approfondie au PoC Mususa; · N° → ZS · Musienene → Kyambogho",
+  "source": "NK SYNTHESE DU 08 12 2026 VF (1).pptx, diapositive 13",
+  "pilier": "points-d-entree"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-08",
+  "rubrique": "POINT SAILLANT",
+  "texte": "Formation des équipes de la riposte et des prestataires de santé sur le Soutien alimentaire,la prise en charge nutritionnelle,la PCI pool de Butembo et Pool de Beni (ZS de Lubero,Musienene,Katwa,Butembo,Vuhovi,Masereka et Kyondo pour le Pool de Butembo; et ZS de Kalunguta,Beni,Mutwanga,Mabalako et Oicha avec l’appui Technique des experts nationaux et Provinciaux de la Coordination de la Riposte et l’appui financier de l’Unicef à travers IEDA Relief.A gauche pool de Butembo et à droite Pool de Beni.",
+  "source": "NK SYNTHESE DU 08 12 2026 VF (1).pptx, diapositive 23",
+  "pilier": "psychosocial"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-08",
+  "rubrique": "PRÉVENTION ET CONTRÔLE DES INFECTIONS | POINT SAILLANT",
+  "texte": "Mission d’accompagnement dans la Zone de santé de OICHA sur le terrain avec les Superviseurs PCI WASH de sous pilier de la zone de santé sur l ’effectivités des actions PCI WASH autours des cas confirmés",
+  "source": "NK SYNTHESE DU 08 12 2026 VF (1).pptx, diapositive 27",
+  "pilier": "pci"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-08",
+  "rubrique": "CREC: POINTS SAILLANTS",
+  "texte": "L’autorité militaire de MANGUREDJIPA a pris la parole pour conscientiser 59 APA et leaders d’opinion sur la appropriation des mesures préventives de lutte contre la MVE, l’engagement communautaire, la gestion des rumeurs et des réticences par toute la population. · La sortie de 5 guéries de la MVE avec un témoignage qui renforce la communication sur la prise en charge des malades au CTE dans la ZS d’OICHA. Cet évènement a été médiatisé pour démystifier la MVE et redonner confiance aux communautés qui hésitent encore de se rendre au CTE.",
+  "source": "NK SYNTHESE DU 08 12 2026 VF (1).pptx, diapositive 35",
+  "pilier": "crec"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-08",
+  "rubrique": "01/ ACTIVITÉS RÉALISÉES/POINTS SAILLANTS",
+  "texte": "VACCINÉS DU JOUR: · 4 FICHES DE VACCINATION ENREGISTRÉES: 232 VACCINÉS. · ZS KATWA: 30 DANS L’AS VUNGI. · ZS BUTEMBO: 16 DANS L’AS KYANGIKE. · ZS BENI: 186 DANS 2 AS dont: 122 dans l’AS KANZULINZULI et 64 dans l’AS KASANGA. · 31 CONTACTS À HAUT RISQUE. · STOCK ACTUEL DU VACCIN: 2 768 doses. · 954 Doses pour l’étude BRAVO · 1 814 Doses pour la vaccination compassionnelle",
+  "source": "NK SYNTHESE DU 08 12 2026 VF (1).pptx, diapositive 49",
+  "pilier": "vaccination"
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-08",
+  "rubrique": "POINTS SAILLANTS PROVINCE DU Nord-Ubangi DU 08/12/2026",
+  "texte": "FAITS SAILLANTS · J 27 depuis la confirmation du dernier cas",
+  "source": "Nord-Ubangi_Présentations_08 Decembre 2026.pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-08",
+  "rubrique": "Synthèse des données P0E/POC : NORD-UBANGI",
+  "texte": "Coordination → ZS · M → F · NORD-UBANGI → YAKOMA · OFIDA · LIMASA → ND · WAPINDA · Total",
+  "source": "Nord-Ubangi_Présentations_08 Decembre 2026.pptx, diapositive 9",
+  "pilier": "points-d-entree",
+  "pil_puces": [
+   null,
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree"
+  ]
+ },
+ {
+  "province": "Ituri",
+  "date": "2026-12-08",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "77ᵉ cas positif au PoE/PoC · Le pilier Point d’Entrée et Point de Contrôle (PoE-PoC) a enregistré son 77ᵉ cas positif. Il s’agit d’un corps sans vie, intercepté le 30 novembre 2026 au Point de Contrôle de Nzebi, situé dans l’aire de santé de Saio, zone de santé de Mongbwalu. À la suite du prélèvement effectué, le résultat du laboratoire, rendu le 1er décembre 2026, s’est révélé positif à la MVE. · Point de Contrôle · Nzebi · Interception · Résultat positif · Référence du cas: RDC-ITU-MON-26-9927981-MVE",
+  "source": "PRESENTATION ITURI MVE 08 Décembre 2026.pptx, diapositive 11",
+  "pilier": "points-d-entree"
+ },
+ {
+  "province": "Ituri",
+  "date": "2026-12-08",
+  "rubrique": "COMMUNICATION SUR LE RISQUE ET ENGAGEMENT COMMUNAUTAIRE",
+  "texte": "Points saillants: · ZS de KOMANDA: · 60 leaders communautaires et influenceurs des chefferies Walese Vonkutu et Basili briefés sur la gestion des info demies et la remontée des feedbacks communautaires · ZS de BUNIA: · AS Betokomba: Tenue d’1 dialogue communautaire avec les chefs de base sur la problématique des réticences aux interventions autour de cas, signaler les mouvements des populations et le renforcement de la coordination communautaire en faveur de la riposte. · ZS de RWAMPARA: Clôture de trois jours de formation sur la CREC selon l’approche village, au profit d’environ 100 leaders et relais communautaires de l’AS Rwampara, avec l’appui d’Oxfam.",
+  "source": "PRESENTATION ITURI MVE 08 Décembre 2026.pptx, diapositive 25",
+  "pilier": "crec"
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-08",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Accompagner les agents du PNHF aux activités de surveillance contre la MVE-17 à l’Aéroport de Gemena; le seul poste, · Premier Briefing des agents du point de contrôle AKULA sur les signes évocateurs de la MVE 17 par les superviseurs nationaux du PNHF",
+  "source": "PRESENTATION_08-12-2026 (1).pptx, diapositive 13",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-08",
+  "rubrique": "SYNTHESE DES DONNEES: Sud-Ubangi",
+  "texte": "Coordination 1 → ZS · M → F · SUD UBANGI → BULU · GEMENA → GEMENA · ZONGO → ZONGO · LIBENGE ET MAWUYA → LIBENGE · BOKONZI → DONGO · Total → 3 802",
+  "source": "PRESENTATION_08-12-2026 (1).pptx, diapositive 15",
+  "pilier": "surveillance",
+  "pil_puces": [
+   null,
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance"
+  ]
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-08",
+  "rubrique": "COMMENTAIRE DES DONNEES",
+  "texte": "La synthèse ci-haut présente le rapport des activités des différents PoE/PoC du 06/12/2026 · Nombre des voyageurs passés par les PoE/PoC: 3 802 · Nombre des voyageurs Screenés 3 644 · Nombre des voyageurs ayant lavé les mains:3 644 · Nombre des Voyageurs sensibilisés: 3 802 · Nombre d’alertes détectées: 00 · Nombre d’alertes notifiées: 00 · Pourcentage d’alertes notifiées dans le délai requis:00% · Nombre de cas suspects référés: 00",
+  "source": "PRESENTATION_08-12-2026 (1).pptx, diapositive 16",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Haut-Uélé",
+  "date": "2026-12-08",
+  "rubrique": "SYNTHÈSE",
+  "texte": "DÉFIS / DÉCISIONS · RÉALISATIONS / CAPACITÉS · ALERTES: 101 · Cumul Décès: 264 · AS touchées: 60/213 ((28,1 %)) · CUMUL GUERIS: 283 · CUMUL PPL TOUCHES: 57 · ZS touchées: 8/13 (61,5 %) · Cumul confirmé: 619 · 10 alertes vérifiées et validées · CAS DU JOUR: 2 (2 vivants, 0 décès) · Haut-Uele · 1 nouveau cas confirmé vivant dans la ZS Wamba, autochtone · 1 nouveau cas confirmé vivant dans la ZS Watsa, autochtone, contact connu, irrégularité de suivi, J10 · Faible promptitude des rapports des ZS",
+  "source": "SGI DPS HUE08122026VAA.pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "Points Saillants DPS du 08/12/2026",
+  "texte": "Cumul des ZS affectées: 7/23 (30,4%) · Nouvelle ZS affectée: 0 · Cumul des AS affectées: 40/442 (9%) · Nouvelle AS affectée: 0 · Guéris du jour: 0 · Cumul des guéris: 61 · Enfant < 5 ans: 5 (4,2%) · Décès communautaire: 0 · PPL confirmé du jour: 0 (Vivant), 0 (Décès) · Cumul PPL confirmés 28: 23 vivants et 5 Décès · Vivants → 63 (53%) · Contacts Connus → 35 (30,1%) · Contact Connus et Suivis → 30/35 (85,7%) · Agent de santé (cumul) → 28 (23,3%) · Nouveaux Cas Confirmés: 0 → Cumul des Confirmés: 120 · Vivants → Décès · F: 0 (-%) → F: 0 (-%) · M: 0 (-%) → M: 0 (-%)",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 4",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "Synthese",
+  "texte": "Nbre de Nouveau cas MVE Confirmé et validé: 1 (0, 0 vivant, 0 décès) · Cas Négatif MVE Ré prélevés: 1 (1 vivants, 0 décès) · Nbre de cas signalé pour prélèvement, MVE: 12 (11 vivants, 1 décès) · Cas Positif MVE Ré prélevés pour Suivi Virol.: 0 (0 vivants, 0 décès) · Nouveau suspects MVE Prélevé: 11 (10 vivants, 1 décès) · Nbre d’échantillon prélevé et réceptionné: 12 (11 vivants, 1 décès) · Nbre de cas Positif à MVE Négativé: 0 (0 vivant, 0 décès)",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 21",
+  "pilier": "laboratoire"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "ACTIVATION DE 8 PoC FLEUVE SANS EBOLA: Port privé GENERAL, Port privé JALOUX JALOUX, Port privé KALAY, Port privé BOMANI, Port privé LA FORESTIERE, Port privé CIMESTA, Port privé WANGINA ET Port privé DOROTHEE.",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 25",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "SYNTHESE DES DONNEES",
+  "texte": "ZS → PoE/POC · Nombre → 0% · M → F · TSHOPO → MAKISO KISANGNI · MAKISO-KISANGANI → PoC ONATRA · WANYARUKULA → PoC PK 23 RN3 · WANYARUKULA → PoC PK 23 RN4 · BAFWASENDE → PoC BAFWAMBAKO · TSHOPO → PoC PK 15 /AXE BUTA · BAFWASENDE → PoC PK 147 RN 4 (Baego) · BAFWASENDE → AVAKUBI · MAKISO KISANGANI → PORT PRIVE ZIMEX · MAKISO KISANGANI → PORT PRIVE DOKOLO · MAKISO KISANGANI → PORT PRIVE AQUATIC · MAKISO KISANGANI → PORT PRIVE KIROFAL · MAKISO KISANGANI → PORT PRIVE MPAKASA · MAKISO KISANGANI → PORT PRIVE BWETA · MAKISO KISANGANI → PORT PRIVE OFFICE DE ROUTE · MAKISO KISANGANI → PORT PRIVE IAT · MAKISO KISANGANI → PORT TRAVERSE · MAKISO KISANGANI → PORT PRIVE CONGO FUTUR",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 27",
+  "pilier": "points-d-entree"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Nouvelles admissions: 2 · 2 Suspects donc 1 au CT Kongakonga · Sorties: 0 · 6 actifs dont: · 3 cas suspects et · 2 Confirmés CTE METEO · 1 Suspects CT Kongakonga",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 34",
+  "pilier": "prise-en-charge"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Brisement de résistance pour le prélèvement d’un cas suspect isolé à la Polycliniques REKAPI dans la ZS Kanondo; · Appuie à la décontamination du ménage du cas 120 & soutien psychologique à ses 3 enfants orphelins; · Soutien psychologique à 2 Cas confirmés en cours de suivi au CTE Météo; · Psychoéducation de 2 cas suspects en cours de suivi au CTE Météo; · Psychoéducation 281 Personnes dont 260 élèves & enseignants de ZS Lubunga, 3 ZS Mangobo, 7 ZS Tshopo, 3 ZS Wanierukula, 2 ZS Kabondo, 6 Accompagnants au CTE sur le respect des gestes barrières contre la propagation de la MVE.",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 44",
+  "pilier": "psychosocial"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Task Force Présidentielle Ebola 17 → Pilier PCI-WASH-EDS · Investigation approfondie de 13 PPLs; · Assainissement(désherbage) de site d’isolement de HGR Bafwasende ( appui MSF) · Briefing Intégré́ sur la MVE des ECZ, IT/ITA, HGR et les techniciens de Labo/ZS Bafwasende/appui OMS · Décontamination de 2 ménages autour de 120è cas/ZS Kabondo; · Dotation de: - 2/2 Kits d’hygiène dans 2 ESS (CM SILEO, CM Afya Bora et Maman Bwato)/ZS Makiso/Appui MSF; - En intrants PCI 2/2 Kits M2 au BCZ Bafwasende pour les 2 ESS ( CSR BELIKA et CM PNC)/appui OMS · Réalisation d’1 EDS · Suivi et accompagnement de 15 ESS dans 5 ZS dont 156 prestataires ont été briefés sur les précautions standards. · Situation du 09/12/2026",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 50",
+  "pilier": "eds"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "SYNTHÈSE DES ACTIVITÉS AUTOUR DES CAS CONFIRMÉS",
+  "texte": "Zone de Santé → Nb de rings ouverts / prévus · ESS → Ménage · Bafwasende · Makiso-Kis · Tshopo · Kabondo · Mangobo · Tshopo · Lubunga · Total jour · Total cumul → 114/114 · Les activités PCI autour des cas dans les ESS se font avec succès (100%). · Task Force Présidentielle Ebola 17 → Pilier PCI-WASH-EDS · Situation du 09/12/2026",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 53",
+  "pilier": "eds"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "Points saillants",
+  "texte": "Personnel: · Deux agents formés sur MVE (2/14 soit 14,2 %) au CH CONSO de l’AS ROSARIA A MAKISO; · PCI: ·; Non Effectivité de la zone de triage CH CONSO; Pas d’incinérateur fonctionnel ni de trou à placenta; · Outils de collecte: · Absence de +++ Registres ( Accueil, Consultation externe, CPN, Maternité etc…) même ceux qui existent-ils ne sont pas à jour; · Vaccination: · 2/14 Agents vaccinés (14,2%) au niveau de l’ESS visité; · Maternité: · Les accouchements dirigés ne sont pas surveillés par l’utilisation correcte de Partogramme; · Disponibilité des MEG: Faible disponibilité des médicaments essentiels dans l’ESS évalué; · Laboratoire: Absence de certains tests de laboratoire(Test de Glycémie,GS au niveau de l’ESS visité; · A LA ZS de BAFWASENDE · * Briefing intégré de membres de coordination zonale: PNC, Militaire, ECZ, AT, Églises, société civile,... · * Identification de 5 sites sentinelles: HGR, CS KENGE, CS LINDI, CSR BELIKA ET CSR BAFWANDUO · * Partage des outils de collecte de données. · Pilier CEHS-CHS",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 60",
+  "pilier": "continuite"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-08",
+  "rubrique": "Points saillants",
+  "texte": "Réception de 90 Kg de CHLORE (JHPIEGO) · Réception de 44 colis Vit A (UNICEF) dans le cadre de la continuité des services · Suivi des Travaux de réhabilitation du centre d’isolement de MAKISO sous financement (INSP): aménagement des compartiments (chambre individuelle dans la petite salle pour hospitalisation réservé aux suspects · Suivi des travaux de l’isolement de LUBUNGA (MSF)",
+  "source": "Vf_08_12_2026_PRESENTATION__SGI_TSHOPO_064603.pptx, diapositive 80",
+  "pilier": "logistique"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-09",
+  "rubrique": "SYNTHÈSE",
+  "texte": "RÉALISATIONS / CAPACITÉS · Cas confirmés Actifs: 1 · Prélèvement réalisé parmi les suspects: 10/28 (36% prélevés) · Cas confirmés du jour: 1 (1 vivants, 0 décès) · Cumul cas/décès: 121/57 (létalité 47%) · AS touchées: 40/442 (8,8%) · ZS touchées: 7/23 (30 %) · Alertes: 269 (100% vérifiées) · PPL Touchés: 28 · létalité 18 % · Guéris: 63 · 1 nouveau Cas confirmé MVE dans la ZS Makis-Kis (AS Boyoma) · Harmonisation de la base des données des PPL Confirmés MVE avec les Piliers PCI et Prise en Charge",
+  "source": "09_12_2026_PRESENTATION_SGI_TSHOPO-ok.pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-09",
+  "rubrique": "Synthese Labo du 08/12/2026",
+  "texte": "Nbre de Nouveau cas MVE Confirmé et validé: 1 (1, 1 vivant, 0 décès) · Cas Négatif MVE Ré prélevés: 0 (0 vivants, 0 décès) · Nbre de cas signalé pour prélèvement, MVE: 6 (5 vivants, 1 décès) · Cas Positif MVE Ré prélevés pour Suivi Virol.: 0 (0 vivants, 0 décès) · Nouveau suspects MVE Prélevé: 6 (5 vivants, 1 décès) · Nbre d’échantillon prélevé et réceptionné: 6 (5 vivants, 1 décès) · Nbre de cas Positif à MVE Négativé: 0 (0 vivant, 0 décès)",
+  "source": "09_12_2026_PRESENTATION_SGI_TSHOPO-ok.pptx, diapositive 11",
+  "pilier": "laboratoire"
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-09",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 1/2 · Coordination → ZS · M → F · BAS-UELE → BUTA · PoC RIVE GAUCHE → 577 · PoC BALE → ND · KOTELI → PoC SUKISA · PoC KOTELI → 111 · TITULE → PoC MOKENI · GANGA → PoC MOKEZO · PoC BAMBESA → ND · PoC GARRE DINGILA · PoC MANGITE → 0% · POKO → PoC PK6 · PoC PK2 → 137 · VIADANA → PoC PK12 ISIRO · PoC PK 63 → 557 · PoC NAWIWI → 330 · PoC VIADANA 1 → 165 · PoC ZAMBASENDE → 122 · PoC VIADANA 2 → 379",
+  "source": "2026_12_09 SITREP BAS_UELE.pptx, diapositive 15",
+  "pilier": "points-d-entree",
+  "pil_puces": [
+   "points-d-entree",
+   null,
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree"
+  ]
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-09",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 2/2 · Commentaire: · 19/22 PoC ont rapportés, soit 86,4% · 7115 personnes sont passés par les PoC/PoE dont 98,6% ont été screenés, 98,8% ont lavés les mains et seulement 80% ont été sensibilisées à la MVE aux PoE/PoC; · 1 alerte notifiée au PoC Pk2 POKO, validée, Prélévé et Prise en charge au centre hospitalier SIONA · Coordination → ZS · M → F · BAS-UELE → ANGO · DAKWA → BOENDI · DAKWA → MAINIKA · DAKWA → PK5 DAKWA · TOTAL → 7115 · % → 100%",
+  "source": "2026_12_09 SITREP BAS_UELE.pptx, diapositive 16",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-09",
+  "rubrique": "CREC: POINTS SAILLANTS",
+  "texte": "Des leaders communautaires de Muziranduru en ZS de Oicha ont été conscientisés par la CREC à avec l’appui des militaires ougandais pour les amener à l’appropriation des interventions de la communication et la promotion des mesures de prévention contre de la MVE dans différents villages de cette entité de la ZS d’OICHA. · Après un plaidoyer mené auprès de la Sœur Provinciale des sœurs oblates de l’Assomption qui a connu l’implication de l’abbé coordinateur des écoles conventionnées catholiques, la CREC a réussi la réinsertion scolaire de 2 écoliers guéris d’Ebola, victimes de la stigmatisation et qui étaient déjà refoulés de l’EP NYUKI, en ZS de KATWA.",
+  "source": "NK SYNTHESE DU 09 12 2026 VF (1).pptx, diapositive 33",
+  "pilier": "crec"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-09",
+  "rubrique": "CREC: POINTS SAILLANTS",
+  "texte": "Dans le cadre du renforcement de l’implication des structures sanitaires privées dans la riposte contre la MVE dans la ville de Beni, une séance de consultation avec 43 responsables de ces structures a été organisée pour recueillir les préoccupations, partager les expériences et identifier les défis opérationnels auxquels ils font face. · À l’issue des échanges, chaque structure sanitaire participante a ete doté de deux thermoflash pour permettre de bien assurer le pré-triage our la détection précoce des malades suspects de la MVE dans sa structure.",
+  "source": "NK SYNTHESE DU 09 12 2026 VF (1).pptx, diapositive 34",
+  "pilier": "crec"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-09",
+  "rubrique": "PSEAH: POINT SAILLANT",
+  "texte": "Formation des 46 membres des 6 CBCM en redynamisation dans 6 aires de santé de la ZS de Beni, notamment Butsili, Kanzulinzuli, Maboli, Mabakanga, Bundji et Malepe, dont 27 femmes et 19 hommes sur les notions d’EAS/HS, le rôle du CBCM, la réception et l’orientation sure et confidentielle de plaintes et l’approche centrée sur la survivante. Avec l’OMS.",
+  "source": "NK SYNTHESE DU 09 12 2026 VF (1).pptx, diapositive 45",
+  "pilier": "psea"
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-09",
+  "rubrique": "POINTS SAILLANTS PROVINCE DU Nord-Ubangi DU 09/12/2026",
+  "texte": "FAITS SAILLANTS · J 28 depuis la confirmation du dernier cas",
+  "source": "Nord-Ubangi_Présentations_09 Decembre 2026.pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-09",
+  "rubrique": "Tableau synthèse sur la gestion des contacts",
+  "texte": "Aires de santé → Suivi journalier · Report → Nouveaux contacts · YAKOMA → 0% · WAPINDA → 0% · Total → 0%",
+  "source": "Nord-Ubangi_Présentations_09 Decembre 2026.pptx, diapositive 8",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-09",
+  "rubrique": "SYNTHESE DES DONNEES P0E/POC : NORD-UBANGI",
+  "texte": "Coordination → ZS · M → F · NORD-UBANGI → YAKOMA · OFIDA · LIMASA → ND · WAPINDA · Total",
+  "source": "Nord-Ubangi_Présentations_09 Decembre 2026.pptx, diapositive 9",
+  "pilier": "points-d-entree",
+  "pil_puces": [
+   null,
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree"
+  ]
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-09",
+  "rubrique": "Points saillants",
+  "texte": "N° → ZS · NST → SWAB · YAKOMA · WAPINDA · ABUZI · WASOLO · MOBAYI MBONGO · TOTAL · Poursuite des analyses des échantillons en provenance des ZS:",
+  "source": "Nord-Ubangi_Présentations_09 Decembre 2026.pptx, diapositive 12",
+  "pilier": "laboratoire"
+ },
+ {
+  "province": "Ituri",
+  "date": "2026-12-09",
+  "rubrique": "COMMUNICATION SUR LE RISQUE ET ENGAGEMENT COMMUNAUTAIRE",
+  "texte": "Points saillants: · ZS de RWAMPARA: · Tenue d’un meeting public avec plus de 500 habitants dans l’AS Shari sous le leadership du Chef de Groupement sur le renforcement de la vigilance communautaire face à la résurgence de l’épidémie et la levée des résistances communautaires. · ZS de LITA · 30 leaders communautaires dont 6 femmes, briefés sur la communication en appui aux piliers, avec un accent particulier sur les EDS, dans le groupement Luvangire, AS Katoko. Ils ont également plaidé pour la mise à disposition de cercueils après le processus EDS. · ZS de NIZI: · Dialogue communautaire avec 21 personnes (11 femmes) sur l’importance de recourir aux structures de santé disposant d’un personnel qualifié, dans le cadre de la gratuité des soins, afin de prévenir les décès communautaires avec l’appui de FHI 360.",
+  "source": "PRESENTATION ITURI MVE 09 Décembre 2026.pptx, diapositive 26",
+  "pilier": "crec"
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-09",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Une mission conjointe des superviseurs nationaux et de cadre de la coordination provinciale pour activer et briefer les prestataires déployés aux trois (3) points des contrôles dans la zone de santé de Gemena ( BOKUDA1, BOKUDA2, BOYAMBI)",
+  "source": "PRESENTATION_PSGI_MVE_DPS S-UB__09-12-2026.pptx, diapositive 13",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-09",
+  "rubrique": "SYNTHESE DES DONNEES: Sud-Ubangi",
+  "texte": "Coordination 1 → ZS · M → F · SUD UBANGI → BULU · GEMENA → GEMENA · ZONGO → ZONGO · LIBENGE ET MAWUYA → LIBENGE · BOKONZI → DONGO · Total → 5 065",
+  "source": "PRESENTATION_PSGI_MVE_DPS S-UB__09-12-2026.pptx, diapositive 15",
+  "pilier": "surveillance",
+  "pil_puces": [
+   null,
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance",
+   "surveillance"
+  ]
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-09",
+  "rubrique": "COMMENTAIRE DES DONNEES",
+  "texte": "La synthèse ci-haut présente le rapport des activités des différents PoE/PoC du 09/12/2026 · Nombre des voyageurs passés par les PoE/PoC: 5 O65 · Nombre des voyageurs Screennes 4 908 · Nombre des voyageurs ayant lavé les mains:4 908 · Nombre des Voyageurs sensibilisés: 5 065 · Nombre d’alertes détectées: 04 · Nombre d’alertes notifiées: 01 · Pourcentage d’alertes notifiées dans le délai requis:100% · Nombre de cas suspects référés: 01",
+  "source": "PRESENTATION_PSGI_MVE_DPS S-UB__09-12-2026.pptx, diapositive 16",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Haut-Uélé",
+  "date": "2026-12-09",
+  "rubrique": "SYNTHÈSE",
+  "texte": "DÉFIS / DÉCISIONS · RÉALISATIONS / CAPACITÉS · ALERTES: 129 · Cumul Décès: 264 · AS touchées: 60/213 ((28,1 %)) · CUMUL GUERIS: 283 · CUMUL PPL TOUCHES: 57 · ZS touchées: 8/13 (61,5 %) · Cumul confirmé: 619 · 17 alertes vérifiées et validées · CAS DU JOUR: 0 (0 vivants, 0 décès) · Haut-Uele · Faible promptitude des rapports des ZS",
+  "source": "SGI DPS HUE09122026VAA.pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "Points Saillants DPS du 10/12/2026",
+  "texte": "Cumul des ZS affectées: 7/23 (30,4%) · Nouvelle ZS affectée: 0 · Cumul des AS affectées: 40/442 (9%) · Nouvelle AS affectée: 0 · Guéris du jour: 0 · Cumul des guéris: 63 · Enfant < 5 ans: 5 (4,1%) · Décès communautaire: 0 · PPL confirmé du jour: 0 (Vivant), 0 (Décès) · Cumul PPL confirmés 29: 24 vivants et 5 Décès · Vivants → 64 (53%) · Contacts Connus → 35 (30,1%) · Contact Connus et Suivis → 30/35 (85,7%) · Agent de santé (cumul) → 29 (24%) · 2 contacts sont devenus suspects dans la ZS Kabondo, tous deux listés autour du cas n°120, alertés par la Recherche Active · Nouveaux Cas Confirmés: 0 → Cumul des Confirmés: 121 · Vivants → Décès · F: 0 (-%) → F: 0 (-%) · M: 0 (-%) → M: 0 (-%)",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 4",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "Synthese",
+  "texte": "Nbre de Nouveau cas MVE Confirmé et validé: 1 (0, 0 vivant, 0 décès) · Cas Négatif MVE Ré prélevés: 3 (3 vivants, 0 décès) · Nbre de cas signalé pour prélèvement, MVE: 15 (15 vivants, 0 décès) · Cas Positif MVE Ré prélevés pour Suivi Virol.: 0 (0 vivants, 0 décès) · Nouveau suspects MVE Prélevé: 12 (12 vivants, 0 décès) · Nbre d’échantillon prélevé et réceptionné: 15 (15 vivants, 0 décès) · Nbre de cas Positif à MVE Négativé: 0 (0 vivant, 0 décès)",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 23",
+  "pilier": "laboratoire"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "SYNTHESE DES DONNEES",
+  "texte": "ZS → PoE/POC · Nombre → 0% · M → F · TSHOPO → MAKISO KISANGNI · MAKISO-KISANGANI → PoC ONATRA · WANYARUKULA → PoC PK 23 RN3 · WANYARUKULA → PoC PK 23 RN4 · BAFWASENDE → PoC BAFWAMBAKO · TSHOPO → PoC PK 15 /AXE BUTA · BAFWASENDE → PoC PK 147 RN 4 (Baego) · BAFWASENDE → AVAKUBI · MAKISO KISANGANI → PORT PRIVE ZIMEX · MAKISO KISANGANI → PORT PRIVE DOKOLO · MAKISO KISANGANI → PORT PRIVE AQUATIC · MAKISO KISANGANI → PORT PRIVE KIROFAL · MAKISO KISANGANI → PORT PRIVE MPAKASA · MAKISO KISANGANI → PORT PRIVE BWETA · MAKISO KISANGANI → PORT PRIVE OFFICE DE ROUTE · MAKISO KISANGANI → PORT PRIVE IAT · MAKISO KISANGANI → PORT TRAVERSE · MAKISO KISANGANI → PORT PRIVE CONGO FUTUR",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 29",
+  "pilier": "points-d-entree"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Nouvelles admissions: 2 · 2 suspects au CTE · Sorties: 3 · 3 non cas dont 1 CT Kongakonga · 3 actifs dont: · 2 cas suspects et · 1 Confirmés CTE METEO · 0 Suspects CT Kongakonga",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 36",
+  "pilier": "prise-en-charge"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Soutien psychologique à 1 Cas confirmés en cours de suivi au CTE Météo; · Psychoéducation de 7 cas suspects dont 4 en cours de suivi au CTE Météo, 1 HGR MANGOBO, 1 Makiso-Kisangani et 1 ZS TSHOPO; · Préparation psychologique & annonce de résultat à 2 cas negatifs; · Psychoéducation 22 Personnes dont 2 ZS Makiso-Kisangani, 3 ZS Mangobo, 13 ZS Tshopo, 2 ZS Kabondo, 3 Accompagnants au CTE et 1 PPL sur le respect des gestes barrières contre la propagation de la MVE.",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 46",
+  "pilier": "psychosocial"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "POINTS SAILLANTS",
+  "texte": "Task Force Présidentielle Ebola 17 → Pilier PCI-WASH-EDS · Réunion du Pilier PCI_WASH_EDS/ZS Bafwasende; · Début de formation des 15 superviseurs et 3 équipes des hygiénistes sur la PCI de base / ZS Bafwasende; · Investigation approfondie d’1 PPL dont la contamination est liée au soin de santé au CTE/MVE · Décontamination: du CTE et du ménage autour de 121è cas ZS Makiso; CM NDAKO YA ELIKYA après le passage d’un cas suspect/ZS Makiso-Kisangani; · Evaluation de 13 PPLs dont 2 à HR au CTE Météo ZS Makiso kisangani; · Dotation de 2/2 Kits d’hygiène dans 2 ESS (CSR Nehema et CS Développement); · Suivi et accompagnement de 32 ESS dans 5 ZS dont 192 prestataires ont été briefés sur les précautions standards. · Situation du 11/12/2026",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 52",
+  "pilier": "eds"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "SYNTHÈSE DES ACTIVITÉS AUTOUR DES CAS CONFIRMÉS",
+  "texte": "Zone de Santé → Nb de rings ouverts / prévus · ESS → Ménage · Bafwasende · Makiso-Kis · Tshopo · Kabondo · Mangobo · Tshopo · Lubunga · Total jour · Total cumul → 115/115 · Les activités PCI autour des cas dans les ESS se font avec succès (100%). · Task Force Présidentielle Ebola 17 → Pilier PCI-WASH-EDS · Situation du 11/12/2026",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 55",
+  "pilier": "eds"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "Points saillants",
+  "texte": "Personnel: 6 agents sur 9 formés sur la MVE (66,7%) au CS LINDI; 1/10 Agents formés soit 10% au CM Christ Roi · PCI: Non Effectivité de la zone de triage dans les 2 ESS visités; Pas d’incinérateur fonctionnel ni de trou à placenta au CM Christ Roi et Fonctionnalité de l’incinérateur et du trou à placenta au CS LINDI; · Outils de collecte: Absence de +++ Registres ( Accueil, Consultation externe, CPN, Maternité etc…) même ceux qui existent-ils ne sont pas à jour; · Vaccination: · - 9/9 Agents vaccinés (100%) au CS LINDI; 4/10 soit 40% au CM Christ Roi; · - 9 enfants manqués ont manqué à leur rendez de vaccination · Malnutrition: 1 cas de malnutri au CS LINDI référé · Maladies chroniques: 17 PV VIH ont répondu à leur rendez-vous et 5 cas de TB n’ont pas de médicaments au CS LINDI; · Référence: 4 cas référés au CS LINDI; · Maternité: Les accouchements dirigés ne sont pas surveillés par l’utilisation correcte de Partogramme dans les ESS visités et absence de Kit d’accouchement au CS LINDI; · Disponibilité des MEG: Faible disponibilité des médicaments essentiels dans les ESS évalués et rupture en tuberculostatique au CS LINDI; · Laboratoire: Absence de quelques tests de laboratoire de routine (Test de grossesse;Glycémie,GS au niveau des ESS visités); · Pilier CEHS-CHS",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 63",
+  "pilier": "continuite"
+ },
+ {
+  "province": "Tshopo",
+  "date": "2026-12-10",
+  "rubrique": "Points saillants",
+  "texte": "Réception des intrants de laboratoire (RADIONE, Ecouvillon et petit matériel, réactifs) (OMS) · Suivi des Travaux de réhabilitation du centre d’isolement de MAKISO sous financement (INSP): aménagement des compartiments (chambre individuelle dans la petite salle pour hospitalisation réservé aux suspects, crépissage des murs du triage · Suivi des travaux de l’isolement de LUBUNGA (MSF)",
+  "source": "10_12_2026_PRESENTATION_SGI_TSHOPO (1).pptx, diapositive 80",
+  "pilier": "logistique"
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-10",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 1/2 · Coordination → ZS · M → F · BAS-UELE → BUTA · PoC RIVE GAUCHE → 434 · PoC BALE → 341 · KOTELI → PoC SUKISA · PoC KOTELI → 118 · TITULE → PoC MOKENI · GANGA → PoC MOKEZO · PoC BAMBESA → 3% · PoC GARRE DINGILA → ND · PoC MANGITE → 3% · POKO → PoC PK6 · PoC PK2 → 2% · VIADANA → PoC PK12 ISIRO · PoC PK 63 → 464 · PoC NAWIWI → ND · PoC VIADANA 1 → 179 · PoC ZAMBASENDE → 2% · PoC VIADANA 2 → ND",
+  "source": "2026_12_10 SITREP BAS_UELE.pptx, diapositive 19",
+  "pilier": "points-d-entree",
+  "pil_puces": [
+   "points-d-entree",
+   null,
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree"
+  ]
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-10",
+  "rubrique": "",
+  "texte": "SYNTHESE DES DONNEES DU BAS-UELE 2/2 · Commentaire: · 18/22 PoC ont rapportés, soit 82% · 5588 personnes sont passés par les PoC/PoE dont 97,2% ont été screenés, 98% ont lavés les mains et seulement 82% ont été sensibilisées à la MVE aux PoE/PoC; · 2 alertes notifiées au PoC Pk4 rive gauche, invalidée après vérification · Coordination → ZS · M → F · BAS-UELE → ANGO · DAKWA → BOENDI · DAKWA → MAINIKA · DAKWA → PK5 DAKWA · TOTAL → 5588 · % → 100%",
+  "source": "2026_12_10 SITREP BAS_UELE.pptx, diapositive 20",
+  "pilier": "points-d-entree"
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-10",
+  "rubrique": "Rien à signaler.",
+  "texte": "1. POINT SAILLANT · PILIER SÉCURITÉ",
+  "source": "2026_12_10 SITREP BAS_UELE.pptx, diapositive 30",
+  "pilier": "securite"
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-10",
+  "rubrique": "Activités du jour: points saillants",
+  "texte": "Evolutions des indicateurs MASHAKO 3.0 de la Division Provinciale de Santé de Bas-Uélé; · Performance des Zones de Santé; · Lecture des tendances, réalisations, Défis et Perspectives; · Période: Juillet en Octobre 2026;",
+  "source": "2026_12_10 SITREP BAS_UELE.pptx, diapositive 35",
+  "pilier": "continuite"
+ },
+ {
+  "province": "Bas-Uélé",
+  "date": "2026-12-10",
+  "rubrique": "Synthèse générale",
+  "texte": "Juillet: 71,3% · Août: 60,4% · Septembre: 46,5% · Octobre: 46,8% · Le niveau moyen passe de 71,3% en juillet à 46,8% en octobre, soit une baisse de 24,5 points. · La dégradation est surtout marquée entre juillet et septembre; octobre montre une quasi-stagnation au niveau global (+0,3 point). · Les écarts entre Zones de Santé sont importants: certaines maintiennent des résultats relativement élevés, tandis que d’autres connaissent des baisses sévères. · Le résultat de Ganga à 0% en octobre nécessite une vérification rapide: il peut traduire une interruption réelle ou une absence de rapportage.",
+  "source": "2026_12_10 SITREP BAS_UELE.pptx, diapositive 37",
+  "pilier": null
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-10",
+  "rubrique": "POINTS D’ENTRÉE ET POINTS DE CONTRÔLE:POINT SAILLANT",
+  "texte": "Début de travaux de construction des cabanes et installation sanitaire au PoC Foner Kasindi.",
+  "source": "NK SYNTHESE DU 1012 2026 VF (1).pptx, diapositive 13",
+  "pilier": "points-d-entree"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-10",
+  "rubrique": "POINTS SAILLANTS DU JOUR",
+  "texte": "Appuyer le Briefing des membres du pilier SMSPS et APS de la zone de Lubero et Biena sur la santé mentale et soutien psychologique dans le contexte de lutte contre la MVE17 avec l’appui de l’OMS.",
+  "source": "NK SYNTHESE DU 1012 2026 VF (1).pptx, diapositive 25",
+  "pilier": "psychosocial"
+ },
+ {
+  "province": "Nord-Kivu",
+  "date": "2026-12-10",
+  "rubrique": "CREC: POINTS SAILLANTS",
+  "texte": "Des artistes musiciens et des personnes vivant avec handicap ont été mis en briefés pour renforcer les interventions de la communication des risques de la MVE ciblant spécifiquement les catégories des personnes les plus marginalisées · La couche des étudiants déplacés venus de Bukavu, Goma et du Sud du territoire de Lubero ont été conscientisés à l’université catholique du Graben de BUTEMBO, sur le comportement de respect des mesures de prévention contre la MVE à adopter pendant cette période de l’epidemie",
+  "source": "NK SYNTHESE DU 1012 2026 VF (1).pptx, diapositive 36",
+  "pilier": "crec"
+ },
+ {
+  "province": "Nord-Ubangi",
+  "date": "2026-12-10",
+  "rubrique": "Faits saillants du jour",
+  "texte": "29ème jour depuis la négativation du dernier confirmé; · 36 Alertes reçus dont 32 à YAKOMA et 02 à WAPINDA · Poursuite de la série des Briefings des acteurs des ZS sur la MVE avec l’appui de l’OMS ( IT, Hygiénistes, Relais communautaires et Leaders communautaires: ZS YAKOMA plus de 100 Personnes)",
+  "source": "Nord-Ubangi_Presentations_10 Decembre 2026 (1).pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Ituri",
+  "date": "2026-12-10",
+  "rubrique": "SURVEILLANCE EPIDEMIOLOGIQUE",
+  "texte": "Point saillant · Début de la formation des investigateurs locaux de 8 zones de santé hotspots",
+  "source": "PRESENTATION ITURI MVE 10 Décembre 2026-3.pptx, diapositive 2",
+  "pilier": "surveillance"
+ },
+ {
+  "province": "Ituri",
+  "date": "2026-12-10",
+  "rubrique": "Point saillant : incident au PoC de Zunguluka",
+  "texte": "INCIDENT · PoC de Zunguluka · Contexte · Absence temporaire des agents de sécurité au point de contrôle. · Faits · Deux bus de l’agence NA NGOLU: les passagers auraient refusé les procédures de contrôle sanitaire, puis proféré des injures et pris à partie verbalement et physiquement les prestataires du PoC. · CONSÉQUENCES · Interruption des opérations · Climat de forte tension · Sécurité du personnel et bon déroulement des activités compromis",
+  "source": "PRESENTATION ITURI MVE 10 Décembre 2026-3.pptx, diapositive 15",
+  "pilier": null,
+  "pil_puces": [
+   null,
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree",
+   "points-d-entree"
+  ]
+ },
+ {
+  "province": "Sud-Ubangi",
+  "date": "2026-12-10",
+  "rubrique": "Faits saillants du jour",
+  "texte": "80 jours dépuis la négativation du dernier confirmé: au lendemain · 27Alertes reçues du jour · Autres activités",
+  "source": "Presentation SGI_MVE17_S-UB.pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Haut-Uélé",
+  "date": "2026-12-10",
+  "rubrique": "SYNTHÈSE",
+  "texte": "DÉFIS / DÉCISIONS · RÉALISATIONS / CAPACITÉS · ALERTES: 116 · Cumul Décès: 265 · AS touchées: 60/213 ((28,1 %)) · CUMUL GUERIS: 283 · CUMUL PPL TOUCHES: 57 · ZS touchées: 8/13 (61,5 %) · Cumul confirmé: 622 · 12 alertes vérifiées et validées · CAS DU JOUR: 2 (2 vivants, 0 décès) · Haut-Uele · Faible promptitude des rapports des ZS · 2 nouveaux cas confirmés dans la ZS Wamba, AS Bole Bole",
+  "source": "SGI DPS HUE10122026VAA.pptx, diapositive 2",
+  "pilier": null
+ },
+ {
+  "province": "Haut-Uélé",
+  "date": "2026-12-10",
+  "rubrique": "Tableau synthèse sur la gestion des contacts",
+  "texte": "Haut-Uele · Pour des raisons sécuritaires, les RECO n’ont réalisé le suivi des contacts dans la ZS Pawa et très peu dans la ZS de Boma Mangbetu",
+  "source": "SGI DPS HUE10122026VAA.pptx, diapositive 9",
+  "pilier": "surveillance"
  }
 ]
