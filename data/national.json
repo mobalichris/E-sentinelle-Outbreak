@@ -908,5 +908,70 @@
   "contacts_a_suivre": 30877,
   "contacts_vus": 24700,
   "taux_suivi": 80.0
+ },
+ {
+  "date": "2026-12-11",
+  "sitrep": 211,
+  "cas_cumul": 13158,
+  "deces_cumul": 6575,
+  "nouveaux_cas": 53,
+  "nouveaux_deces": 30,
+  "en_isolement": 1083,
+  "gueris": 3715,
+  "contacts_a_suivre": 31420,
+  "contacts_vus": 26019,
+  "taux_suivi": 82.8
+ },
+ {
+  "date": "2026-12-12",
+  "sitrep": 212,
+  "cas_cumul": 13210,
+  "deces_cumul": 6598,
+  "nouveaux_cas": 52,
+  "nouveaux_deces": 23,
+  "en_isolement": 1082,
+  "gueris": 3721,
+  "contacts_a_suivre": 31353,
+  "contacts_vus": 25712,
+  "taux_suivi": 82.0
+ },
+ {
+  "date": "2026-12-13",
+  "sitrep": 213,
+  "cas_cumul": 13278,
+  "deces_cumul": 6635,
+  "nouveaux_cas": 67,
+  "nouveaux_deces": 36,
+  "en_isolement": 1102,
+  "gueris": 3729,
+  "contacts_a_suivre": 32169,
+  "contacts_vus": 25399,
+  "taux_suivi": 79.0
+ },
+ {
+  "date": "2026-12-14",
+  "sitrep": 214,
+  "cas_cumul": 13346,
+  "deces_cumul": 6678,
+  "nouveaux_cas": 68,
+  "nouveaux_deces": 43,
+  "en_isolement": 1104,
+  "gueris": 3760,
+  "contacts_a_suivre": 28842,
+  "contacts_vus": 21460,
+  "taux_suivi": 74.4
+ },
+ {
+  "date": "2026-12-15",
+  "sitrep": 215,
+  "cas_cumul": 13392,
+  "deces_cumul": 6710,
+  "nouveaux_cas": 46,
+  "nouveaux_deces": 32,
+  "en_isolement": 1135,
+  "gueris": 3782,
+  "contacts_a_suivre": 31873,
+  "contacts_vus": 23713,
+  "taux_suivi": 74.4
  }
 ]

@@ -184,6 +184,14 @@ window.dash=(function(){
 .vm-sl-cols .vm-sl-b{line-height:1.4}
 .vm-sl-b.vm-sl-xs{font-size:1.4cqw}
 .vm-sl-f{display:flex;justify-content:space-between;padding:0 3cqw .9cqw;font-size:.95cqw;color:#5b6675}
+.vm-slide.vm-sl-cov{background:#1f3a6e;color:#fff}
+.vm-cv{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:1.3cqw;padding:3cqw 7cqw}
+.vm-cv-sur{font-size:2.4cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.vm-cv-epi{font-size:2.2cqw;color:#d6e4f5}
+.vm-cv-bande{display:flex;width:100%;height:.45cqw;margin:.8cqw 0}.vm-cv-bande span{flex:1}
+.vm-cv-titre{font-size:3.8cqw;font-weight:700;line-height:1.15}
+.vm-cv-date{font-size:2.4cqw;color:#d6e4f5}
+.vm-slide.vm-sl-cov .vm-sl-f{color:#d6e4f5}
 .vm-sl-kpis{flex:none;display:grid;gap:1.4cqw;margin:1.6cqw 3cqw 0}
 .vm-sl-k{background:#f4f7fb;border-top:.45cqw solid var(--kc,#1f6fb2);border-radius:.5cqw;padding:.9cqw 1.3cqw 1cqw;min-width:0}
 .vm-sl-k.vm-sl-kbad{--kc:#c0392b;background:#fbecea}
@@ -1602,6 +1610,7 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       if(enf.length&&p.libre>0.16*p.h){p.b.style.display='flex';p.b.style.flexDirection='column';enf[0].style.marginTop='auto';p.b.lastElementChild.style.marginBottom='auto'}});
   }
   function mkSlide(s,n,total){
+    if(s.cover)return mkCover(s,n,total);
     var el=document.createElement('article');el.className='vm-slide';el.setAttribute('aria-label','Diapositive '+n+' sur '+total+' : '+s.title+', '+s.sub);
     var hd=document.createElement('div');hd.className='vm-sl-h';var t=document.createElement('div');t.className='vm-sl-t';t.textContent=s.title;var u=document.createElement('div');u.className='vm-sl-s';u.textContent=s.sub;hd.appendChild(t);hd.appendChild(u);
     var bar=document.createElement('div');bar.className='vm-sl-bar';
@@ -1614,6 +1623,18 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     else body=mkPanel(s);
     var ft=document.createElement('div');ft.className='vm-sl-f';var f1=document.createElement('span');f1.textContent='Veille MVE 17 · analyse indépendante des présentations des DPS · outil non officiel';var f2=document.createElement('span');f2.textContent=n+' / '+total;ft.appendChild(f1);ft.appendChild(f2);
     el.appendChild(hd);el.appendChild(bar);if(kp)el.appendChild(kp);el.appendChild(body);el.appendChild(ft);return el;
+  }
+  // Page de garde du rapport (12/12, demande de l'utilisateur) : la premiere page des presentations des DPS
+  // (Task Force, epidemie, DPS, situation du jour), avec le titre du rapport a la place du nom de la province.
+  function mkCover(s,n,total){
+    var el=document.createElement('article');el.className='vm-slide vm-sl-cov';el.setAttribute('aria-label','Diapositive '+n+' sur '+total+' : page de garde, '+s.titre);
+    var c=document.createElement('div');c.className='vm-cv';
+    var ligne=function(cls,txt){var d=document.createElement('div');d.className=cls;d.textContent=txt;c.appendChild(d)};
+    ligne('vm-cv-sur',s.sur);ligne('vm-cv-epi',s.epi);
+    var b=document.createElement('div');b.className='vm-cv-bande';['#1f6fb2','#e8b12a','#c0392b'].forEach(function(k){var x=document.createElement('span');x.style.background=k;b.appendChild(x)});c.appendChild(b);
+    ligne('vm-cv-titre',s.titre);ligne('vm-cv-date',s.date);
+    var ft=document.createElement('div');ft.className='vm-sl-f';var f1=document.createElement('span');f1.textContent='Veille MVE 17 · analyse indépendante des présentations des DPS · outil non officiel';var f2=document.createElement('span');f2.textContent=n+' / '+total;ft.appendChild(f1);ft.appendChild(f2);
+    el.appendChild(c);el.appendChild(ft);return el;
   }
   // Chiffres « qui alertent » des diapositives, tirés de chiffres_sitrep (SitRep de la date choisie ; 17 novembre : saisie manuelle à défaut).
   // i : indicateur additionné entre provinces ; of : part par rapport à un autre total ; w : valeur la plus basse (min) ou la plus haute (max) entre provinces ;
@@ -1798,12 +1819,17 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
       slides.push({k:k,title:PIL[k],sub:'2 / 2 · Défis et recommandations',panels:p2});
       if(slides.length-i0>2)slides.slice(i0).forEach(function(v,i,a){v.sub=(i+1)+' / '+a.length+' · '+v.sub.replace(/^\d+ \/ \d+ · /,'')});
     });
+    var an=SIT.date.slice(0,4),rt=document.getElementById('rap-titre');
+    var cov={k:'couverture',cover:true,title:'Page de garde',sub:'',sur:'Task Force Présidentielle Ebola 17',epi:'17e Épidémie de la maladie à virus Ebola',
+      titre:(rt&&rt.textContent.trim())||'Rapport par pilier',date:(RNG()?'Situation '+periode()+' '+an:'Situation du '+jour(SIT.date)+' '+an)+(RP.prov?' · '+RP.prov:'')};
+    slides.unshift(cov);
     var total=slides.length;if(RP.i>=total)RP.i=0;
-    RP.slides=slides;RP.info={province:RP.prov||'Toutes les provinces',periode:RNG()?'Période '+periode():'Au '+jour(SIT.date),prov:RP.prov,from:SIT.from,date:SIT.date};
+    RP.slides=slides;RP.info={province:RP.prov||'Toutes les provinces',periode:RNG()?'Période '+periode():'Au '+jour(SIT.date),prov:RP.prov,from:SIT.from,date:SIT.date,
+      couverture:{sur:cov.sur,epi:cov.epi,titre:cov.titre,date:cov.date}};
     var bar=document.createElement('div');bar.className='vm-filters';
     var lab=document.createElement('label');lab.className='vm-lab';lab.htmlFor='rap-pil';lab.textContent='Pilier';
     var sel=document.createElement('select');sel.className='dash-select';sel.id='rap-pil';sel.setAttribute('aria-label','Pilier');
-    sel.appendChild(new Option('Qualité des données','qualite'));sel.appendChild(new Option('Écarts SitRep / DPS','ecarts'));Object.keys(PIL).forEach(function(k){sel.appendChild(new Option(PIL[k],k))});
+    sel.appendChild(new Option('Page de garde','couverture'));sel.appendChild(new Option('Qualité des données','qualite'));sel.appendChild(new Option('Écarts SitRep / DPS','ecarts'));Object.keys(PIL).forEach(function(k){sel.appendChild(new Option(PIL[k],k))});
     sel.value=slides[RP.i].k;sel.onchange=function(){RP.i=slides.findIndex(function(s){return s.k===sel.value});RP.all=false;dash.draw('rap_list')};
     var mk=function(txt,fn,dis){var b=document.createElement('button');b.type='button';b.className='vm-segb vm-navb';b.textContent=txt;b.disabled=!!dis;b.onclick=fn;return b};
     var seg=document.createElement('div');seg.className='vm-seg';
@@ -2690,7 +2716,7 @@ td.vm-ecart{background:#c1272d;color:#fff;font-weight:700}
     }
     // Les diapositives affichées (qualité des données + écarts SitRep / DPS + deux par pilier), pour la province et les dates de la barre du haut
     function diapos(){
-      return (RP.slides||[]).map(function(s){
+      return (RP.slides||[]).filter(function(s){return !s.cover}).map(function(s){
         var P=s.panels||[{panel:s.panel,color:s.color,items:s.items,tbl:s.tbl,note:s.note,empty:s.empty}];
         return {title:s.title,sub:s.sub,wide:!!s.wide,kpis:s.kpis||[],panels:P.map(function(p){return {panel:p.panel,color:p.color,items:p.items||null,tbl:p.tbl||null,note:p.note||'',empty:p.empty||''}})}});
     }
