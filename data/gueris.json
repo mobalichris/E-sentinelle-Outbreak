@@ -2696,8 +2696,8 @@
   "sitrep": 212,
   "province": null,
   "cumul": 3721,
-  "jour": null,
-  "extrait": null
+  "jour": 6,
+  "extrait": "nombre de guéris du jour est en baisse (6 contre 32 la veille)"
  },
  {
   "date": "2026-12-12",
@@ -2740,8 +2740,8 @@
   "sitrep": 213,
   "province": null,
   "cumul": 3729,
-  "jour": null,
-  "extrait": null
+  "jour": 8,
+  "extrait": "nombre de guéris du jour est en hausse (8 contre 6 la veille)"
  },
  {
   "date": "2026-12-13",
@@ -2766,8 +2766,8 @@
   "sitrep": 214,
   "province": null,
   "cumul": 3760,
-  "jour": null,
-  "extrait": null
+  "jour": 31,
+  "extrait": "nombre de guéris du jour est en hausse (31 contre 8 la veille)"
  },
  {
   "date": "2026-12-14",
@@ -2801,8 +2801,8 @@
   "sitrep": 215,
   "province": null,
   "cumul": 3782,
-  "jour": null,
-  "extrait": null
+  "jour": 22,
+  "extrait": "nombre de guéris du jour est en baisse (22 contre 31 la veille)"
  },
  {
   "date": "2026-12-15",
@@ -2839,5 +2839,180 @@
   "jour_pec": null,
   "cumul_pec": 61,
   "extrait": "3 patients aux lits (1 confirmé, 2 suspects), 0 nouvelle admission, 0 sortie, 0 décès du jour, 61 guéris cumulés"
+ },
+ {
+  "date": "2026-12-17",
+  "sitrep": 217,
+  "province": null,
+  "cumul": 3805,
+  "jour": 15,
+  "extrait": "nombre de guéris du jour est en hausse (15 contre 8 la veille)"
+ },
+ {
+  "date": "2026-12-17",
+  "sitrep": 217,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 1,
+  "cumul_pec": null,
+  "extrait": "684 patients en report, 186 admissions (19 confirmés, 167 suspects) et 167 sorties (1 guéri à Katwa, 153 non-cas, 13 décès)"
+ },
+ {
+  "date": "2026-12-17",
+  "sitrep": 217,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 13,
+  "cumul_pec": null,
+  "extrait": "28/28 complétude), avec 92 nouvelles admissions et 90 sorties (13 guéris, 70 non-cas, 4 décès suspects, 3 sorties sans avis médical) et 23 malades crit"
+ },
+ {
+  "date": "2026-12-17",
+  "sitrep": 217,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 293,
+  "extrait": "Les structures affichent 293 guéris cumulés, un taux d'occupation global de 13 % (14 % suspects, 12 % confirmés),"
+ },
+ {
+  "date": "2026-12-17",
+  "sitrep": 217,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": 1,
+  "cumul_pec": null,
+  "extrait": "CTE Météo 8,3 %, CT Kongakonga 75 %, CT Bafwasende 0 %), 3 nouvelles admissions (suspects) et 3 sorties (1 guéri, 2 non-cas), avec 0 course d'ambulance enregistrée (complétude 0/3)"
+ },
+ {
+  "date": "2026-12-18",
+  "sitrep": 218,
+  "province": null,
+  "cumul": 3815,
+  "jour": 10,
+  "extrait": "nombre de guéris du jour est en baisse (10 contre 15 la veille)"
+ },
+ {
+  "date": "2026-12-18",
+  "sitrep": 218,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 1,
+  "cumul_pec": null,
+  "extrait": " Haut-Uélé 28 patients aux lits (10 confirmés, 18 suspects), 8 admissions (7 suspects, 1 confirmé), 3 sorties (1 guéri, 2 non-cas), 0 décès du jour"
+ },
+ {
+  "date": "2026-12-18",
+  "sitrep": 218,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": 58,
+  "cumul_pec": null,
+  "extrait": "cumul 87 confirmés (58 guéris, 27 décès)"
+ },
+ {
+  "date": "2026-12-19",
+  "sitrep": 219,
+  "province": null,
+  "cumul": 3849,
+  "jour": 34,
+  "extrait": "nombre de guéris du jour est en hausse (34 contre 10 la veille)"
+ },
+ {
+  "date": "2026-12-19",
+  "sitrep": 219,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 24,
+  "cumul_pec": null,
+  "extrait": "Les centres ont rapporté 623 patients en report, 136 admissions (24 confirmés, 112 suspects), 181 sorties (24 guéris, 139 non-cas, 1 sans avis médical, 17 décès) et 578 patients au lit (187 confi"
+ },
+ {
+  "date": "2026-12-19",
+  "sitrep": 219,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 9,
+  "cumul_pec": null,
+  "extrait": "Les centres ont enregistré 68 nouvelles admissions de suspects et 85 sorties (9 guéris, 67 non-cas, 9 décès dont 2 confirmés) laissant 279 patients au lit (84 suspec"
+ },
+ {
+  "date": "2026-12-19",
+  "sitrep": 219,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": null,
+  "cumul_pec": 294,
+  "extrait": "spects 14 %, confirmés 12 %), 2 nouvelles admissions (1 suspect, 1 confirmé), 4 sorties (non-cas), 0 décès du jour, 294 guéris cumulés et 0 mouvement d’ambulance (2 évadés signalés)"
+ },
+ {
+  "date": "2026-12-19",
+  "sitrep": 219,
+  "province": "Tshopo",
+  "jour_resume": null,
+  "jour_pec": 1,
+  "cumul_pec": null,
+  "extrait": "Les centres ont enregistré 4 nouvelles admissions de suspects (dont 1 au CT Kongakonga) et 4 sorties (1 guéri/PPL du CTE et 3 non-cas), laissant 5 patients actifs (3 suspects au CTE Météo,"
+ },
+ {
+  "date": "2026-12-20",
+  "sitrep": 220,
+  "province": null,
+  "cumul": 3858,
+  "jour": 9,
+  "extrait": "nombre de guéris du jour est en baisse (9 contre 34 la veille)"
+ },
+ {
+  "date": "2026-12-20",
+  "sitrep": 220,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 3,
+  "cumul_pec": null,
+  "extrait": "63 sorties (3 guéris, 56 non-cas, 4 décès)"
+ },
+ {
+  "date": "2026-12-20",
+  "sitrep": 220,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 5,
+  "cumul_pec": null,
+  "extrait": "77 sorties (5 guéris, 58 non-cas, 12 décès dont 7 confirmés, 2 sans avis médical)"
+ },
+ {
+  "date": "2026-12-20",
+  "sitrep": 220,
+  "province": "Haut-Uélé",
+  "jour_resume": null,
+  "jour_pec": 295,
+  "cumul_pec": null,
+  "extrait": "Cumul 295 guéris"
+ },
+ {
+  "date": "2026-12-21",
+  "sitrep": 221,
+  "province": null,
+  "cumul": 3885,
+  "jour": 27,
+  "extrait": "nombre de guéris du jour est en hausse (27 contre 9 la veille)"
+ },
+ {
+  "date": "2026-12-21",
+  "sitrep": 221,
+  "province": "Nord-Kivu",
+  "jour_resume": null,
+  "jour_pec": 15,
+  "cumul_pec": null,
+  "extrait": "Les structures ont enregistré 116 admissions (13 confirmés, 103 suspects) et 123 sorties (15 guéris, 95 non-cas, 13 décès), pour 564 patients aux lits dont 35 critiques (25 à Ben"
+ },
+ {
+  "date": "2026-12-21",
+  "sitrep": 221,
+  "province": "Ituri",
+  "jour_resume": null,
+  "jour_pec": 12,
+  "cumul_pec": null,
+  "extrait": "Le mouvement hospitalier enregistre 86 nouvelles admissions (suspects), 120 sorties (12 guéris, 101 non-cas, 7 décès dont 6 confirmés) et 272 patients au lit (180 suspects,"
  }
 ]
